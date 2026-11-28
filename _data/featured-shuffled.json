@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ShandaAI/AlayaRenderer",
-    "branch": "master",
-    "language": "Python",
-    "description": "Generative World Renderer"
-  },
-  {
-    "repo": "adtexterry-lgtm/unigit-ecosystem",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "UNIGIT public brand and ecosystem hub — AI should work for everyone."
-  },
-  {
-    "repo": "nicepkg/ctxport",
+    "repo": "mikaeldengale-cloud/Deepseek-v4-Pro-App",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Copy AI conversations as clean Markdown Context Bundles — one click from ChatGPT, Claude, Gemini, DeepSeek, Grok & GitHub. Copy from sidebar without opening. Zero upload, 100% local, open source."
+    "description": "deepseek v4 flash pro chat  api  app windows 11 desktop client github open source ai assistant chatbot coding agent moe model 1.6t parameters free api setup guide reasoning max mode local deployment"
   },
   {
-    "repo": "mrdoob/three-quake",
+    "repo": "fguzman82/gateGPT",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "A port of Quake (1996) to Three.js."
+    "language": "Verilog",
+    "description": "Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second."
   },
   {
-    "repo": "paritytech/substrate",
+    "repo": "tobicoo/Google_Drive_Organizer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-organize files, upload backups, and share links. Sort files into folders, auto-backup local folders, generate shareable links, and advanced search. Keep Drive tidy."
+  },
+  {
+    "repo": "Developer-Y/cs-video-courses",
+    "branch": "master",
+    "language": "Other",
+    "description": "List of Computer Science courses with video lectures."
+  },
+  {
+    "repo": "XBuilderLAB/cheat-on-content",
+    "branch": "main",
+    "language": "Python",
+    "description": "Content is already a cheat-code race—whoever cracks the patterns first wins the traffic. Your auto-evolving ops expert that learns YOUR account, not the global average. The Claude Code workflow behind 1M followers in 1 month."
+  },
+  {
+    "repo": "mysqljs/mysql",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "A pure node.js JavaScript Client implementing the MySQL protocol."
+  },
+  {
+    "repo": "emscripten-core/emscripten",
+    "branch": "main",
+    "language": "C++",
+    "description": "Emscripten: An LLVM-to-WebAssembly Compiler"
+  },
+  {
+    "repo": "buildpacks/pack",
+    "branch": "main",
+    "language": "Go",
+    "description": "CLI for building apps using Cloud Native Buildpacks"
+  },
+  {
+    "repo": "AICoderTudou/claude-code-tudou",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "loyalpartner/selfsync",
     "branch": "master",
     "language": "Rust",
-    "description": "Substrate: The platform for blockchain innovators"
+    "description": "Self-hosted Chrome Sync server. 自托管 Chrome 同步服务器 — 书签、密码、偏好等浏览器数据留在本地，不经过 Google"
   },
   {
-    "repo": "confluentinc/kafka-rest",
-    "branch": "master",
-    "language": "Java",
-    "description": "Confluent REST Proxy for Kafka"
+    "repo": "tddworks/baguette",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Headless iOS Simulator manager/farm + host-side input injection for iOS 26 — taps, swipes, multi-finger gestures, and 60 fps streaming"
   },
   {
-    "repo": "TeamStuQ/skill-map",
-    "branch": "master",
+    "repo": "233i/ore-code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "DeepSeek-first desktop coding agent workbench"
+  },
+  {
+    "repo": "bytedance/Bernini",
+    "branch": "main",
+    "language": "Python",
+    "description": "Bernini is a unified framework for video generation and editing that combines an MLLM-based semantic planner with a DiT-based renderer."
+  },
+  {
+    "repo": "coollabsio/jean",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Run AI agents parallel in isolated workspaces."
+  },
+  {
+    "repo": "StartupHakk/OpenMonoAgent.ai",
+    "branch": "main",
+    "language": "C#",
+    "description": "(BETA) AI shouldn't have a meter. Unlimited tokens. Forever. Your machine. Your agent. Use it from anywhere. Terminal-native coding agent powered by local LLMs — 100% open source, free forever, and installed with a single command. Proudly built on C#/.NET, because AI tooling should be infrastructure, not a subscription."
+  },
+  {
+    "repo": "dotnet/aspnetcore",
+    "branch": "main",
+    "language": "C#",
+    "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications on Windows, Mac, or Linux."
+  },
+  {
+    "repo": "wesm/msgvault",
+    "branch": "main",
+    "language": "Go",
+    "description": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB"
+  },
+  {
+    "repo": "matrix-org/matrix-js-sdk",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "Matrix Client-Server SDK for JavaScript"
+  },
+  {
+    "repo": "nltk/nltk",
+    "branch": "develop",
+    "language": "Python",
+    "description": "NLTK Source"
+  },
+  {
+    "repo": "3-JonWallis1993/HyperLiquid-Claw",
+    "branch": "main",
+    "language": "Rust",
+    "description": ""
+  },
+  {
+    "repo": "Octoberfest7/SilentHarvest_BOF",
+    "branch": "main",
+    "language": "C",
+    "description": "A Cobalt Strike BOF implementation of the SilentHarvest registry dumping technique"
+  },
+  {
+    "repo": "devanshulakhani/val",
+    "branch": "main",
     "language": "HTML",
-    "description": "程序员技能图谱"
+    "description": ""
   },
   {
-    "repo": "iluwatar/java-design-patterns",
-    "branch": "master",
-    "language": "Java",
-    "description": "Design patterns implemented in Java"
+    "repo": "hypnguyen1209/offensive-claude",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Offensive security toolkit for Claude Code covering red team, exploit dev, AD attacks, EDR bypass, mobile pentest"
   },
   {
-    "repo": "derailed/k9s",
-    "branch": "master",
+    "repo": "Quorinex/Freebuff2API",
+    "branch": "main",
     "language": "Go",
-    "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!"
-  },
-  {
-    "repo": "select2/select2",
-    "branch": "develop",
-    "language": "JavaScript",
-    "description": "Select2 is a jQuery based replacement for select boxes. It supports searching, remote data sets, and infinite scrolling of results."
-  },
-  {
-    "repo": "thesSmartApe/polymarket-copy-trading-bot-rust",
-    "branch": "main",
-    "language": "Rust",
-    "description": "polymarket rust copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot"
-  },
-  {
-    "repo": "firecracker-microvm/firecracker",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Secure and fast microVMs for serverless computing."
-  },
-  {
-    "repo": "deepmind/alphafold",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open source code for AlphaFold 2."
-  },
-  {
-    "repo": "boto/boto3",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Boto3, an AWS SDK for Python"
-  },
-  {
-    "repo": "golang/protobuf",
-    "branch": "master",
-    "language": "Go",
-    "description": "Go support for Google's protocol buffers"
-  },
-  {
-    "repo": "formik/formik",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Build forms in React, without the tears 😭"
-  },
-  {
-    "repo": "vikingmute/better-wechatpay",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "现代化的微信支付 Node.js SDK - ESM、TypeScript、全支付方式支持"
-  },
-  {
-    "repo": "Pylons/pyramid",
-    "branch": "master",
-    "language": "Python",
-    "description": "Pyramid - A Python web framework"
-  },
-  {
-    "repo": "PaddlePaddle/PaddleNLP",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Easy-to-use and powerful LLM and SLM library with awesome model zoo."
-  },
-  {
-    "repo": "QwenLM/Qwen3-TTS",
-    "branch": "main",
-    "language": "Python",
-    "description": "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning."
-  },
-  {
-    "repo": "op7418/CodePilot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A native desktop GUI for Claude Code — chat, code, and manage projects visually. Built with Electron + Next.js."
-  },
-  {
-    "repo": "phpmyadmin/phpmyadmin",
-    "branch": "master",
-    "language": "PHP",
-    "description": "A web interface for MySQL and MariaDB"
-  },
-  {
-    "repo": "koodo-reader/koodo-reader",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web"
-  },
-  {
-    "repo": "accius/openhamclock",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "The original HamClock will cease to function in June 2026. OpenHamClock aims to carry on Elwood's legacy with a modern, open-source implementation that the community can maintain and improve together."
+    "description": "🚀 OpenAI-compatible Freebuff proxy with dynamic free-agent tracking, token rotation, and ready-to-use Docker deployment."
   }
 ]
