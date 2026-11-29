@@ -1,8 +1,8 @@
 {
-  "repo": "George85543/metro-life-city-rp-roblox-script",
+  "repo": "ThatRecompDev/five-star-recomp",
   "branch": "main",
-  "language": "Go",
-  "description": "Metro Life City RP Script — Metro Life City RP Roblox Script & Auto Farm GUI",
-  "stars": 0,
-  "forks": 0
+  "language": "C#",
+  "description": "Pre-work for a PC port of the Xbox Series GTA VI release: formats, shader translation and an offline console runtime",
+  "stars": 234,
+  "forks": 18
 }
