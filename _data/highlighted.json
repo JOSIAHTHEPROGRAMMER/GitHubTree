@@ -3,6 +3,6 @@
   "branch": "main",
   "language": "C#",
   "description": "Pre-work for a PC port of the Xbox Series GTA VI release: formats, shader translation and an offline console runtime",
-  "stars": 234,
+  "stars": 233,
   "forks": 18
 }
