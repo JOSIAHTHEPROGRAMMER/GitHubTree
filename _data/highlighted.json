@@ -1,8 +1,8 @@
 {
-  "repo": "ThatRecompDev/five-star-recomp",
+  "repo": "kettlequorum/facefusion-3-cuda-x64",
   "branch": "main",
-  "language": "C#",
-  "description": "Pre-work for a PC port of the Xbox Series GTA VI release: formats, shader translation and an offline console runtime",
-  "stars": 233,
-  "forks": 18
+  "language": "Python",
+  "description": "FaceFusion 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.7.2).",
+  "stars": 321,
+  "forks": 0
 }

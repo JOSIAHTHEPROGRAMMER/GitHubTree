@@ -1,57 +1,27 @@
 [
   {
-    "repo": "andy78787878/lsfg-fpsgithub",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Lossless Scaling for Windows high-performance upscaling and frame generation software for PC gaming"
-  },
-  {
-    "repo": "Signal-Probability-Engine/weather-prediction",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket weather trading bot Polymarket weather trading bot Polymarket weather trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot Polymarket trading bot"
-  },
-  {
-    "repo": "lillian039/ELF",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "akeit0/okojo",
-    "branch": "main",
-    "language": "C#",
-    "description": "Okojo is an experimental low allocation managed JavaScript engine for .NET"
-  },
-  {
-    "repo": "cri-o/cri-o",
-    "branch": "main",
-    "language": "Go",
-    "description": "Open Container Initiative-based implementation of Kubernetes Container Runtime Interface"
-  },
-  {
-    "repo": "FireRedTeam/FireRed-Image-Edit",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
     "repo": "ChristianJR19/GoblinOS",
     "branch": "main",
     "language": "Python",
     "description": "a Hermes Agent personality layer that replaces the default agent identity with a persistent, mood-driven goblin persona"
   },
   {
-    "repo": "trycua/launchpad",
+    "repo": "Vincentwei1021/video-shotcraft",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 106 shot recipe cards, 161 motion previews, a production-ready template"
   },
   {
-    "repo": "Bhojendra-dev/LSFG-Desktop",
+    "repo": "github/docs",
     "branch": "main",
-    "language": "C++",
-    "description": "lossless scaling steam desck download github reddit android lsfg 3 frame generation best settings upscaling ai ls1 fsr nis integer scaling windows 11 steam deck decky loader lsfg-vk setup"
+    "language": "TypeScript",
+    "description": "The open-source repo for docs.github.com"
+  },
+  {
+    "repo": "0xABCD01/CVE-2026-41089",
+    "branch": "main",
+    "language": "Python",
+    "description": "CVE-2026-41089 PoC — Netlogon CLDAP stack buffer overflow (CVSS 9.8 CRITICAL)"
   },
   {
     "repo": "chauncygu/collection-claude-code-source-code",
@@ -60,87 +30,117 @@
     "description": "🔥 A collection of the newest Claude Code open source"
   },
   {
-    "repo": "LightTable/LightTable",
-    "branch": "master",
-    "language": "Clojure",
-    "description": "The Light Table IDE ⛺"
-  },
-  {
-    "repo": "Nightmare-Eclipse/GreenPlasma",
+    "repo": "loop-uh/yourvpndead",
     "branch": "main",
-    "language": "C++",
-    "description": "GreenPlasma Windows CTFMON Arbitrary Section Creation Elevation of Privileges Vulnerability"
+    "language": "Kotlin",
+    "description": "Детекция и обнаружение айпи у ВПН серверов VLESS/xray/sing-box через локальный SOCKS5 уязвимость"
   },
   {
-    "repo": "pinchtab/pinchtab",
+    "repo": "microsoft/AI",
+    "branch": "master",
+    "language": "Python",
+    "description": "Microsoft AI"
+  },
+  {
+    "repo": "RayceAnderson/tomodachi-pc",
+    "branch": "main",
+    "language": "C#",
+    "description": "tomodachi life pc living  the dream windows  free patch notes update ryujinx emulator rom nsp xci mii creator life simulator 60fps mod graphics config save file setup guide fix crash"
+  },
+  {
+    "repo": "ziplab/TriSplat",
+    "branch": "main",
+    "language": "Python",
+    "description": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction"
+  },
+  {
+    "repo": "zggf-zggf/openviktor",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Your AI employee for Slack — open source, self-hosted, MIT licensed"
+  },
+  {
+    "repo": "dev-protocoI/polymarket-copytrading-bot-sport",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🥇Polymarket Copytrading Bot Sport🥇Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket"
+  },
+  {
+    "repo": "bufbuild/buf",
     "branch": "main",
     "language": "Go",
-    "description": ""
+    "description": "The best way of working with Protocol Buffers."
   },
   {
-    "repo": "ynsmroztas/AndroHunter",
+    "repo": "OpenBMB/PilotDeck",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Task-oriented AI Agent productivity platform"
+  },
+  {
+    "repo": "iamzifei/bookmark-is-learned",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "收藏到就是学到，解决光收藏不看的问题。收藏的当下立刻学习或者丢弃"
+  },
+  {
+    "repo": "bandyah/uni-mm-trainer",
+    "branch": "main",
+    "language": "Python",
+    "description": "A small library for training multimodal LLMs combining text, vision, and audio"
+  },
+  {
+    "repo": "alejandrobalderas/claude-code-from-source",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Architecture, patterns & internals of Anthropic's AI coding agent — reverse-engineered from source maps"
+  },
+  {
+    "repo": "ace-trump-tech/DeltaForce-OBS-Locker",
+    "branch": "main",
+    "language": "Python",
+    "description": "三角洲行动OBS锁头插件 – 基于OBS渲染注入的智能锁头辅助，支持QQ音乐/网易云联精准骨骼识别、平滑自瞄、压枪抑制，稳定过检，提升击杀效率。动加载。DeltaForce OBS Lockhead Plugin – Smart aim assist via OBS injection, supports QQ Music/NetEase Cloud integration. Bone recognition, smooth aimbot, recoil control, stable anti-cheat bypass."
+  },
+  {
+    "repo": "vapor/vapor",
+    "branch": "main",
+    "language": "Swift",
+    "description": "💧 A server-side Swift HTTP web framework."
+  },
+  {
+    "repo": "roger2ai/Claude-Code-Compiled",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Compiled version of Leaked Claude Code"
+  },
+  {
+    "repo": "risedownlabs/polymarket-weather-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot"
+  },
+  {
+    "repo": "material-components/material-components-android",
+    "branch": "master",
+    "language": "Java",
+    "description": "Modular and customizable Material Design UI components for Android"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
     "branch": "main",
     "language": "Java",
-    "description": "AndroHunter"
+    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss."
   },
   {
-    "repo": "thesSmartApe/polymarket-copy-trading-bot-python",
-    "branch": "main",
-    "language": "Python",
-    "description": "Polymarket python copy trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "TheAlgorithms/Python",
-    "branch": "master",
-    "language": "Python",
-    "description": "All Algorithms implemented in Python"
-  },
-  {
-    "repo": "vitest-dev/vitest",
+    "repo": "junaid-mahmood/nlsh",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Next generation testing framework powered by Vite."
+    "description": "Turn natural language to terminal commands"
   },
   {
-    "repo": "thellimist/clihub",
+    "repo": "kapishdima/remocn",
     "branch": "main",
-    "language": "Go",
-    "description": ""
-  },
-  {
-    "repo": "SteveTheKiller/KillerPDF",
-    "branch": "master",
-    "language": "C#",
-    "description": "Portable PDF editor for Windows. GPLv3. No installer, no account, no subscription, no telemetry."
-  },
-  {
-    "repo": "hashicorp/raft",
-    "branch": "main",
-    "language": "Go",
-    "description": "Golang implementation of the Raft consensus protocol"
-  },
-  {
-    "repo": "MaxiFan/TunnelX",
-    "branch": "main",
-    "language": "C#",
-    "description": "TunnelX - Windows split-tunneling VPN manager | مدیریت تونل و Split Tunneling برای ویندوز"
-  },
-  {
-    "repo": "Janlaywss/cloud-code",
-    "branch": "master",
     "language": "TypeScript",
-    "description": "cloud-code"
-  },
-  {
-    "repo": "pydantic/FastUI",
-    "branch": "main",
-    "language": "Python",
-    "description": "Build better UIs faster."
-  },
-  {
-    "repo": "yaassin12/DeepSeek-V4-Pro-App",
-    "branch": "main",
-    "language": "C++",
-    "description": "DeepSeek V4 Pro: Advanced AI desktop app. Features: 1.6T MoE architecture, 1M token context window, Engram memory. Pro coding agent, Think Mode (High/Max), repo-level reasoning, complex bug fixing. Real-time web search, local API key storage, cross-file analysis, low-latency streaming interface."
+    "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion. A shadcn registry that lets you `npx shadcn add` polished video components into any Remotion project. Built for solo builders shipping demo videos fast"
   }
 ]
