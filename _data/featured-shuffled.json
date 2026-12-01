@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ChristianJR19/GoblinOS",
-    "branch": "main",
-    "language": "Python",
-    "description": "a Hermes Agent personality layer that replaces the default agent identity with a persistent, mood-driven goblin persona"
-  },
-  {
-    "repo": "Vincentwei1021/video-shotcraft",
+    "repo": "shift-labs-ai/pi-peer",
     "branch": "main",
     "language": "TypeScript",
-    "description": "AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 106 shot recipe cards, 161 motion previews, a production-ready template"
+    "description": "A pi extension that lets your pi sessions find and message each other"
   },
   {
-    "repo": "github/docs",
+    "repo": "shenhao-stu/openclaw-agents",
+    "branch": "main",
+    "language": "Shell",
+    "description": "🐾 One-command multi-agent setup for OpenClaw — 9 specialized AI agents, group routing, safe config merge."
+  },
+  {
+    "repo": "jdevalk/specification.website",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The open-source repo for docs.github.com"
+    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
   },
   {
-    "repo": "0xABCD01/CVE-2026-41089",
-    "branch": "main",
-    "language": "Python",
-    "description": "CVE-2026-41089 PoC — Netlogon CLDAP stack buffer overflow (CVSS 9.8 CRITICAL)"
-  },
-  {
-    "repo": "chauncygu/collection-claude-code-source-code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🔥 A collection of the newest Claude Code open source"
-  },
-  {
-    "repo": "loop-uh/yourvpndead",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "Детекция и обнаружение айпи у ВПН серверов VLESS/xray/sing-box через локальный SOCKS5 уязвимость"
-  },
-  {
-    "repo": "microsoft/AI",
-    "branch": "master",
-    "language": "Python",
-    "description": "Microsoft AI"
-  },
-  {
-    "repo": "RayceAnderson/tomodachi-pc",
-    "branch": "main",
-    "language": "C#",
-    "description": "tomodachi life pc living  the dream windows  free patch notes update ryujinx emulator rom nsp xci mii creator life simulator 60fps mod graphics config save file setup guide fix crash"
-  },
-  {
-    "repo": "ziplab/TriSplat",
-    "branch": "main",
-    "language": "Python",
-    "description": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction"
-  },
-  {
-    "repo": "zggf-zggf/openviktor",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Your AI employee for Slack — open source, self-hosted, MIT licensed"
-  },
-  {
-    "repo": "dev-protocoI/polymarket-copytrading-bot-sport",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "🥇Polymarket Copytrading Bot Sport🥇Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket copytrading bot Polymarket copy trading bot Polymarket"
-  },
-  {
-    "repo": "bufbuild/buf",
-    "branch": "main",
-    "language": "Go",
-    "description": "The best way of working with Protocol Buffers."
-  },
-  {
-    "repo": "OpenBMB/PilotDeck",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Task-oriented AI Agent productivity platform"
-  },
-  {
-    "repo": "iamzifei/bookmark-is-learned",
+    "repo": "fabriciotrinndade/ats-resume-generator-html",
     "branch": "main",
     "language": "JavaScript",
-    "description": "收藏到就是学到，解决光收藏不看的问题。收藏的当下立刻学习或者丢弃"
+    "description": "Generate ATS-friendly resumes using structured JSON and HTML"
   },
   {
-    "repo": "bandyah/uni-mm-trainer",
+    "repo": "facebook/stylex",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "StyleX is the styling system for ambitious user interfaces."
+  },
+  {
+    "repo": "rasbt/mini-coding-agent",
     "branch": "main",
     "language": "Python",
-    "description": "A small library for training multimodal LLMs combining text, vision, and audio"
+    "description": "Minimal and readable coding agent harness implementation in Python to explain the core components of coding agents."
   },
   {
-    "repo": "alejandrobalderas/claude-code-from-source",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Architecture, patterns & internals of Anthropic's AI coding agent — reverse-engineered from source maps"
-  },
-  {
-    "repo": "ace-trump-tech/DeltaForce-OBS-Locker",
+    "repo": "nathaniel329/polymarket-trading-bot",
     "branch": "main",
     "language": "Python",
-    "description": "三角洲行动OBS锁头插件 – 基于OBS渲染注入的智能锁头辅助，支持QQ音乐/网易云联精准骨骼识别、平滑自瞄、压枪抑制，稳定过检，提升击杀效率。动加载。DeltaForce OBS Lockhead Plugin – Smart aim assist via OBS injection, supports QQ Music/NetEase Cloud integration. Bone recognition, smooth aimbot, recoil control, stable anti-cheat bypass."
+    "description": "polymarket trading bot"
   },
   {
-    "repo": "vapor/vapor",
-    "branch": "main",
-    "language": "Swift",
-    "description": "💧 A server-side Swift HTTP web framework."
-  },
-  {
-    "repo": "roger2ai/Claude-Code-Compiled",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Compiled version of Leaked Claude Code"
-  },
-  {
-    "repo": "risedownlabs/polymarket-weather-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot Polymarket weather betting bot Polymarket weather trading bot"
-  },
-  {
-    "repo": "material-components/material-components-android",
+    "repo": "andrewjiang/palantir-for-family-trips",
     "branch": "master",
-    "language": "Java",
-    "description": "Modular and customizable Material Design UI components for Android"
+    "language": "JavaScript",
+    "description": "A Palantir-ish dashboard for family trip planning."
   },
   {
-    "repo": "spring-projects/spring-boot",
+    "repo": "lucasfrre/BongoCat-Desktop",
+    "branch": "main",
+    "language": "C++",
+    "description": "BongoCat: Interactive stream overlay. Mouse and keyboard tracker, tablet pen pressure, osu! playstyle mode. Custom skin editor, transparent background, OBS studio plugin, gamepad support. Keypress visualizer, RGB lighting sync, emote animations, desktop pet, live reaction tool, WASD mapping."
+  },
+  {
+    "repo": "filecoin-project/lotus",
+    "branch": "master",
+    "language": "Go",
+    "description": "Reference implementation of the Filecoin protocol, written in Go"
+  },
+  {
+    "repo": "zaproxy/zaproxy",
     "branch": "main",
     "language": "Java",
-    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss."
+    "description": "The ZAP by Checkmarx Core project"
   },
   {
-    "repo": "junaid-mahmood/nlsh",
+    "repo": "op7418/Video-Wrapper-Skills",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Turn natural language to terminal commands"
+    "language": "Python",
+    "description": "为访谈视频添加综艺风格视觉特效的 Claude Skill。AI 分析字幕内容生成建议，用户审批后自动渲染，支持 4 种视觉主题。"
   },
   {
-    "repo": "kapishdima/remocn",
+    "repo": "deepinfra/deepinfra",
+    "branch": "main",
+    "language": "Other",
+    "description": "Run popular AI models like Llama-3, Mistral on DeepInfra's platform."
+  },
+  {
+    "repo": "actions/virtual-environments",
+    "branch": "main",
+    "language": "PowerShell",
+    "description": "GitHub Actions runner images"
+  },
+  {
+    "repo": "extism/extism",
+    "branch": "main",
+    "language": "Rust",
+    "description": "The framework for building with WebAssembly (wasm). Easily & securely load wasm modules, move data, call functions, and build extensible apps."
+  },
+  {
+    "repo": "yzhao062/anywhere-agents",
+    "branch": "main",
+    "language": "Python",
+    "description": "One config to rule all your AI agents: portable (every project, every session), effective (curated writing, routing, skills), and safer (destructive-command guard)."
+  },
+  {
+    "repo": "vector-im/hydrogen-web",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Lightweight matrix client with legacy and mobile browser support"
+  },
+  {
+    "repo": "ynsmroztas/cPanelSniper",
+    "branch": "main",
+    "language": "Python",
+    "description": "CVE-2026-41940 — cPanel & WHM Authentication Bypass via Session-File CRLF Injection"
+  },
+  {
+    "repo": "apollographql/graphql-subscriptions",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion. A shadcn registry that lets you `npx shadcn add` polished video components into any Remotion project. Built for solo builders shipping demo videos fast"
+    "description": ":newspaper: A small module that implements GraphQL subscriptions for Node.js"
+  },
+  {
+    "repo": "prusa3d/PrusaSlicer",
+    "branch": "master",
+    "language": "C++",
+    "description": "G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)"
+  },
+  {
+    "repo": "konbakuyomu/smartsearch",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "ythx-101/ask-search",
+    "branch": "master",
+    "language": "Python",
+    "description": "Self-hosted web search skill for AI agents (OpenClaw/Claude Code/Antigravity) via SearxNG"
+  },
+  {
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
+    "branch": "master",
+    "language": "Python",
+    "description": "Stable Diffusion web UI"
+  },
+  {
+    "repo": "keepassxreboot/keepassxc",
+    "branch": "develop",
+    "language": "C++",
+    "description": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”."
   }
 ]
