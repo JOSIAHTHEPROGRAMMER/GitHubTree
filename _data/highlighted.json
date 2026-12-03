@@ -1,8 +1,8 @@
 {
-  "repo": "tantivyassembly/american-truck-simulator-companion-x64",
+  "repo": "Vi5antoso86/splice-studio",
   "branch": "main",
-  "language": "Python",
-  "description": "American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, American Truck Simulator",
-  "stars": 579,
-  "forks": 17
+  "language": "Rust",
+  "description": "Splice Studio for Windows 10/11. Records and streams your screen, cameras and game audio with scene switching, filters and plugin support for broadcasting to Twitch or YouTube.",
+  "stars": 333,
+  "forks": 0
 }
