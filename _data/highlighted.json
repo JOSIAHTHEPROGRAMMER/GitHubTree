@@ -1,8 +1,8 @@
 {
-  "repo": "Vi5antoso86/splice-studio",
+  "repo": "Rituwijaya/topaz-video-ai-5",
   "branch": "main",
   "language": "Rust",
-  "description": "Splice Studio for Windows 10/11. Records and streams your screen, cameras and game audio with scene switching, filters and plugin support for broadcasting to Twitch or YouTube.",
-  "stars": 333,
+  "description": "Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K, removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.",
+  "stars": 330,
   "forks": 0
 }

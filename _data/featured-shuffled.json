@@ -1,146 +1,146 @@
 [
   {
-    "repo": "deepseek-ai/TileKernels",
+    "repo": "vanroon/Pet-Simulator-99-Auto-Farm-Trainer-2026-Prime",
     "branch": "main",
     "language": "Python",
-    "description": "A kernel library written in tilelang"
+    "description": "Maximize your efficiency in Pet Simulator 99 with the Prime auto trainer. From coin collection to Backrooms League rewards, everything is automated. Safe and undetectable."
   },
   {
-    "repo": "floflo777/open-crypto-puzzles",
+    "repo": "ReactiveX/RxAndroid",
+    "branch": "3.x",
+    "language": "Java",
+    "description": "RxJava bindings for Android"
+  },
+  {
+    "repo": "asonglin/crypto-liquidity-ai-trading-bot",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Crypto liquidity detection & algorithmic trading bot. Order book analysis, stop-loss clusters, liquidity sweeps. Multi-exchange (Binance, Bybit, Kraken, OKX). Trading signals, quant research, market microstructure."
+  },
+  {
+    "repo": "jackwener/bilibili-cli",
     "branch": "main",
     "language": "Python",
-    "description": "Unsolved crypto puzzles worth ~10 BTC, ~12 ETH and ~1,900 AR still on-chain: escrow addresses, author clues, and my research on each. A few solved, with payout proofs."
+    "description": "A CLI for Bilibili — browse videos, users, favorites from the terminal 📺"
   },
   {
-    "repo": "rohitg00/ai-engineering-from-scratch",
-    "branch": "main",
-    "language": "Python",
-    "description": "Learn it. Build it. Ship it for others."
-  },
-  {
-    "repo": "nyanko3141592/remotion-voicevox-template",
+    "repo": "react-native-webview/react-native-webview",
     "branch": "master",
     "language": "TypeScript",
-    "description": "Remotion + VOICEVOX動画テンプレート（ずんだもん＆めたん掛け合い動画）"
+    "description": "React Native Cross-Platform WebView"
   },
   {
-    "repo": "yapeth/MaaNTE",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "maante neverness to everness nte automation assistant maa framework github download free bot auto fishing skip dialogue daily rewards windows 11 MaaNTE 异环小助手，由 MAAFramework 强力驱动！QQ交流群: 713114598"
-  },
-  {
-    "repo": "brendanhogan/hermitclaw",
+    "repo": "scheidydude/codeindex",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "Repo dependency analyzer with **blast-radius impact scoring** for AI-assisted development."
   },
   {
-    "repo": "LocoreMind/locoagent",
+    "repo": "fivetaku/fablize",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "AI-powered social media agent with real browser automation"
+    "language": "Shell",
+    "description": "A Claude Code plugin that makes Opus behave like Fable — completion, evidence, and verification enforced as procedure. Ships only what a Fable-vs-Opus comparison proved transferable."
   },
   {
-    "repo": "ltyzen/KMSAutoTool",
-    "branch": "main",
-    "language": "C++",
-    "description": "System license utility Windows product key manager Office license assistant Volume Licensing tool HWID management system deployment utility desktop OS setup enterprise license emulator digital license helper software repository installer package system verification tool."
+    "repo": "safishamsi/graphify",
+    "branch": "v3",
+    "language": "Python",
+    "description": "AI coding assistant skill (Claude Code, Codex, OpenCode, OpenClaw). Turn any folder of code, docs, papers, or images into a queryable knowledge graph"
   },
   {
-    "repo": "evanphi7/lighthouse-router",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Off-chain DEX route discovery on Solana — pool decoders, multi-hop quoting, and arbitrage cycle detection"
-  },
-  {
-    "repo": "Quorinex/Freebuff2API",
+    "repo": "spf13/cobra",
     "branch": "main",
     "language": "Go",
-    "description": "🚀 OpenAI-compatible Freebuff proxy with dynamic free-agent tracking, token rotation, and ready-to-use Docker deployment."
+    "description": "A Commander for modern Go CLI interactions"
   },
   {
-    "repo": "openabdev/openab",
+    "repo": "0xSero/glm-5.2-sm120",
+    "branch": "main",
+    "language": "Shell",
+    "description": "GLM-5.2-NVFP4-REAP-469B serving on SM120 (4× RTX PRO 6000 Blackwell) — one-command vLLM launch recipe, 250K context, DeepSeek Sparse Attention + MTP speculative decode"
+  },
+  {
+    "repo": "adammiribyan/zeroboot",
     "branch": "main",
     "language": "Rust",
-    "description": "A lightweight, secure, cloud-native ACP harness that bridges Discord and any ACP-compatible coding CLI."
+    "description": "Sub-millisecond VM sandboxes for AI agents via copy-on-write forking"
   },
   {
-    "repo": "get-Lucid/Lucid",
+    "repo": "jackwener/wx-cli",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "An intelligence layer grounding autonomous agents in verified, real-time knowledge at scale."
+    "language": "Rust",
+    "description": "WeChat local data CLI with daemon architecture"
   },
   {
-    "repo": "GHJJ123/brainrotguard",
-    "branch": "main",
+    "repo": "liranringel/ddtree",
+    "branch": "master",
     "language": "Python",
-    "description": "YouTube approval system for kids — parent approves via Telegram, kid watches via web UI"
-  },
-  {
-    "repo": "godotengine/godot",
-    "branch": "master",
-    "language": "C++",
-    "description": "Godot Engine – Multi-platform 2D and 3D game engine"
-  },
-  {
-    "repo": "square/retrofit",
-    "branch": "master",
-    "language": "HTML",
-    "description": "A type-safe HTTP client for Android and the JVM"
-  },
-  {
-    "repo": "cheeriojs/cheerio",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML."
-  },
-  {
-    "repo": "ryanmcdermott/clean-code-javascript",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Clean Code concepts adapted for JavaScript"
-  },
-  {
-    "repo": "Pathos0925/SatoshiGuesser",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Roll for lost bitcoin."
-  },
-  {
-    "repo": "softmatcha/softmatcha2",
-    "branch": "main",
-    "language": "Python",
-    "description": "A fast and soft pattern search for trillion-scale corpora."
-  },
-  {
-    "repo": "cH1LLa/Photoshop-v27.6",
-    "branch": "main",
-    "language": "C++",
-    "description": "Adobe Photoshop v27.6 Download April 2026 Release New Features AI Rotate Object Reflection Removal Tool Firefly Image 5 Gemini 3.1 Integration Generative Fill Multi Reference Images Fix Stutter Remove Distractions Tutorial 4K Upscaling Creative Cloud Update Photography Plan Best Photo Editor 2026 Free Trial Latest Build"
-  },
-  {
-    "repo": "ircfspace/teleMirror",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Iran"
-  },
-  {
-    "repo": "5ec1cff/FuseFixer",
-    "branch": "master",
-    "language": "C",
     "description": ""
   },
   {
-    "repo": "zoontek/react-native-bootsplash",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "🚀 Show a splash screen during app startup. Hide it when you are ready."
-  },
-  {
-    "repo": "youssofal/MTPLX",
+    "repo": "abi/screenshot-to-code",
     "branch": "main",
     "language": "Python",
-    "description": "Native MTP Speculative Decoding On Apple Silicon | 2x - 2.5x decode TPS increase at temp 0.6 | MLX-native, OpenAI API/Anthropic-compatible serving, no external drafter."
+    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)"
+  },
+  {
+    "repo": "warpdot-dev/composio",
+    "branch": "next",
+    "language": "TypeScript",
+    "description": "typescript python sdk ai-agents anthropic openapi langchain openai-agents llamaindex mastra vercel-ai mcp oauth saas llm integrations agent-tools automation cloudflare google-gemini tooling rag multi-provider developer-sdk composable-actions webhook-triggers"
+  },
+  {
+    "repo": "Mibayy/token-savior",
+    "branch": "main",
+    "language": "Python",
+    "description": "Token-efficient structural codebase MCP server for AI-assisted development"
+  },
+  {
+    "repo": "KAOPU-XiaoPu/web-design",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Claude Code SKILL for designing beautiful, consistent web pages — spec first, code second."
+  },
+  {
+    "repo": "flowapi-net/flow-llm-router",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Ultimate Token Saver"
+  },
+  {
+    "repo": "CrewSX/polymarket-esports-trading-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Automated prediction market trading bot for Polymarket esports markets — LoL, Dota 2, CS2, Valorant, Rainbow Six, Call of Duty, Mobile Legends, StarCraft II & Overwatch."
+  },
+  {
+    "repo": "actionbook/ascent-research",
+    "branch": "main",
+    "language": "Rust",
+    "description": "research cli for agent"
+  },
+  {
+    "repo": "WerWolv/ImHex",
+    "branch": "master",
+    "language": "C++",
+    "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM."
+  },
+  {
+    "repo": "ynsmroztas/AndroHunter",
+    "branch": "main",
+    "language": "Java",
+    "description": "AndroHunter"
+  },
+  {
+    "repo": "pola-rs/polars",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Extremely fast Query Engine for DataFrames, written in Rust"
+  },
+  {
+    "repo": "antirez/ds4",
+    "branch": "main",
+    "language": "C",
+    "description": "DeepSeek 4 Flash local inference engine for Metal"
   }
 ]
