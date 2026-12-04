@@ -1,146 +1,146 @@
 [
   {
-    "repo": "vanroon/Pet-Simulator-99-Auto-Farm-Trainer-2026-Prime",
+    "repo": "google/mediapipe",
+    "branch": "master",
+    "language": "C++",
+    "description": "Cross-platform, customizable ML solutions for live and streaming media."
+  },
+  {
+    "repo": "expo/expo",
     "branch": "main",
+    "language": "TypeScript",
+    "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
+  },
+  {
+    "repo": "itcaat/mtproto-installer",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Ускоритель телеграм =)"
+  },
+  {
+    "repo": "langchain-ai/langchain",
+    "branch": "master",
     "language": "Python",
-    "description": "Maximize your efficiency in Pet Simulator 99 with the Prime auto trainer. From coin collection to Backrooms League rewards, everything is automated. Safe and undetectable."
+    "description": "🦜🔗 The platform for reliable agents."
   },
   {
-    "repo": "ReactiveX/RxAndroid",
-    "branch": "3.x",
-    "language": "Java",
-    "description": "RxJava bindings for Android"
-  },
-  {
-    "repo": "asonglin/crypto-liquidity-ai-trading-bot",
+    "repo": "diepvantien/Tiktok-Pro-Tools",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Crypto liquidity detection & algorithmic trading bot. Order book analysis, stop-loss clusters, liquidity sweeps. Multi-exchange (Binance, Bybit, Kraken, OKX). Trading signals, quant research, market microstructure."
-  },
-  {
-    "repo": "jackwener/bilibili-cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CLI for Bilibili — browse videos, users, favorites from the terminal 📺"
-  },
-  {
-    "repo": "react-native-webview/react-native-webview",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "React Native Cross-Platform WebView"
-  },
-  {
-    "repo": "scheidydude/codeindex",
-    "branch": "main",
-    "language": "Python",
-    "description": "Repo dependency analyzer with **blast-radius impact scoring** for AI-assisted development."
-  },
-  {
-    "repo": "fivetaku/fablize",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A Claude Code plugin that makes Opus behave like Fable — completion, evidence, and verification enforced as procedure. Ships only what a Fable-vs-Opus comparison proved transferable."
-  },
-  {
-    "repo": "safishamsi/graphify",
-    "branch": "v3",
-    "language": "Python",
-    "description": "AI coding assistant skill (Claude Code, Codex, OpenCode, OpenClaw). Turn any folder of code, docs, papers, or images into a queryable knowledge graph"
-  },
-  {
-    "repo": "spf13/cobra",
-    "branch": "main",
-    "language": "Go",
-    "description": "A Commander for modern Go CLI interactions"
-  },
-  {
-    "repo": "0xSero/glm-5.2-sm120",
-    "branch": "main",
-    "language": "Shell",
-    "description": "GLM-5.2-NVFP4-REAP-469B serving on SM120 (4× RTX PRO 6000 Blackwell) — one-command vLLM launch recipe, 250K context, DeepSeek Sparse Attention + MTP speculative decode"
-  },
-  {
-    "repo": "adammiribyan/zeroboot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Sub-millisecond VM sandboxes for AI agents via copy-on-write forking"
-  },
-  {
-    "repo": "jackwener/wx-cli",
-    "branch": "main",
-    "language": "Rust",
-    "description": "WeChat local data CLI with daemon architecture"
-  },
-  {
-    "repo": "liranringel/ddtree",
-    "branch": "master",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "abi/screenshot-to-code",
+    "repo": "h5bp/html5-boilerplate",
     "branch": "main",
-    "language": "Python",
-    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)"
+    "language": "JavaScript",
+    "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites."
   },
   {
-    "repo": "warpdot-dev/composio",
-    "branch": "next",
-    "language": "TypeScript",
-    "description": "typescript python sdk ai-agents anthropic openapi langchain openai-agents llamaindex mastra vercel-ai mcp oauth saas llm integrations agent-tools automation cloudflare google-gemini tooling rag multi-provider developer-sdk composable-actions webhook-triggers"
-  },
-  {
-    "repo": "Mibayy/token-savior",
-    "branch": "main",
-    "language": "Python",
-    "description": "Token-efficient structural codebase MCP server for AI-assisted development"
-  },
-  {
-    "repo": "KAOPU-XiaoPu/web-design",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Claude Code SKILL for designing beautiful, consistent web pages — spec first, code second."
-  },
-  {
-    "repo": "flowapi-net/flow-llm-router",
-    "branch": "main",
-    "language": "Python",
-    "description": "The Ultimate Token Saver"
-  },
-  {
-    "repo": "CrewSX/polymarket-esports-trading-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automated prediction market trading bot for Polymarket esports markets — LoL, Dota 2, CS2, Valorant, Rainbow Six, Call of Duty, Mobile Legends, StarCraft II & Overwatch."
-  },
-  {
-    "repo": "actionbook/ascent-research",
-    "branch": "main",
-    "language": "Rust",
-    "description": "research cli for agent"
-  },
-  {
-    "repo": "WerWolv/ImHex",
+    "repo": "aikorea/awesome-rl",
     "branch": "master",
-    "language": "C++",
-    "description": "🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM."
+    "language": "Other",
+    "description": "Reinforcement learning resources curated"
   },
   {
-    "repo": "ynsmroztas/AndroHunter",
+    "repo": "n0de-sudo/Cloudflare-Tools",
     "branch": "main",
-    "language": "Java",
-    "description": "AndroHunter"
+    "language": "Batchfile",
+    "description": "Cloudflare WARP代理节点的一些工具。"
   },
   {
-    "repo": "pola-rs/polars",
+    "repo": "mroboff/vm-curator",
     "branch": "main",
     "language": "Rust",
-    "description": "Extremely fast Query Engine for DataFrames, written in Rust"
+    "description": "vm-curator is a fast and friendly TUI to build and manage QEMU/KVM virtual machines in Linux. It does not rely on libvirt, which means 3D acceleration (para-virtualized, not pass-through) works for NVIDIA GPUs."
   },
   {
-    "repo": "antirez/ds4",
+    "repo": "leonyx007/Polymarket-Sports-Arbitrage-Bot",
     "branch": "main",
-    "language": "C",
-    "description": "DeepSeek 4 Flash local inference engine for Metal"
+    "language": "TypeScript",
+    "description": "Polymarket Sports Trading Bot | Polymarket Arbitrage Trading Bot | Polymarket Trading Bot | Polymarket Sports Trading Bot | Polymarket Sports Arbitrage Trading Bot | Polymarket NBA Trading Bot | Polymarket Sports Trading Bot | Polymarket Arbitrage Trading Bot |Polymarket Arbitrage Bot | Polymarket Trading Bot | Polymarket-Sports-Arbitrage-Bot"
+  },
+  {
+    "repo": "andyhuo520/rf-detr-detection",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "基于 RF-DETR 的浏览器端实时目标检测应用"
+  },
+  {
+    "repo": "sharkdp/fd",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A simple, fast and user-friendly alternative to 'find'"
+  },
+  {
+    "repo": "llmsresearch/paperbanana",
+    "branch": "main",
+    "language": "Python",
+    "description": "Open source implementation and extension of Google Research’s PaperBanana for automated academic figures, diagrams, and research visuals, expanded to new domains like slide generation."
+  },
+  {
+    "repo": "Sorathiya123/claude-ai-free-desktop-app",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "free claude code ai github  desktop pc windows linux macOS proxy server anthropic free api local llm router nvidia nim openrouter deepseek ollama lm studio vscode extension jetbrains cli terminal coding assistant"
+  },
+  {
+    "repo": "GHJJ123/brainrotguard",
+    "branch": "main",
+    "language": "Python",
+    "description": "YouTube approval system for kids — parent approves via Telegram, kid watches via web UI"
+  },
+  {
+    "repo": "jgarzik/apython",
+    "branch": "main",
+    "language": "Assembly",
+    "description": "Accelerated Asm Python"
+  },
+  {
+    "repo": "Ch1rpy2613/Mirrai",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "NVIDIA/NeMo",
+    "branch": "main",
+    "language": "Python",
+    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)"
+  },
+  {
+    "repo": "SamNet-dev/paqctl",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Unified proxy manager for bypassing firewalls - supports Paqet (KCP/raw socket) and GFW-Knocker (violated TCP/QUIC) with dual-backend simultaneous operation"
+  },
+  {
+    "repo": "perplexityai/bumblebee",
+    "branch": "main",
+    "language": "Go",
+    "description": "Read-only inventory collector for package, extension, and developer-tool metadata on macOS and Linux developer endpoints, built for fast supply-chain exposure checks."
+  },
+  {
+    "repo": "judithsulfan/trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot bot"
+  },
+  {
+    "repo": "manojmidhul92-art/Umbrella-HWID",
+    "branch": "main",
+    "language": "C++",
+    "description": "Advanced HWID changer. Bypass Vanguard, EAC, BattlEye, Ricochet. Features: Disk serials spoofing, BIOS/Baseboard UUID change, MAC address randomize, Monitor ID masking. Registry cleaner, trace remover, permanent/temporary mode. Kernel-level protection, one-click spoofer, anti-cheat bypass."
+  },
+  {
+    "repo": "WenyuChiou/awesome-agentic-ai-zh",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI Agent 中文學習地圖 — 從零開始的結構化學習路徑，每階段有必做練習跟必修閱讀。三語對照（繁中／简中／English）。歡迎社群一起貢獻、優化內容。"
+  },
+  {
+    "repo": "JeanDupuis68/polymarket-copytrade",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🌿polymarket copy trade polymarket copytrading bot copytrading polymarket polymarket copy trade polymarket copytrading bot copytrading polymarket polymarket copy trade polymarket copytrading bot copytrading polymarket polymarket copy trade polymarket copytrading bot copytrading polymarket polymarket copy trade polymarket copytrading bot copytrading"
   }
 ]

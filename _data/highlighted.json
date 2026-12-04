@@ -1,8 +1,8 @@
 {
-  "repo": "Rituwijaya/topaz-video-ai-5",
+  "repo": "gminustwo/mgs-snakes",
   "branch": "main",
-  "language": "Rust",
-  "description": "Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K, removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.",
-  "stars": 330,
-  "forks": 0
+  "language": "C++",
+  "description": "Metal Gear Solid: The Twin Snakes (GameCube) as a native PC port, by static recompilation. Bring your own discs.",
+  "stars": 333,
+  "forks": 10
 }
