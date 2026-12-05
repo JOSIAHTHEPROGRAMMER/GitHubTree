@@ -1,146 +1,146 @@
 [
   {
-    "repo": "gridex/gridex",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A native macOS / windows database IDE built with Swift and AppKit. Connect to PostgreSQL, MySQL, SQLite, and Redis from a single app with a fast, keyboard-driven interface."
-  },
-  {
-    "repo": "openfi-dao/kalshi-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot"
-  },
-  {
-    "repo": "lewislulu/html-ppt-skill",
-    "branch": "main",
-    "language": "HTML",
-    "description": "HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for building professional HTML presentations"
-  },
-  {
-    "repo": "Snaplii-Inc/agent-to-merchant-payments",
+    "repo": "niyouqianma/workbuddy2api-hub",
     "branch": "main",
     "language": "Python",
-    "description": "Payments are broken for AI agents.  Snaplii unlocks real-world commerce with a safe, tokenized payment layer — powered by 500+ merchant gift cards — and is the only one that actually saves you money (up to 10% per transaction), on top of any existing deals or promotions."
+    "description": "WorkBuddy2API-Hub - OpenAI-compatible local gateway"
   },
   {
-    "repo": "jasonkneen/tiny-world-builder",
-    "branch": "main",
-    "language": "HTML",
-    "description": "tiny-world-builder"
-  },
-  {
-    "repo": "yapeth/MaaNTE",
+    "repo": "heri1845/Polymarket-trading-tool",
     "branch": "main",
     "language": "TypeScript",
-    "description": "maante neverness to everness nte automation assistant maa framework github download free bot auto fishing skip dialogue daily rewards windows 11 MaaNTE 异环小助手，由 MAAFramework 强力驱动！QQ交流群: 713114598"
+    "description": "polymarket trading bot. polymarket copy trading bot"
   },
   {
-    "repo": "vakovalskii/codedash",
+    "repo": "LilanOvO/Auto-Resubmit",
+    "branch": "main",
+    "language": "Python",
+    "description": "🚀 Automated & lossless LaTeX paper migration tool. Instantly convert your Overleaf source between top-tier AI conference templates (NeurIPS, ICLR, ACL等). 一键无损转换顶会论文格式！解决转投时的排版折磨，完美保留公式、图表与引用，让科研人员专注研究而非排版。"
+  },
+  {
+    "repo": "iamzifei/bookmark-is-learned",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Termius-style browser dashboard for Claude Code & Codex sessions. View, search, resume, tag, and manage all your AI coding sessions."
+    "description": "收藏到就是学到，解决光收藏不看的问题。收藏的当下立刻学习或者丢弃"
   },
   {
-    "repo": "RafliAbdulHaliim/sylenth-1-enhancement-suite",
+    "repo": "vibe-music/vibe-music-web",
     "branch": "main",
-    "language": "HTML",
-    "description": "Sylenth 1 configuration utility: standalone desktop setup, ready to run"
+    "language": "JavaScript",
+    "description": "Open-source cloud music player with a bring-your-own-music model. Local control, optional sync, zero platform dependency."
   },
   {
-    "repo": "r14dd/patent",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A prior-art search for your code ideas. Stop building what already exists."
-  },
-  {
-    "repo": "Wendor/teapod-stream",
-    "branch": "master",
-    "language": "Dart",
-    "description": ""
-  },
-  {
-    "repo": "mliu98/awesome-human-distillation",
-    "branch": "main",
-    "language": "Python",
-    "description": "A curated catalog of human distillliation agent skills"
-  },
-  {
-    "repo": "val1813/kwcode",
-    "branch": "master",
-    "language": "Python",
-    "description": "一个能持续增强本地开源模型的cli，专门为本地部署模型优化的coding窗口。目前仍然处于mvp未能大规模测试和端到端跑通，欢迎指正🙏🏻🙏🏻🙏🏻"
-  },
-  {
-    "repo": "zyn26/minimax-m3-desktop-app-free-api",
-    "branch": "main",
-    "language": "Go",
-    "description": "minimax m3 free model  ai model free  api  large language model llm 1m context window sparse attention msa architecture native multimodality computer use computer control autonomous coding assistant agentic ai framework swe bench pro software engineering workflow automation multi agent hugging face  api access local llm inference"
-  },
-  {
-    "repo": "incursi0n/GodPotatoBOF",
-    "branch": "main",
-    "language": "C",
-    "description": "Cobalt Strike BOF used to perform privilege escalation by exploiting the SeImpersonate privilege. Based on the original GodPotato PoC by BeichenDream."
-  },
-  {
-    "repo": "gothic-remake/Gothic-1-Remake-Release",
+    "repo": "Udacity-ai/pumpfun-ai-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "gothic 1 remake release date free download windows global launch times thq nordic alkimia interactive unreal engine 5 steam pc ps5 xbox series x s gameplay system requirements trailer pre order collectors edition official launch 2026"
+    "description": "OpenAI-powered Pump.fun comment automation on Solana. Thread engagement, proxy support, wallet modes, and local data.json comment bank. ISC. ai trading bot, pumpfun trading bot, trading bot, pumfun ai trading bot,ai trading bot, pumpfun trading bot, trading bot, pumfun ai trading bot,ai trading bot, pumpfun trading bot, trading bot, pumfun trading"
   },
   {
-    "repo": "vorssaint/vorssaint-utils",
+    "repo": "Prismer-AI/Prismer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Open Source OpenAI Prism Alternative"
+  },
+  {
+    "repo": "kristelTech/make_me_a_meme",
+    "branch": "main",
+    "language": "Python",
+    "description": "This repository detects your facial expressions and matches you with a famous meme."
+  },
+  {
+    "repo": "QLHazyCoder/codex-oauth-automation-extension",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Chrome扩展：支持OpenAI OAuth注册、验证码获取、CPA回调验证与自动恢复"
+  },
+  {
+    "repo": "dockur/proxmox",
+    "branch": "master",
+    "language": "Shell",
+    "description": "Proxmox inside a Docker container."
+  },
+  {
+    "repo": "YunjueTech/Yunjue-Agent",
+    "branch": "main",
+    "language": "Python",
+    "description": "Yunjue Agent: A Fully Reproducible, Zero-Start In-Situ Self-Evolving Agent System for Open-Ended Tasks"
+  },
+  {
+    "repo": "actuallyepic/background-computer-use",
     "branch": "main",
     "language": "Swift",
     "description": ""
   },
   {
-    "repo": "shreyashankar/plain-writing-skill",
+    "repo": "Polymarket-Trading-kit/sports-trading-bot",
     "branch": "main",
-    "language": "HTML",
-    "description": "A plain-language writing skill for AI agents, with a revision view that shows what changed."
+    "language": "TypeScript",
+    "description": "sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot on polymarket sports trading bot"
   },
   {
-    "repo": "watchtowrlabs/watchTowr-vs-cPanel-WHM-AuthBypass-to-RCE.py",
+    "repo": "web3-storage/web3.storage",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "DEPRECATED ⁂ The simple file storage service for IPFS & Filecoin"
+  },
+  {
+    "repo": "1186258278/OpenClawChineseTranslation",
+    "branch": "main",
+    "language": "Shell",
+    "description": "🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文 | 全流程搭建教程，以及排错指南！"
+  },
+  {
+    "repo": "OpenMOSS/MOVA",
     "branch": "main",
     "language": "Python",
+    "description": "MOVA: Towards Scalable and Synchronized Video–Audio Generation"
+  },
+  {
+    "repo": "TencentYoutuResearch/T2I-L2P",
+    "branch": "main",
+    "language": "Python",
+    "description": "Code for L2P: Unlocking Latent Potential for Pixel Generation"
+  },
+  {
+    "repo": "dtnewman/burn-baby-burn",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Be the most productive engineer on your team 🚀🚀🚀"
+  },
+  {
+    "repo": "omnimind-ai/OmniInfer",
+    "branch": "main",
+    "language": "C++",
+    "description": "Cross-platform LLM inference framework for efficient edge deployment"
+  },
+  {
+    "repo": "GitFrog1111/badclaude",
+    "branch": "main",
+    "language": "HTML",
     "description": ""
   },
   {
-    "repo": "cornel-pe/online-casino-platform-backend",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "This backend powers a modern crypto-enabled betting platform. It is designed for fast gameplay, real-time community, and serious risk control – without sacrificing developer friendliness."
-  },
-  {
-    "repo": "swc-project/swc",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Rust-based platform for the Web"
-  },
-  {
-    "repo": "Aladdin-IT/MaaNTE",
-    "branch": "main",
-    "language": "C++",
-    "description": "MaaNTE download Arknights automation assistant daily tasks infrastructure base management recruitment OCR scripts farming resource planner auto-deploy strategy helper open source tool."
-  },
-  {
-    "repo": "uber-go/zap",
-    "branch": "master",
-    "language": "Go",
-    "description": "Blazing fast, structured, leveled logging in Go."
-  },
-  {
-    "repo": "2latemc/JustAnotherMusicClient",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A desktop music client that integrates with YouTube Music for Windows and MacOS. Independent and not affiliated with, endorsed by, or sponsored by YouTube or Google."
-  },
-  {
-    "repo": "ryfineZ/codex-session-patcher",
+    "repo": "sparkyniner/DRISH-X-Satellite-powered-freight-intelligence-",
     "branch": "main",
     "language": "Python",
-    "description": "A lightweight Python tool to clean AI refusal responses from Codex CLI session files"
+    "description": "Detect, count, and track truck traffic on any highway on Earth using nothing but free Sentinel-2 imagery and a browser."
+  },
+  {
+    "repo": "virgiliojr94/book-to-skill",
+    "branch": "master",
+    "language": "Python",
+    "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work."
+  },
+  {
+    "repo": "KenKaneki18/CloakBrowser",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "CloakBrowser: Anti-detect browser download, browser fingerprinting spoofing, multi-accounting tool, Canvas WebGL modification. Proxy manager HTTP SOCKS5, cookie isolation, session import export, user-agent switcher. Puppeteer Playwright automation API, profile sharing, web scraping, free."
+  },
+  {
+    "repo": "fastai/fastbook",
+    "branch": "master",
+    "language": "Jupyter Notebook",
+    "description": "The fastai book, published as Jupyter Notebooks"
   }
 ]

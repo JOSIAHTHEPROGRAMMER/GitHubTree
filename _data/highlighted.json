@@ -1,8 +1,8 @@
 {
-  "repo": "zellige-ai/basinkv",
+  "repo": "CabbirdAP/Kibo",
   "branch": "main",
-  "language": "Python",
-  "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
-  "stars": 198,
-  "forks": 15
+  "language": "C++",
+  "description": "《蓝色星原: 旅谣》开源辅助工具 by Cabbird Team",
+  "stars": 240,
+  "forks": 59
 }
