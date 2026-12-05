@@ -1,8 +1,8 @@
 {
-  "repo": "gminustwo/mgs-snakes",
+  "repo": "zellige-ai/basinkv",
   "branch": "main",
-  "language": "C++",
-  "description": "Metal Gear Solid: The Twin Snakes (GameCube) as a native PC port, by static recompilation. Bring your own discs.",
-  "stars": 333,
-  "forks": 10
+  "language": "Python",
+  "description": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+  "stars": 198,
+  "forks": 15
 }
