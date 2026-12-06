@@ -1,146 +1,146 @@
 [
   {
-    "repo": "KAOPU-XiaoPu/web-design",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Claude Code SKILL for designing beautiful, consistent web pages — spec first, code second."
-  },
-  {
-    "repo": "mrphrazer/agentic-malware-analysis",
-    "branch": "main",
-    "language": "YARA",
-    "description": "Agentic malware analysis environment with MCP-connected disassemblers, RE tooling, and structured workflows for Claude Code and Codex CLI."
-  },
-  {
-    "repo": "apechurch/polymarket-copy-trading-bot",
+    "repo": "coolbbcamp/Pons-v2-Multi-Wallet-Volume-Bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket copytrading bot A TypeScript/Node bot that mirrors a target Polymarket trader’s activity polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymar"
+    "description": "A production-oriented CLI for generating on-chain trading volume on the **Pons v2** bonding curve on **Robinhood Chain**. The bot coordinates multiple funded wallets through automated buy-and-sell cycles, with configurable sizing, timing, budget controls, and graduation safeguards."
   },
   {
-    "repo": "open-telemetry/opentelemetry-js",
+    "repo": "Szili1994/create-aeronautics-minecraft-mod",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenTelemetry JavaScript Client"
+    "language": "Java",
+    "description": "aeronautics create minecraft mod github modrinth curseforge create addon sable physics engine simulated offroad airships planes drones vehicles contraptions neoforge forge 1.21.1 1.20.1 download latest version 2026 setup guide tutorial release free multiplayer server performance optimization fps fix error crash**"
   },
   {
-    "repo": "nextlevelbuilder/goclaw",
-    "branch": "main",
+    "repo": "go-pg/pg",
+    "branch": "master",
     "language": "Go",
-    "description": "Multi-agent AI gateway with teams, delegation & orchestration. Single Go binary, 11+ LLM providers, 5 channels."
+    "description": "Golang ORM with focus on PostgreSQL features and performance"
   },
   {
-    "repo": "Paidax01/math-curve-loaders",
+    "repo": "HumeAI/tada",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "A lightweight gallery of mathematical curve based loading animations with modal previews, formulas, and copyable code snippets."
+    "language": "Jupyter Notebook",
+    "description": "Open Source Speech Language Model"
   },
   {
-    "repo": "kgoedecke/doop",
+    "repo": "elastic/logstash",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in."
+    "language": "Java",
+    "description": "Logstash - transport and process your logs, events, or other data"
   },
   {
-    "repo": "EXXETA/exxperts",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Persistent AI rooms with governed, approval-gated memory: local-first, on your machine."
-  },
-  {
-    "repo": "SamNet-dev/dnstm-setup",
+    "repo": "JetBrains/kotlin",
     "branch": "master",
+    "language": "Kotlin",
+    "description": "The Kotlin Programming Language."
+  },
+  {
+    "repo": "rs/zerolog",
+    "branch": "master",
+    "language": "Go",
+    "description": "Zero Allocation JSON Logger"
+  },
+  {
+    "repo": "LeoYeAI/openclaw-guardian",
+    "branch": "main",
     "language": "Shell",
-    "description": "Interactive setup wizard for dnstm — automated DNS-based network configuration"
+    "description": "🛡️ Guardian watchdog for OpenClaw Gateway — auto-monitor, self-repair via doctor --fix, git-based rollback, daily snapshots, and Discord alerts. Powered by MyClaw.ai"
   },
   {
-    "repo": "brackets-cont/brackets",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "An open source code editor for the web, written in JavaScript, HTML and CSS."
-  },
-  {
-    "repo": "Flowseal/tg-ws-proxy",
-    "branch": "main",
-    "language": "Python",
-    "description": "Local SOCKS5 proxy server for partial bypassing of Telegram loading"
-  },
-  {
-    "repo": "microsoft/Web-Dev-For-Beginners",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer"
-  },
-  {
-    "repo": "V0id-v2/Void-Tools-v2.0",
-    "branch": "main",
-    "language": "Python",
-    "description": "Python terminal multitool — OSINT, Discord, web & network utilities. Rich TUI, 13 themes, remote updates. Educational use only."
-  },
-  {
-    "repo": "CreoleVR/QuestLHSync",
-    "branch": "master",
-    "language": "C++",
-    "description": "Lighthouse trackers and controllers aligned to a rooted Quest's or Steam Frame's own tracking, from its cameras seeing SteamVR base stations"
-  },
-  {
-    "repo": "Pixel20646/vulkan-directx-compatibility-layer",
-    "branch": "main",
-    "language": "C++",
-    "description": "Open-source Vulkan translation layer for Direct3D 8, 9, 10 and 11 gaming on Linux with Wine compatibility."
-  },
-  {
-    "repo": "facebookresearch/faiss",
-    "branch": "main",
-    "language": "C++",
-    "description": "A library for efficient similarity search and clustering of dense vectors."
-  },
-  {
-    "repo": "zy-zmc/tianming-novel-ai-writer",
+    "repo": "actions/runner",
     "branch": "main",
     "language": "C#",
-    "description": "天命 — AI网文创作系统 | 12维事实快照 · 9类变更声明 · 6道生成门禁 | 写到3000章依然连贯，不靠模型记忆，靠每章状态回写"
+    "description": "The Runner for GitHub Actions :rocket:"
   },
   {
-    "repo": "gradio-app/gradio",
+    "repo": "github/copilot-docs",
+    "branch": "main",
+    "language": "Other",
+    "description": "Documentation for GitHub Copilot"
+  },
+  {
+    "repo": "amet2901/asterdex-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Automated Crypto Trading Bot on Aster DEX"
+  },
+  {
+    "repo": "Aliothmoon/MAA-Meow",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "《明日方舟》小助手Android版，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients."
+  },
+  {
+    "repo": "glommer/codemogger",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Codemogger is a code indexing library and MCP server for AI coding agents"
+  },
+  {
+    "repo": "marketingjuliancongdanh79-pixel/skill-generator",
     "branch": "main",
     "language": "Python",
-    "description": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!"
+    "description": "Bộ công cụ tạo AI Skill từ ý tưởng — Dành cho Antigravity, Claude Code, Cursor, Windsurf. Đánh giá 100/100 S-tier."
   },
   {
-    "repo": "ant-design/ant-design-mobile",
+    "repo": "ruffle-rs/ruffle",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A Flash Player emulator written in Rust"
+  },
+  {
+    "repo": "Pythagora-io/gpt-pilot",
+    "branch": "main",
+    "language": "Python",
+    "description": "The first real AI developer"
+  },
+  {
+    "repo": "Uniswap/v2-core",
     "branch": "master",
     "language": "TypeScript",
-    "description": "Essential UI blocks for building mobile web apps."
+    "description": "🦄 🦄  Core smart contracts of Uniswap V2"
   },
   {
-    "repo": "hiragram/agent-workspace",
+    "repo": "EbookFoundation/free-programming-books",
+    "branch": "main",
+    "language": "Python",
+    "description": ":books: Freely available programming books"
+  },
+  {
+    "repo": "sightflow-dev/sightflow-desktop-agent",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "PyCQA/flake8",
+    "branch": "main",
+    "language": "Python",
+    "description": "flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code."
+  },
+  {
+    "repo": "FreeCAD/FreeCAD",
+    "branch": "main",
+    "language": "C++",
+    "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler."
+  },
+  {
+    "repo": "lerna/lerna",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository."
+  },
+  {
+    "repo": "amneziawg-mikrotik/awg-proxy",
     "branch": "main",
     "language": "Go",
     "description": ""
   },
   {
-    "repo": "RuizeLyu/paper-dl",
+    "repo": "opentofu/opentofu",
     "branch": "main",
-    "language": "Python",
-    "description": "Download arxiv PDFs from PaSa search results for local AI-powered literature analysis."
-  },
-  {
-    "repo": "paperclipai/paperclip",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Open-source orchestration for zero-human companies"
-  },
-  {
-    "repo": "drakolordx7/pokopia-recomp",
-    "branch": "main",
-    "language": "C++",
-    "description": "Pokémon Pokopia (Switch 2) recompiled to run natively on Windows."
-  },
-  {
-    "repo": "rust-lang/rust",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Empowering everyone to build reliable and efficient software."
+    "language": "Go",
+    "description": "OpenTofu lets you declaratively manage your cloud infrastructure."
   }
 ]

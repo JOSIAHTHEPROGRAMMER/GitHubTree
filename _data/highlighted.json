@@ -1,8 +1,8 @@
 {
-  "repo": "calfus-hackathon-ep26-h2/Veyronix",
+  "repo": "igorsyrbu/openboard",
   "branch": "main",
-  "language": "Python",
-  "description": "A featured project on GitHubTree.",
-  "stars": 202,
-  "forks": 0
+  "language": "Swift",
+  "description": "A native macOS project management tool",
+  "stars": 276,
+  "forks": 57
 }
