@@ -1,8 +1,8 @@
 {
-  "repo": "igorsyrbu/openboard",
+  "repo": "aels/redcat",
   "branch": "main",
-  "language": "Swift",
-  "description": "A native macOS project management tool",
-  "stars": 276,
-  "forks": 57
+  "language": "Python",
+  "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
+  "stars": 194,
+  "forks": 56
 }
