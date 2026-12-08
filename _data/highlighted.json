@@ -1,8 +1,8 @@
 {
-  "repo": "aels/redcat",
+  "repo": "agnogad/ohmyrust",
   "branch": "main",
-  "language": "Python",
-  "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
-  "stars": 194,
-  "forks": 56
+  "language": "JavaScript",
+  "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+  "stars": 244,
+  "forks": 14
 }

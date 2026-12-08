@@ -1,146 +1,146 @@
 [
   {
-    "repo": "togethercomputer/tev1",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open-weight, Jev-inspired decision model finetuned on top of Qwen3.5 4B"
-  },
-  {
-    "repo": "accius/openhamclock",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "The original HamClock will cease to function in June 2026. OpenHamClock aims to carry on Elwood's legacy with a modern, open-source implementation that the community can maintain and improve together."
-  },
-  {
-    "repo": "GoogleCloudPlatform/golang-samples",
-    "branch": "main",
-    "language": "Go",
-    "description": "Sample apps and code written for Google Cloud in the Go programming language."
-  },
-  {
-    "repo": "mgks/GitHubTree",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
-  },
-  {
-    "repo": "AI4FinanceFoundation/coinbase-trading-bot",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "coinbase coinbase-api coinbase-bot advanced-trade cdp-api coinbase-pro trading-bot ema-crossover atr trend-filter paper-trading market-ioc typescript btc eth sol crypto algorithmic-trading automated-trading automated-crypto quant fintech risk-sizing zod nodejs esm open-source institutional retail spot hft api-keys portfolio tracker legacy-hmac"
-  },
-  {
-    "repo": "dreddnafious/thereisnospoon",
-    "branch": "main",
-    "language": "Python",
-    "description": "A machine learning primer built from first principles. For engineers who want to reason about ML systems the way they reason about software systems."
-  },
-  {
-    "repo": "fastify/fastify",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Fast and low overhead web framework, for Node.js"
-  },
-  {
-    "repo": "JudoChinX/rangarr",
-    "branch": "main",
-    "language": "Python",
-    "description": "Rangarr automates and staggers media searches across your Radarr, Sonarr, and Lidarr instances."
-  },
-  {
-    "repo": "jmerelnyc/Photo-agents",
-    "branch": "main",
-    "language": "Python",
-    "description": "Autonomous self-evolving agents. Vision-grounded layered memory and self-written skills for LLM agents that operate your computer."
-  },
-  {
-    "repo": "testing-library/react-testing-library",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "🐐 Simple and complete React DOM testing utilities that encourage good testing practices."
-  },
-  {
-    "repo": "Klotzkette/claude-fuer-deutsches-recht",
-    "branch": "main",
-    "language": "Python",
-    "description": "⚠️ Experimentelle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u.a.) – inzwischen verbessert und im Alltag getestet, aber weiterhin Experiment. Bitte selber ausprobieren, Issues/PRs willkommen! Keine Rechtsberatung. Mandatsgeheimnis (§§ 203/204 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co"
-  },
-  {
-    "repo": "Nightmare-Eclipse/GreenPlasma",
+    "repo": "electron/electron",
     "branch": "main",
     "language": "C++",
-    "description": "GreenPlasma Windows CTFMON Arbitrary Section Creation Elevation of Privileges Vulnerability"
+    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
   },
   {
-    "repo": "Ganso/refugiOS",
+    "repo": "Loki200399/india-itr-copilot",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "ayush-that/jiang-clips",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
+  },
+  {
+    "repo": "littlepeachs/NaturePanelForge",
+    "branch": "main",
+    "language": "Python",
+    "description": "NaturePanelForge is a code-first workflow for turning scientific figure images and open-access Nature-family papers into panel-level, executable plotting-code reconstruction tasks."
+  },
+  {
+    "repo": "Fullive-AI/Anima",
+    "branch": "main",
+    "language": "Python",
+    "description": "Make Every Hardware Intelligent — an open-source Agent OS for hardware intelligence"
+  },
+  {
+    "repo": "XTLS/Xray-core",
+    "branch": "main",
+    "language": "Go",
+    "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses."
+  },
+  {
+    "repo": "influxdata/influxdb",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Scalable datastore for metrics, events, and real-time analytics"
+  },
+  {
+    "repo": "microsoft/calculator",
+    "branch": "main",
+    "language": "C++",
+    "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows"
+  },
+  {
+    "repo": "ankitects/anki",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Anki is a smart spaced repetition flashcard program"
+  },
+  {
+    "repo": "tw93/Kami",
+    "branch": "main",
+    "language": "HTML",
+    "description": "👩‍🚒 Good content deserves good paper."
+  },
+  {
+    "repo": "Novaquant-labs/hyperliquid-trading-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
+  },
+  {
+    "repo": "theNetworkChuck/axios-attack-guide",
     "branch": "main",
     "language": "Shell",
-    "description": ""
+    "description": "Axios npm supply chain attack — detection scripts, IOCs, and protection guide"
   },
   {
-    "repo": "kettanaito/async-history-stack",
+    "repo": "Thiago-code-lab/aws-certified-solutions-architect-associate-brasil",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Arbitrary change history management in JavaScript."
+    "language": "HTML",
+    "description": "Repositório com recursos em Português (PT-BR) para estudos da certificação AWS Certified Solutions Architect - Associate (SAA-C03)"
   },
   {
-    "repo": "google-deepmind/alphageometry",
+    "repo": "0Chencc/clawgod",
     "branch": "main",
-    "language": "Python",
-    "description": "Solving olympiad geometry without human demonstrations."
+    "language": "PowerShell",
+    "description": "This is NOT a third-party Claude Code client. ClawGod is a runtime patch applied on top of the official Claude Code. It works with any version — as Claude Code updates, the patch continues to take effect"
   },
   {
-    "repo": "apkclaw-team/ApkClaw",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": ""
-  },
-  {
-    "repo": "qwikverse/qwik",
-    "branch": "main",
-    "language": "Other",
-    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
-  },
-  {
-    "repo": "resonancegnatassess/Lossless-Scaling",
-    "branch": "main",
-    "language": "Python",
-    "description": "Powerful upscaling and frame generation tool with LSFG technology for sharper visuals and higher FPS. One-command install."
-  },
-  {
-    "repo": "Wechat-ggGitHub/wechat-claude-code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Chat with Claude Code from WeChat - a Claude Code Skill"
-  },
-  {
-    "repo": "sirupsen/logrus",
+    "repo": "airbnb/lottie-web",
     "branch": "master",
-    "language": "Go",
-    "description": "Structured, pluggable logging for Go."
+    "language": "JavaScript",
+    "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/"
   },
   {
-    "repo": "sindresorhus/awesome-nodejs",
+    "repo": "hamelsmu/claude-review-loop",
     "branch": "main",
-    "language": "Other",
-    "description": ":zap: Delightful Node.js packages and resources"
+    "language": "Shell",
+    "description": "Claude Code plugin: automated code review loop with Codex"
   },
   {
-    "repo": "google/or-tools",
-    "branch": "stable",
-    "language": "C++",
-    "description": "Google's Operations Research tools:"
+    "repo": "THU-SI/Spatial-TTT",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official Implementation of Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
   },
   {
-    "repo": "chauncygu/collection-claude-code-source-code",
+    "repo": "webpack-contrib/css-loader",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "CSS Loader"
+  },
+  {
+    "repo": "sujitagarwal/multigravity-cli",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Run multiple Antigravity IDE profiles at the same time — each with its own accounts, settings, and extensions.  No more logging in and out. Just switch profiles instantly or use them all at once!"
+  },
+  {
+    "repo": "samanalalokaya/polymarket-copy-trading-bot",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
+  },
+  {
+    "repo": "kevinrgu/autoagent",
+    "branch": "main",
+    "language": "Python",
+    "description": "autonomous harness engineering"
+  },
+  {
+    "repo": "xiaotianfotos/skills",
+    "branch": "main",
+    "language": "Python",
+    "description": "视频中分享的方法论代码参考"
+  },
+  {
+    "repo": "wallpapers-engine/Wallpaper-Engine",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🔥 A collection of the newest Claude Code open source"
+    "description": "wallpaper engine pc  free download steam windows 11 workshop live wallpaper creator dynamic animated backgrounds custom themes 4k 8k interactive desktop"
   },
   {
-    "repo": "payloadcms/payload",
+    "repo": "javaevolved/javaevolved.github.io",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications."
+    "language": "HTML",
+    "description": "Java Evolved. Your Code Can Evolve Too!"
   }
 ]
