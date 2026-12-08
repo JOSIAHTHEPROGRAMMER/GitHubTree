@@ -1,146 +1,146 @@
 [
   {
-    "repo": "electron/electron",
+    "repo": "nats-io/nats.go",
     "branch": "main",
-    "language": "C++",
-    "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS"
+    "language": "Go",
+    "description": "Golang client for NATS, the cloud native messaging system."
   },
   {
-    "repo": "Loki200399/india-itr-copilot",
+    "repo": "Vistyy/nopus",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Deterministic prose checks for clearer coding-agent responses"
+  },
+  {
+    "repo": "triangkas/Deltarune-Chapter5-Trainer-Toolkit",
+    "branch": "main",
+    "language": "Python",
+    "description": "Advanced Deltarune Chapter 5 trainer featuring infinite HP, max stats, unlimited items, and speed control. Undetected external tool for single-player exploration."
+  },
+  {
+    "repo": "Shpigford/knockoff",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Chrome extension that filters pseudo-brand junk out of Amazon. Buy from real, established brands."
+  },
+  {
+    "repo": "MSNightmare/LegacyHive",
+    "branch": "main",
+    "language": "C++",
+    "description": "N/A"
+  },
+  {
+    "repo": "Vincentwei1021/video-shotcraft",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 106 shot recipe cards, 161 motion previews, a production-ready template"
+  },
+  {
+    "repo": "vercel-labs/eve-software-factory-template",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Meet Foreman, an eve Software Factory."
+  },
+  {
+    "repo": "liseami/ChunUI",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Define your palette. Ship the same texture. — Monochrome-quality SwiftUI design system extracted from Zinner (阿奇)"
+  },
+  {
+    "repo": "lightorigins/LightNav-0",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "ayush-that/jiang-clips",
+    "repo": "FlavioAdamo/openfit",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
+    "description": "Desktop dashboard and Codex-powered assistant for Fitbit data"
   },
   {
-    "repo": "littlepeachs/NaturePanelForge",
-    "branch": "main",
-    "language": "Python",
-    "description": "NaturePanelForge is a code-first workflow for turning scientific figure images and open-access Nature-family papers into panel-level, executable plotting-code reconstruction tasks."
-  },
-  {
-    "repo": "Fullive-AI/Anima",
-    "branch": "main",
-    "language": "Python",
-    "description": "Make Every Hardware Intelligent — an open-source Agent OS for hardware intelligence"
-  },
-  {
-    "repo": "XTLS/Xray-core",
-    "branch": "main",
-    "language": "Go",
-    "description": "Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses."
-  },
-  {
-    "repo": "influxdata/influxdb",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Scalable datastore for metrics, events, and real-time analytics"
-  },
-  {
-    "repo": "microsoft/calculator",
+    "repo": "localai-org/skin-tokens.cpp",
     "branch": "main",
     "language": "C++",
-    "description": "Windows Calculator: A simple yet powerful calculator that ships with Windows"
+    "description": "C++/GGML conversion of VAST-AI SkinTokens; Auto rigs a mesh ready for animation"
   },
   {
-    "repo": "ankitects/anki",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Anki is a smart spaced repetition flashcard program"
-  },
-  {
-    "repo": "tw93/Kami",
-    "branch": "main",
-    "language": "HTML",
-    "description": "👩‍🚒 Good content deserves good paper."
-  },
-  {
-    "repo": "Novaquant-labs/hyperliquid-trading-bot",
+    "repo": "giorgigelashvili12/DBD-AutoGrind-Trainer-2026-Max",
     "branch": "main",
     "language": "Python",
-    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
+    "description": "Ultimate Dead by Daylight auto-grind trainer Max edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
   },
   {
-    "repo": "theNetworkChuck/axios-attack-guide",
+    "repo": "tang1693/KIKUmap",
     "branch": "main",
-    "language": "Shell",
-    "description": "Axios npm supply chain attack — detection scripts, IOCs, and protection guide"
+    "language": "Swift",
+    "description": "A mind map for your Claude/ChatGPT chats — macOS menu-bar app"
   },
   {
-    "repo": "Thiago-code-lab/aws-certified-solutions-architect-associate-brasil",
+    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
     "branch": "main",
-    "language": "HTML",
-    "description": "Repositório com recursos em Português (PT-BR) para estudos da certificação AWS Certified Solutions Architect - Associate (SAA-C03)"
+    "language": "C++",
+    "description": "Zelda Wind Waker HD Recomp"
   },
   {
-    "repo": "0Chencc/clawgod",
+    "repo": "NelsonEU/arn0-tv",
     "branch": "main",
-    "language": "PowerShell",
-    "description": "This is NOT a third-party Claude Code client. ClawGod is a runtime patch applied on top of the official Claude Code. It works with any version — as Claude Code updates, the patch continues to take effect"
-  },
-  {
-    "repo": "airbnb/lottie-web",
-    "branch": "master",
     "language": "JavaScript",
-    "description": "Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/"
+    "description": "A custom home screen for a Samsung Q70B (Tizen 6.5)"
   },
   {
-    "repo": "hamelsmu/claude-review-loop",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Claude Code plugin: automated code review loop with Codex"
-  },
-  {
-    "repo": "THU-SI/Spatial-TTT",
-    "branch": "main",
-    "language": "Python",
-    "description": "Official Implementation of Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
-  },
-  {
-    "repo": "webpack-contrib/css-loader",
+    "repo": "emmericp/D2R-3D",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "CSS Loader"
+    "language": "C++",
+    "description": "Play Diablo II: Resurrected in 3D."
   },
   {
-    "repo": "sujitagarwal/multigravity-cli",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Run multiple Antigravity IDE profiles at the same time — each with its own accounts, settings, and extensions.  No more logging in and out. Just switch profiles instantly or use them all at once!"
-  },
-  {
-    "repo": "samanalalokaya/polymarket-copy-trading-bot",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
-  },
-  {
-    "repo": "kevinrgu/autoagent",
-    "branch": "main",
-    "language": "Python",
-    "description": "autonomous harness engineering"
-  },
-  {
-    "repo": "xiaotianfotos/skills",
-    "branch": "main",
-    "language": "Python",
-    "description": "视频中分享的方法论代码参考"
-  },
-  {
-    "repo": "wallpapers-engine/Wallpaper-Engine",
+    "repo": "JeanMeijer/slopmeter",
     "branch": "main",
     "language": "TypeScript",
-    "description": "wallpaper engine pc  free download steam windows 11 workshop live wallpaper creator dynamic animated backgrounds custom themes 4k 8k interactive desktop"
+    "description": "CLI tool to show off how many tokens you use"
   },
   {
-    "repo": "javaevolved/javaevolved.github.io",
+    "repo": "ZettPW/KMSTools",
+    "branch": "main",
+    "language": "C#",
+    "description": "windows tool, office 2026 perpetual license command, net download, digital entitlement permanent custom host"
+  },
+  {
+    "repo": "avalontm/openpos",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Sistema de punto de venta (POS) basado en terminal (TUI) de código abierto. Construido con Bun, Ink (React para terminal), Zustand y Drizzle ORM."
+  },
+  {
+    "repo": "baydarerhan/Sora-2-App-No-Watermark",
     "branch": "main",
     "language": "HTML",
-    "description": "Java Evolved. Your Code Can Evolve Too!"
+    "description": "free Sora 2 sora chatgpt App No Watermark download OpenAI AI video generator text-to-video 1080p Full HD synchronized audio character cameos no watermark remover clean export MP4 premium unlocked APK desktop version mobile app 2026 video editor cinematic realism multi-shot control prompt-to-video creative tool."
+  },
+  {
+    "repo": "ChuprinaDaria/Vibecode-Cleaner-Fartrun",
+    "branch": "master",
+    "language": "Python",
+    "description": "Not another AI reviewing AI. Rust-powered code scanner that actually reads your codebase —    zero extra tokens consumed. 29 MCP tools: security vulns, dead code, health checks, save  points, frozen files. Finds problems. Farts at you. Hasselhoff approves."
+  },
+  {
+    "repo": "nathalie000/4DAnything",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "shanselman/gputaskman",
+    "branch": "main",
+    "language": "Python",
+    "description": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights (Windows AMD and NVIDIA)."
+  },
+  {
+    "repo": "kyle-moore-code2001v1/marvel-rivals-hitscan-projectile-smoothing-assistant-porta",
+    "branch": "main",
+    "language": "C++",
+    "description": "Marvel Rivals Hitscan & Projectile Smoothing Assistant: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "agnogad/ohmyrust",
+  "repo": "veristack-ai/synthetic-test-documents-api-python",
   "branch": "main",
   "language": "JavaScript",
-  "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
-  "stars": 244,
-  "forks": 14
+  "description": "Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.",
+  "stars": 241,
+  "forks": 108
 }
