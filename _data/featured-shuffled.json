@@ -1,146 +1,146 @@
 [
   {
-    "repo": "nats-io/nats.go",
-    "branch": "main",
-    "language": "Go",
-    "description": "Golang client for NATS, the cloud native messaging system."
-  },
-  {
-    "repo": "Vistyy/nopus",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Deterministic prose checks for clearer coding-agent responses"
-  },
-  {
-    "repo": "triangkas/Deltarune-Chapter5-Trainer-Toolkit",
+    "repo": "perglervitek/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Pro",
     "branch": "main",
     "language": "Python",
-    "description": "Advanced Deltarune Chapter 5 trainer featuring infinite HP, max stats, unlimited items, and speed control. Undetected external tool for single-player exploration."
+    "description": "Maximize your progress in Blox Fruits with this Pro trainer – auto farm, ESP, raid, and anti‑ban included."
   },
   {
-    "repo": "Shpigford/knockoff",
-    "branch": "main",
+    "repo": "select2/select2",
+    "branch": "develop",
     "language": "JavaScript",
-    "description": "Chrome extension that filters pseudo-brand junk out of Amazon. Buy from real, established brands."
+    "description": "Select2 is a jQuery based replacement for select boxes. It supports searching, remote data sets, and infinite scrolling of results."
   },
   {
-    "repo": "MSNightmare/LegacyHive",
-    "branch": "main",
-    "language": "C++",
-    "description": "N/A"
-  },
-  {
-    "repo": "Vincentwei1021/video-shotcraft",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI video skill for Claude Code & Codex — cinematic product videos with Remotion: 106 shot recipe cards, 161 motion previews, a production-ready template"
-  },
-  {
-    "repo": "vercel-labs/eve-software-factory-template",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Meet Foreman, an eve Software Factory."
-  },
-  {
-    "repo": "liseami/ChunUI",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Define your palette. Ship the same texture. — Monochrome-quality SwiftUI design system extracted from Zinner (阿奇)"
-  },
-  {
-    "repo": "lightorigins/LightNav-0",
+    "repo": "ShinMegamiBoson/OpenPlanter",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "FlavioAdamo/openfit",
+    "repo": "storybookjs/testing-react",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Desktop dashboard and Codex-powered assistant for Fitbit data"
+    "description": "Testing utilities that allow you to reuse your Storybook stories in your React unit tests!"
   },
   {
-    "repo": "localai-org/skin-tokens.cpp",
-    "branch": "main",
-    "language": "C++",
-    "description": "C++/GGML conversion of VAST-AI SkinTokens; Auto rigs a mesh ready for animation"
-  },
-  {
-    "repo": "giorgigelashvili12/DBD-AutoGrind-Trainer-2026-Max",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Max edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "tang1693/KIKUmap",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A mind map for your Claude/ChatGPT chats — macOS menu-bar app"
-  },
-  {
-    "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
-    "branch": "main",
-    "language": "C++",
-    "description": "Zelda Wind Waker HD Recomp"
-  },
-  {
-    "repo": "NelsonEU/arn0-tv",
+    "repo": "waybarrios/opencode-power-pack",
     "branch": "main",
     "language": "JavaScript",
-    "description": "A custom home screen for a Samsung Q70B (Tizen 6.5)"
+    "description": "Eleven Claude Code skills ported to OpenCode: code-review, security-review, feature-dev, frontend-design + 7 more. One config line, one plugin."
   },
   {
-    "repo": "emmericp/D2R-3D",
-    "branch": "master",
+    "repo": "elastic/kibana",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Your window into all of your data"
+  },
+  {
+    "repo": "vercel-labs/deepsec",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents"
+  },
+  {
+    "repo": "opidora2245/Skeetcc-CS2-Cheat-DMA-2026",
+    "branch": "main",
     "language": "C++",
-    "description": "Play Diablo II: Resurrected in 3D."
+    "description": "Skeet-CS2 (2026) — The most sophisticated internal framework for CS2. Featuring low-latency ESP rendering, advanced hitscan telemetry, and a legendary UI. Experience the gold standard of game analytics and visual modification."
   },
   {
-    "repo": "JeanMeijer/slopmeter",
+    "repo": "webpack-contrib/style-loader",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Style Loader"
+  },
+  {
+    "repo": "qntrade1/polymarket-arbitrage-trading-bot",
     "branch": "main",
+    "language": "Python",
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+  },
+  {
+    "repo": "Deesama22/FiveM-Steam-Edition",
+    "branch": "main",
+    "language": "C++",
+    "description": "FiveM download GTA 5 RP roleplay scripts ESX QB-Core client launcher MLO EUP custom cars maps mods servers assets resources multiplayer gameplay."
+  },
+  {
+    "repo": "operator-framework/operator-sdk",
+    "branch": "master",
+    "language": "Go",
+    "description": "SDK for building Kubernetes applications. Provides high level APIs, useful abstractions, and project scaffolding."
+  },
+  {
+    "repo": "joelbqz/writer-computer",
+    "branch": "master",
     "language": "TypeScript",
-    "description": "CLI tool to show off how many tokens you use"
+    "description": "Local-first desktop markdown editor"
   },
   {
-    "repo": "ZettPW/KMSTools",
+    "repo": "math-ai-org/mathcode",
     "branch": "main",
-    "language": "C#",
-    "description": "windows tool, office 2026 perpetual license command, net download, digital entitlement permanent custom host"
+    "language": "Python",
+    "description": "MathCode: A Frontier Mathematical Coding Agent"
   },
   {
-    "repo": "avalontm/openpos",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Sistema de punto de venta (POS) basado en terminal (TUI) de código abierto. Construido con Bun, Ink (React para terminal), Zustand y Drizzle ORM."
+    "repo": "argoproj/argo-cd",
+    "branch": "master",
+    "language": "Go",
+    "description": "Declarative Continuous Deployment for Kubernetes"
   },
   {
-    "repo": "baydarerhan/Sora-2-App-No-Watermark",
+    "repo": "ksimback/hermes-ecosystem",
     "branch": "main",
     "language": "HTML",
-    "description": "free Sora 2 sora chatgpt App No Watermark download OpenAI AI video generator text-to-video 1080p Full HD synchronized audio character cameos no watermark remover clean export MP4 premium unlocked APK desktop version mobile app 2026 video editor cinematic realism multi-shot control prompt-to-video creative tool."
+    "description": "Comprehensive ecosystem map for Hermes Agent by Nous Research — 80+ tools, skills, plugins, and integrations"
   },
   {
-    "repo": "ChuprinaDaria/Vibecode-Cleaner-Fartrun",
+    "repo": "zhristophe/Claude-Mythos-AI-Anthropic-App",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "claude mythos ai anthropic app github open source desktop mobile client abhishekk130804 anthropic api key creative writing roleplay character cards deep reasoning chain of thought system prompts jailbreak windows macos linux android apk next js electron tauri python rust download setup guide tutorial latest version 2026 free update"
+  },
+  {
+    "repo": "zqbxdev/webchat2api",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenAI-compatible Web Chat API proxy with GPT/Grok account management"
+  },
+  {
+    "repo": "elastic/logstash",
+    "branch": "main",
+    "language": "Java",
+    "description": "Logstash - transport and process your logs, events, or other data"
+  },
+  {
+    "repo": "playframework/playframework",
+    "branch": "main",
+    "language": "Scala",
+    "description": "The Community Maintained High Velocity Web Framework For Java and Scala."
+  },
+  {
+    "repo": "yarnpkg/yarn",
     "branch": "master",
-    "language": "Python",
-    "description": "Not another AI reviewing AI. Rust-powered code scanner that actually reads your codebase —    zero extra tokens consumed. 29 MCP tools: security vulns, dead code, health checks, save  points, frozen files. Finds problems. Farts at you. Hasselhoff approves."
+    "language": "JavaScript",
+    "description": "The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry"
   },
   {
-    "repo": "nathalie000/4DAnything",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
+    "repo": "TQ-trade/defidollar-core",
+    "branch": "decentralized-stable-index",
+    "language": "JavaScript",
+    "description": "Smart contracts for the DefiDollar ($DUSD) stablecoin."
   },
   {
-    "repo": "shanselman/gputaskman",
+    "repo": "ccbkkb/MicroWARP",
     "branch": "main",
-    "language": "Python",
-    "description": "A GPU task manager for Windows, Linux, and WSL: per-process VRAM, GPU activity, and LLM model/KV-cache insights (Windows AMD and NVIDIA)."
+    "language": "Shell",
+    "description": "🚀 An 800KB RAM ultra-lightweight Cloudflare WARP SOCKS5 proxy in Docker. 仅需 800KB 内存的纯内核态 Cloudflare WARP 代理 - Docker"
   },
   {
-    "repo": "kyle-moore-code2001v1/marvel-rivals-hitscan-projectile-smoothing-assistant-porta",
+    "repo": "afumu/openteam",
     "branch": "main",
-    "language": "C++",
-    "description": "Marvel Rivals Hitscan & Projectile Smoothing Assistant: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
+    "language": "TypeScript",
+    "description": "A Chrome extension for orchestrating local AI-agent team workflows across web AI services."
   }
 ]
