@@ -1,8 +1,8 @@
 {
-  "repo": "MiaM1ku/uu-enhance-android",
-  "branch": "master",
-  "language": "Java",
-  "description": "UU远程（com.netease.uuremote）会员能力解锁 · LSPosed 模块 + LSPatch 独立运行版（libxposed API 102）",
-  "stars": 221,
-  "forks": 133
+  "repo": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
+  "branch": "main",
+  "language": "Python",
+  "description": "On-premise face liveness detection (face anti-spoofing) server for Windows. Passive, single-image presentation attack detection for photos, screen replays and masks. REST API. FaceOnLive.",
+  "stars": 259,
+  "forks": 0
 }

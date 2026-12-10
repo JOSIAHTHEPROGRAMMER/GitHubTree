@@ -1,146 +1,146 @@
 [
   {
-    "repo": "2023782whl/Mem-kb",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Self-Evolving Enterprise Knowledge Base"
-  },
-  {
-    "repo": "aresyn/codex-control-plane-mcp",
-    "branch": "main",
-    "language": "Python",
-    "description": "Durable MCP control plane for long-running Codex Desktop tasks"
-  },
-  {
-    "repo": "kubernetes-sigs/external-dns",
-    "branch": "master",
-    "language": "Go",
-    "description": "Configure external DNS servers dynamically from Kubernetes resources"
-  },
-  {
-    "repo": "jesseduffield/lazydocker",
-    "branch": "master",
-    "language": "Go",
-    "description": "The lazier way to manage everything docker"
-  },
-  {
-    "repo": "byJoey/openclawctl",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "Renforce-Dynamics/MultiModalWBC",
-    "branch": "master",
-    "language": "Python",
-    "description": "MultiModalWBC is a fully open-source, IsaacLab-based framework for multi-modal whole-body control, designed for motion imitation, motion tracking, and task-conditioned control in legged robots. The framework unifies robot proprioceptive states and multi-modal human motion conditions into a consistent interface"
-  },
-  {
-    "repo": "eval-exec/neomacs",
-    "branch": "main",
-    "language": "Emacs Lisp",
-    "description": "🚀 NEO Emacs — A GPU-powered Emacs written in 🦀Rust with a modern display engine.     Effortlessly render tons of  🖼️4K images, 🎥4K videos, and 🌐WPEWebKit using GPU acceleration, DMA-BUF, ZERO-COPY and rich animation effects support for a super-level blazing-fast Emacs experience. 🎉"
-  },
-  {
-    "repo": "bron1e/fnos-rce-chain",
-    "branch": "main",
-    "language": "Python",
-    "description": "飞牛系统（fnOS）远程代码执行链：认证绕过"
-  },
-  {
-    "repo": "shuaiplus/NodeWarden",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Minimal Bitwarden-compatible server on Cloudflare Workers for personal use"
-  },
-  {
-    "repo": "GHJJ123/brainrotguard",
-    "branch": "main",
-    "language": "Python",
-    "description": "YouTube approval system for kids — parent approves via Telegram, kid watches via web UI"
-  },
-  {
-    "repo": "direkturcrypto/polymarket-terminal",
+    "repo": "Sac-Y/Jev-cu",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Copy, Scalping & Sniper for polymarket"
-  },
-  {
-    "repo": "0xsouravm/oxichrome",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Framework to build Chrome extensions entirely in Rust with proc macros, type-safe Chrome API bindings, and Leptos for reactive UI. Compiles to WebAssembly with zero hand-written JavaScript."
-  },
-  {
-    "repo": "jarodise/pdf2epub-paddle",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "cortexproject/cortex",
+    "repo": "lynaghk/vibe",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Easy Linux virtual machine on MacOS to sandbox LLM agents."
+  },
+  {
+    "repo": "apache/mxnet",
     "branch": "master",
+    "language": "C++",
+    "description": "Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, Mutation-aware Dataflow Dep Scheduler; for Python, R, Julia, Scala, Go, Javascript and more"
+  },
+  {
+    "repo": "dev-protocol/polymarket-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket copytrading bot || polymarket copy trading bot || polymarket copy bot ||"
+  },
+  {
+    "repo": "vuejs/awesome-vue",
+    "branch": "master",
+    "language": "Other",
+    "description": "🎉 A curated list of awesome things related to Vue.js"
+  },
+  {
+    "repo": "wy51ai/moltbotCNAPP",
+    "branch": "main",
     "language": "Go",
-    "description": "A horizontally scalable, highly available, multi-tenant, long term Prometheus."
-  },
-  {
-    "repo": "RhysSullivan/fastergh",
-    "branch": "main",
-    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "ibelick/webclaw",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Fast web client for OpenClaw"
-  },
-  {
-    "repo": "AlpinDale/parsync",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Parallel rsync-like pull sync over SSH with resume"
-  },
-  {
-    "repo": "heri1845/Polymarket-trading-tool",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot. polymarket copy trading bot"
-  },
-  {
-    "repo": "chu2bard/pinion-os",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Client SDK, Claude plugin and skill framework for the Pinion protocol. x402 micropayments on Base."
-  },
-  {
-    "repo": "LeoYeAI/openclaw-backup",
-    "branch": "main",
-    "language": "Shell",
-    "description": "One-click backup & restore for OpenClaw instances — workspace, credentials, skills, agent history. Powered by MyClaw.ai"
-  },
-  {
-    "repo": "kimjune01/cord",
-    "branch": "master",
-    "language": "Python",
-    "description": "A coordination protocol for trees of Claude Code agents"
-  },
-  {
-    "repo": "junit-team/junit4",
+    "repo": "mockito/mockito",
     "branch": "main",
     "language": "Java",
-    "description": "A programmer-oriented testing framework for Java — :warning: maintenance mode"
+    "description": "Most popular Mocking framework for unit tests written in Java"
   },
   {
-    "repo": "chenhg5/cc-connect",
+    "repo": "0xSero/turboquant",
     "branch": "main",
-    "language": "Go",
-    "description": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms."
+    "language": "Python",
+    "description": "TurboQuant: Near-optimal KV cache quantization for LLM inference (3-bit keys, 2-bit values) with Triton kernels + vLLM integration"
   },
   {
-    "repo": "cypress-io/cypress",
-    "branch": "develop",
+    "repo": "itsinseong/value-for-fable",
+    "branch": "master",
+    "language": "Python",
+    "description": "Opus에 근접한 품질을 Sonnet 단가에 — 가성비 AI 운영 모델을 직접 구축한 Claude Code 프로젝트"
+  },
+  {
+    "repo": "timhartmann7/omnyssh",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A fast, keyboard-driven TUI for managing SSH connections, written in Rust"
+  },
+  {
+    "repo": "saadansha/tts-prosody-probe",
+    "branch": "main",
+    "language": "Python",
+    "description": "Probe and compare the prosody (pitch / energy / duration) of TTS outputs."
+  },
+  {
+    "repo": "google/leveldb",
+    "branch": "main",
+    "language": "C++",
+    "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values."
+  },
+  {
+    "repo": "JaredStewart/coderlm",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Tree-sitter-powered code indexing server that gives LLM agents precise, on-demand access to symbols, implementations, callers, tests, and grep across multi-language projects - so they explore codebases through targeted queries instead of loading everything into context."
+  },
+  {
+    "repo": "fxyz666/LogicPipe",
+    "branch": "main",
+    "language": "Python",
+    "description": "LogicPipe 是一个面向边缘多设备协同 LLM 推理的开源软件项目，提供离线管线规划、分布式 stage 权重加载、依赖感知任务调度和上下文 KV cache 复用能力。"
+  },
+  {
+    "repo": "markets/awesome-ruby",
+    "branch": "master",
+    "language": "Other",
+    "description": "💎 A collection of awesome Ruby libraries, tools, frameworks and software"
+  },
+  {
+    "repo": "bddicken/tuitter",
+    "branch": "main",
     "language": "TypeScript",
-    "description": "Fast, easy and reliable testing for anything that runs in a browser."
+    "description": "tuitter"
+  },
+  {
+    "repo": "T-Lab-CUHKSZ/claude-code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code Source - Buildable Research Fork. Reverse-engineered build system, runnable with Bun."
+  },
+  {
+    "repo": "Sorathiya123/claude-ai-free-desktop-app",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "free claude code ai github  desktop pc windows linux macOS proxy server anthropic free api local llm router nvidia nim openrouter deepseek ollama lm studio vscode extension jetbrains cli terminal coding assistant"
+  },
+  {
+    "repo": "tony-cote/walletgen",
+    "branch": "main",
+    "language": "C++",
+    "description": "WalletGen - Seed phrase generator and finder for Bitcoin, EVM (Ethereum) wallets. Recovery your lost BTC or ETH wallet via private key / seed phrase generation."
+  },
+  {
+    "repo": "cslol-manager/ltk-manager",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "ltk manager league of legends lol custom skins mod manager github download free cslol manager cslol manager runeforge  divine skins  not working successor modpkg fantome runeforge overlay patcher windows 11 setup guide tutorial error fix latest version 2026"
+  },
+  {
+    "repo": "chekusu/shipkey",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "pydantic/pydantic",
+    "branch": "main",
+    "language": "Python",
+    "description": "Data validation using Python type hints"
+  },
+  {
+    "repo": "stagas/hallucinate",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Massively Multiplayer Online Rave"
+  },
+  {
+    "repo": "cathrynlavery/diagram-design",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Thirteen editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop."
   }
 ]
