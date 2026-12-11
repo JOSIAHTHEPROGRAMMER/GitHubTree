@@ -2,7 +2,7 @@
   "repo": "FaceOnLive/Face-Liveness-Detection-SDK-Windows",
   "branch": "main",
   "language": "Python",
-  "description": "On-premise face liveness detection (face anti-spoofing) server for Windows. Passive, single-image presentation attack detection for photos, screen replays and masks. REST API. FaceOnLive.",
-  "stars": 259,
+  "description": "FaceOnLive Face Liveness Detection SDK for Windows: on-premise passive anti-spoofing server (REST API). Detects photo, screen replay and mask presentation attacks from a single image. eKYC ready.",
+  "stars": 254,
   "forks": 0
 }

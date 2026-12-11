@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Sac-Y/Jev-cu",
+    "repo": "OpenCourant/OpenCourant",
     "branch": "main",
-    "language": "JavaScript",
-    "description": ""
+    "language": "Fortran",
+    "description": "Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events."
   },
   {
-    "repo": "lynaghk/vibe",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Easy Linux virtual machine on MacOS to sandbox LLM agents."
-  },
-  {
-    "repo": "apache/mxnet",
-    "branch": "master",
-    "language": "C++",
-    "description": "Lightweight, Portable, Flexible Distributed/Mobile Deep Learning with Dynamic, Mutation-aware Dataflow Dep Scheduler; for Python, R, Julia, Scala, Go, Javascript and more"
-  },
-  {
-    "repo": "dev-protocol/polymarket-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket copytrading bot || polymarket copy trading bot || polymarket copy bot ||"
-  },
-  {
-    "repo": "vuejs/awesome-vue",
-    "branch": "master",
-    "language": "Other",
-    "description": "🎉 A curated list of awesome things related to Vue.js"
-  },
-  {
-    "repo": "wy51ai/moltbotCNAPP",
-    "branch": "main",
-    "language": "Go",
-    "description": ""
-  },
-  {
-    "repo": "mockito/mockito",
+    "repo": "Ansub/tv-detox",
     "branch": "main",
     "language": "Java",
-    "description": "Most popular Mocking framework for unit tests written in Java"
+    "description": "Make an old Android TV fast again with Claude Code or Codex: a tiny ad-free home screen plus the prompt to clean it up"
   },
   {
-    "repo": "0xSero/turboquant",
-    "branch": "main",
-    "language": "Python",
-    "description": "TurboQuant: Near-optimal KV cache quantization for LLM inference (3-bit keys, 2-bit values) with Triton kernels + vLLM integration"
-  },
-  {
-    "repo": "itsinseong/value-for-fable",
+    "repo": "morerokk/MHGURecomp",
     "branch": "master",
-    "language": "Python",
-    "description": "Opus에 근접한 품질을 Sonnet 단가에 — 가성비 AI 운영 모델을 직접 구축한 Claude Code 프로젝트"
+    "language": "C",
+    "description": "A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build."
   },
   {
-    "repo": "timhartmann7/omnyssh",
+    "repo": "Kenzamn/lily",
     "branch": "main",
-    "language": "Rust",
-    "description": "A fast, keyboard-driven TUI for managing SSH connections, written in Rust"
-  },
-  {
-    "repo": "saadansha/tts-prosody-probe",
-    "branch": "main",
-    "language": "Python",
-    "description": "Probe and compare the prosody (pitch / energy / duration) of TTS outputs."
-  },
-  {
-    "repo": "google/leveldb",
-    "branch": "main",
-    "language": "C++",
-    "description": "LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values."
-  },
-  {
-    "repo": "JaredStewart/coderlm",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Tree-sitter-powered code indexing server that gives LLM agents precise, on-demand access to symbols, implementations, callers, tests, and grep across multi-language projects - so they explore codebases through targeted queries instead of loading everything into context."
-  },
-  {
-    "repo": "fxyz666/LogicPipe",
-    "branch": "main",
-    "language": "Python",
-    "description": "LogicPipe 是一个面向边缘多设备协同 LLM 推理的开源软件项目，提供离线管线规划、分布式 stage 权重加载、依赖感知任务调度和上下文 KV cache 复用能力。"
-  },
-  {
-    "repo": "markets/awesome-ruby",
-    "branch": "master",
-    "language": "Other",
-    "description": "💎 A collection of awesome Ruby libraries, tools, frameworks and software"
-  },
-  {
-    "repo": "bddicken/tuitter",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "tuitter"
-  },
-  {
-    "repo": "T-Lab-CUHKSZ/claude-code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Claude Code Source - Buildable Research Fork. Reverse-engineered build system, runnable with Bun."
-  },
-  {
-    "repo": "Sorathiya123/claude-ai-free-desktop-app",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "free claude code ai github  desktop pc windows linux macOS proxy server anthropic free api local llm router nvidia nim openrouter deepseek ollama lm studio vscode extension jetbrains cli terminal coding assistant"
-  },
-  {
-    "repo": "tony-cote/walletgen",
-    "branch": "main",
-    "language": "C++",
-    "description": "WalletGen - Seed phrase generator and finder for Bitcoin, EVM (Ethereum) wallets. Recovery your lost BTC or ETH wallet via private key / seed phrase generation."
-  },
-  {
-    "repo": "cslol-manager/ltk-manager",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "ltk manager league of legends lol custom skins mod manager github download free cslol manager cslol manager runeforge  divine skins  not working successor modpkg fantome runeforge overlay patcher windows 11 setup guide tutorial error fix latest version 2026"
-  },
-  {
-    "repo": "chekusu/shipkey",
-    "branch": "main",
-    "language": "TypeScript",
+    "language": "HTML",
     "description": ""
   },
   {
-    "repo": "pydantic/pydantic",
+    "repo": "mamcjr/BOTWRecompAndroid",
+    "branch": "main",
+    "language": "C",
+    "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included"
+  },
+  {
+    "repo": "10291124jcjc-dotcom/ai-anime-series",
     "branch": "main",
     "language": "Python",
-    "description": "Data validation using Python type hints"
+    "description": "AI 动画单元剧：固定原创角色，一句话出一集。角色设定图 + 宫格故事板 + 即梦 Seedance 一次生成。Claude Skill."
   },
   {
-    "repo": "stagas/hallucinate",
+    "repo": "Motionsites-AI/claude-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites."
+  },
+  {
+    "repo": "Marker284/yandex-station-extended",
+    "branch": "main",
+    "language": "Shell",
+    "description": ""
+  },
+  {
+    "repo": "DrWhax/unfairplay",
+    "branch": "main",
+    "language": "Go",
+    "description": "Decrypt IPA's on MacOS"
+  },
+  {
+    "repo": "TagPhaseArcade/tiktok-uploader",
+    "branch": "main",
+    "language": "Python",
+    "description": "Automated TikTok video uploader with batch processing, scheduling, and hashtag management. Local session-based auth. Open-source and cross-platform"
+  },
+  {
+    "repo": "recursive-oss/rec",
+    "branch": "main",
+    "language": "Python",
+    "description": "Our lightning-fast inference engine."
+  },
+  {
+    "repo": "livliv-dev/player",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Massively Multiplayer Online Rave"
+    "description": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking."
   },
   {
-    "repo": "cathrynlavery/diagram-design",
+    "repo": "riyadhHDA/wichforks",
     "branch": "main",
-    "language": "HTML",
-    "description": "Thirteen editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop."
+    "language": "Python",
+    "description": "Use-case guide to Nintendo Switch 2 emulator forks: builds, games, GPUs, Android, and community reports."
+  },
+  {
+    "repo": "chadyi/StudyOnTV",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "StudyOnTV (Tiledaoti TV) — open-source Android TV app where kids unlock screen time by answering questions. Runs fully on the TV: no server, no account. Parents scan a QR code and manage questions from the LAN. Learn first. Watch later."
+  },
+  {
+    "repo": "Xc1Ym/LumaDock",
+    "branch": "main",
+    "language": "Python",
+    "description": "璃游 LumaDock：面向 Apple Silicon Mac 的 Switch 游戏启动器，支持自动构建、着色器诊断及未签名 IPA 导出；需自备 nxnative。Native Switch game launcher for Apple Silicon Macs with automated builds, shader diagnostics and unsigned IPA export; bring your own nxnative engine."
+  },
+  {
+    "repo": "Wallbycontact/java-mod-rust-port-tool",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Feed it a Fabric or NeoForge mod jar and Smelt writes the Rust side for Horizon, with the unfinished parts flagged in the report."
+  },
+  {
+    "repo": "torrentplayer/torrentplayer",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry."
+  },
+  {
+    "repo": "ivarvong/lantern",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Animated, steppable code explainers. Zero-dependency TypeScript, SVG output, browser and Cloudflare Workers."
+  },
+  {
+    "repo": "LTSharpe/OblivionRemasteredPerformanceFix",
+    "branch": "main",
+    "language": "C++",
+    "description": "Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs."
+  },
+  {
+    "repo": "maxwilsoneng2098t9/pdf-compressor-offline",
+    "branch": "main",
+    "language": "Python",
+    "description": "Offline PDF compressor for Windows 2026. Reduce PDF file size up to 90% with minimal quality loss. Supports batch mode, drag & drop and works without internet connection."
+  },
+  {
+    "repo": "0xS4N4TG/kinetograph",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A blazingly fast programmatic video engine, made for agents."
+  },
+  {
+    "repo": "K0NL/B2recomp",
+    "branch": "main",
+    "language": "C",
+    "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included."
+  },
+  {
+    "repo": "Weft-Rust/Weft",
+    "branch": "master",
+    "language": "Rust",
+    "description": ""
+  },
+  {
+    "repo": "davemessew/AgentFlux",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Agentic AI platform for visual workflows and autonomous agents. Run it with Docker on your own computer or server."
   }
 ]
