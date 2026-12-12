@@ -1,146 +1,146 @@
 [
   {
-    "repo": "OpenCourant/OpenCourant",
-    "branch": "main",
-    "language": "Fortran",
-    "description": "Open-source explicit finite element solver for simulating crashes, impacts, explosions, and other dynamic events."
-  },
-  {
-    "repo": "Ansub/tv-detox",
-    "branch": "main",
-    "language": "Java",
-    "description": "Make an old Android TV fast again with Claude Code or Codex: a tiny ad-free home screen plus the prompt to clean it up"
-  },
-  {
-    "repo": "morerokk/MHGURecomp",
-    "branch": "master",
-    "language": "C",
-    "description": "A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build."
-  },
-  {
-    "repo": "Kenzamn/lily",
-    "branch": "main",
-    "language": "HTML",
-    "description": ""
-  },
-  {
-    "repo": "mamcjr/BOTWRecompAndroid",
-    "branch": "main",
-    "language": "C",
-    "description": "Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included"
-  },
-  {
-    "repo": "10291124jcjc-dotcom/ai-anime-series",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI 动画单元剧：固定原创角色，一句话出一集。角色设定图 + 宫格故事板 + 即梦 Seedance 一次生成。Claude Skill."
-  },
-  {
-    "repo": "Motionsites-AI/claude-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Free Claude skill: make Claude build award-level, cinematic landing pages. By MotionSites."
-  },
-  {
-    "repo": "Marker284/yandex-station-extended",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "DrWhax/unfairplay",
-    "branch": "main",
-    "language": "Go",
-    "description": "Decrypt IPA's on MacOS"
-  },
-  {
-    "repo": "TagPhaseArcade/tiktok-uploader",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automated TikTok video uploader with batch processing, scheduling, and hashtag management. Local session-based auth. Open-source and cross-platform"
-  },
-  {
-    "repo": "recursive-oss/rec",
-    "branch": "main",
-    "language": "Python",
-    "description": "Our lightning-fast inference engine."
-  },
-  {
-    "repo": "livliv-dev/player",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A lightweight 2.5D character player for the web, with lip sync and webcam face tracking."
-  },
-  {
-    "repo": "riyadhHDA/wichforks",
-    "branch": "main",
-    "language": "Python",
-    "description": "Use-case guide to Nintendo Switch 2 emulator forks: builds, games, GPUs, Android, and community reports."
-  },
-  {
-    "repo": "chadyi/StudyOnTV",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "StudyOnTV (Tiledaoti TV) — open-source Android TV app where kids unlock screen time by answering questions. Runs fully on the TV: no server, no account. Parents scan a QR code and manage questions from the LAN. Learn first. Watch later."
-  },
-  {
-    "repo": "Xc1Ym/LumaDock",
-    "branch": "main",
-    "language": "Python",
-    "description": "璃游 LumaDock：面向 Apple Silicon Mac 的 Switch 游戏启动器，支持自动构建、着色器诊断及未签名 IPA 导出；需自备 nxnative。Native Switch game launcher for Apple Silicon Macs with automated builds, shader diagnostics and unsigned IPA export; bring your own nxnative engine."
-  },
-  {
-    "repo": "Wallbycontact/java-mod-rust-port-tool",
+    "repo": "whwh1233/StepFlow-Duck",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Feed it a Fabric or NeoForge mod jar and Smelt writes the Rust side for Horizon, with the unfinished parts flagged in the report."
+    "description": "cpa+duck结合体"
   },
   {
-    "repo": "torrentplayer/torrentplayer",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry."
-  },
-  {
-    "repo": "ivarvong/lantern",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Animated, steppable code explainers. Zero-dependency TypeScript, SVG output, browser and Cloudflare Workers."
-  },
-  {
-    "repo": "LTSharpe/OblivionRemasteredPerformanceFix",
-    "branch": "main",
-    "language": "C++",
-    "description": "Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs."
-  },
-  {
-    "repo": "maxwilsoneng2098t9/pdf-compressor-offline",
+    "repo": "uczltw6/trace-file-lineage",
     "branch": "main",
     "language": "Python",
-    "description": "Offline PDF compressor for Windows 2026. Reduce PDF file size up to 90% with minimal quality loss. Supports batch mode, drag & drop and works without internet connection."
+    "description": "Find which script, notebook, data, command, or AI agent produced a file — locally, with evidence and honest uncertainty."
   },
   {
-    "repo": "0xS4N4TG/kinetograph",
+    "repo": "Happy-Chen-CH/text_classification",
+    "branch": "main",
+    "language": "Python",
+    "description": "This is a text classification project based on the Category News feature of Toutiao. Initially, we used the random forest algorithm, then upgraded to FastText, and finally built a new text classification model using a BERT pre-trained model with an added fully connected layer.There may still contain several bugs—let's work together to fix them."
+  },
+  {
+    "repo": "quarkusio/quarkus",
+    "branch": "main",
+    "language": "Java",
+    "description": "Quarkus: Supersonic Subatomic Java."
+  },
+  {
+    "repo": "pvpoxx/PrismLauncherCrackedEly",
+    "branch": "main",
+    "language": "C++",
+    "description": "Download Prism Launcher with Ely.by Launcher 'unblock' the use of Offline Accounts, disabling the restriction of having a functional Online Account."
+  },
+  {
+    "repo": "Mclisterjoeh2o/yellowkey-bitlocker",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A blazingly fast programmatic video engine, made for agents."
+    "description": "yellowkey  bitlocker github vulnerability  bypass  cve-2026-45585 windows 11 security zero day exploit winre recovery mode poc nightmare eclipse chaotic eclipse exploit tool usb attack encryption hack script mitigation guide fstx winpeshl shell unpatched fix tool"
   },
   {
-    "repo": "K0NL/B2recomp",
+    "repo": "deeplethe/ForgeRAG",
     "branch": "main",
-    "language": "C",
-    "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included."
+    "language": "Python",
+    "description": "Production-Ready RAG with Structure-Aware Reasoning"
   },
   {
-    "repo": "Weft-Rust/Weft",
+    "repo": "martinkoutecky/tine",
     "branch": "master",
-    "language": "Rust",
+    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "davemessew/AgentFlux",
+    "repo": "xullexer/PYDNS-Scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "A modern, high-performance DNS scanner with a beautiful Terminal User Interface (TUI) built with Textual. This tool can scan millions of IP addresses to find working DNS servers with optional Slipstream proxy testing and automatic multi-platform client download."
+  },
+  {
+    "repo": "sandeco/reversa",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Transform legacy systems into executable specifications for AI coding agents"
+  },
+  {
+    "repo": "QingJ01/DeepSeekCode",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Agentic AI platform for visual workflows and autonomous agents. Run it with Docker on your own computer or server."
+    "description": "基于 Claude Code 代码库改造的本地 CLI 编程代理"
+  },
+  {
+    "repo": "emollick/concord",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Instrument-grade qualitative text analysis: AI-coded corpora, gold calibration, DSL/PPI-corrected statistics, Evidence Ladder"
+  },
+  {
+    "repo": "tamnd/ascii-gif",
+    "branch": "main",
+    "language": "Go",
+    "description": "Turn a terminal session into a good-looking animated GIF. A vhs wrapper with an attractive default look."
+  },
+  {
+    "repo": "ayush-that/jiang-clips",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
+  },
+  {
+    "repo": "ZeroAd-06/MAACodex",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "redai-infra/Relax",
+    "branch": "main",
+    "language": "Python",
+    "description": "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale"
+  },
+  {
+    "repo": "data-science-on-aws/data-science-on-aws",
+    "branch": "master",
+    "language": "Jupyter Notebook",
+    "description": "AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker"
+  },
+  {
+    "repo": "atomiks/tippyjs",
+    "branch": "v6",
+    "language": "JavaScript",
+    "description": "Tooltip, popover, dropdown, and menu library"
+  },
+  {
+    "repo": "Novaquant-labs/hyperliquid-trading-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
+  },
+  {
+    "repo": "minix3/minix",
+    "branch": "master",
+    "language": "Other",
+    "description": "Redirection to the real github page only."
+  },
+  {
+    "repo": "ryanstephen/lil-agents",
+    "branch": "main",
+    "language": "Swift",
+    "description": "tiny AI companions that live on your macOS dock"
+  },
+  {
+    "repo": "DanMcInerney/architect-loop",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Claude Fable 5 as architect, GPT-5.5 Codex as builder, the repo as memory - a research-backed Claude Code skill for the cross-vendor agent loop"
+  },
+  {
+    "repo": "zzzhhh1/free-nodes",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "aaviasulin123-design/kms-pico-latest-m6",
+    "branch": "main",
+    "language": "C#",
+    "description": "A secure, educational toolkit for understanding KMS activation, designed for lab environments."
   }
 ]
