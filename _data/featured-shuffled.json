@@ -1,146 +1,146 @@
 [
   {
-    "repo": "whwh1233/StepFlow-Duck",
+    "repo": "Ariescar/anyCreature",
     "branch": "main",
     "language": "JavaScript",
-    "description": "cpa+duck结合体"
-  },
-  {
-    "repo": "uczltw6/trace-file-lineage",
-    "branch": "main",
-    "language": "Python",
-    "description": "Find which script, notebook, data, command, or AI agent produced a file — locally, with evidence and honest uncertainty."
-  },
-  {
-    "repo": "Happy-Chen-CH/text_classification",
-    "branch": "main",
-    "language": "Python",
-    "description": "This is a text classification project based on the Category News feature of Toutiao. Initially, we used the random forest algorithm, then upgraded to FastText, and finally built a new text classification model using a BERT pre-trained model with an added fully connected layer.There may still contain several bugs—let's work together to fix them."
-  },
-  {
-    "repo": "quarkusio/quarkus",
-    "branch": "main",
-    "language": "Java",
-    "description": "Quarkus: Supersonic Subatomic Java."
-  },
-  {
-    "repo": "pvpoxx/PrismLauncherCrackedEly",
-    "branch": "main",
-    "language": "C++",
-    "description": "Download Prism Launcher with Ely.by Launcher 'unblock' the use of Offline Accounts, disabling the restriction of having a functional Online Account."
-  },
-  {
-    "repo": "Mclisterjoeh2o/yellowkey-bitlocker",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "yellowkey  bitlocker github vulnerability  bypass  cve-2026-45585 windows 11 security zero day exploit winre recovery mode poc nightmare eclipse chaotic eclipse exploit tool usb attack encryption hack script mitigation guide fstx winpeshl shell unpatched fix tool"
-  },
-  {
-    "repo": "deeplethe/ForgeRAG",
-    "branch": "main",
-    "language": "Python",
-    "description": "Production-Ready RAG with Structure-Aware Reasoning"
-  },
-  {
-    "repo": "martinkoutecky/tine",
-    "branch": "master",
-    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "xullexer/PYDNS-Scanner",
-    "branch": "main",
-    "language": "Python",
-    "description": "A modern, high-performance DNS scanner with a beautiful Terminal User Interface (TUI) built with Textual. This tool can scan millions of IP addresses to find working DNS servers with optional Slipstream proxy testing and automatic multi-platform client download."
-  },
-  {
-    "repo": "sandeco/reversa",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Transform legacy systems into executable specifications for AI coding agents"
-  },
-  {
-    "repo": "QingJ01/DeepSeekCode",
-    "branch": "main",
+    "repo": "backstage/backstage",
+    "branch": "master",
     "language": "TypeScript",
-    "description": "基于 Claude Code 代码库改造的本地 CLI 编程代理"
+    "description": "Backstage is an open framework for building developer portals"
   },
   {
-    "repo": "emollick/concord",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Instrument-grade qualitative text analysis: AI-coded corpora, gold calibration, DSL/PPI-corrected statistics, Evidence Ladder"
-  },
-  {
-    "repo": "tamnd/ascii-gif",
+    "repo": "james-6-23/codex2api",
     "branch": "main",
     "language": "Go",
-    "description": "Turn a terminal session into a good-looking animated GIF. A vhs wrapper with an attractive default look."
+    "description": ""
   },
   {
-    "repo": "ayush-that/jiang-clips",
+    "repo": "klsf/codex-register",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
+    "description": "用于批量注册 OpenAI 账号、登录生成 `auth` 授权文件，以及批量检查凭证剩余可用额度。"
   },
   {
-    "repo": "ZeroAd-06/MAACodex",
+    "repo": "i12bp8/TagTinker",
     "branch": "main",
-    "language": "JavaScript",
-    "description": ""
+    "language": "C",
+    "description": "Flipper Zero app for ESL research using IR. All based on https://www.furrtek.org/?a=esl"
   },
   {
-    "repo": "redai-infra/Relax",
-    "branch": "main",
-    "language": "Python",
-    "description": "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale"
-  },
-  {
-    "repo": "data-science-on-aws/data-science-on-aws",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker"
-  },
-  {
-    "repo": "atomiks/tippyjs",
-    "branch": "v6",
-    "language": "JavaScript",
-    "description": "Tooltip, popover, dropdown, and menu library"
-  },
-  {
-    "repo": "Novaquant-labs/hyperliquid-trading-bot",
+    "repo": "networkx/networkx",
     "branch": "main",
     "language": "Python",
-    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
+    "description": "Network Analysis in Python"
   },
   {
-    "repo": "minix3/minix",
-    "branch": "master",
-    "language": "Other",
-    "description": "Redirection to the real github page only."
+    "repo": "bokeh/bokeh",
+    "branch": "branch-3.4",
+    "language": "TypeScript",
+    "description": "Interactive Data Visualization in the browser, from  Python"
   },
   {
-    "repo": "ryanstephen/lil-agents",
+    "repo": "babel/babel-preset-env",
     "branch": "main",
-    "language": "Swift",
-    "description": "tiny AI companions that live on your macOS dock"
+    "language": "JavaScript",
+    "description": "PSA: this repo has been moved into babel/babel -->"
   },
   {
-    "repo": "DanMcInerney/architect-loop",
+    "repo": "JuliusBrussee/caveman",
+    "branch": "main",
+    "language": "Python",
+    "description": "🪨 why use many token when few token do trick — Claude Code skill that cuts 75% of tokens by talking like caveman"
+  },
+  {
+    "repo": "wuyoscar/gpt_image_2_skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Curated T2I prompts and skill/CLI wrappers for GPT Image 2"
+  },
+  {
+    "repo": "Anetedith12807/Ethereum-MEV-Bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Advanced MEV (Maximal Extractable Value) bot for Ethereum mainnet with Flashbots integration, sandwich attacks, front-running, back-running, and cross-DEX arbitrage."
+  },
+  {
+    "repo": "mliu98/awesome-human-distillation",
+    "branch": "main",
+    "language": "Python",
+    "description": "A curated catalog of human distillliation agent skills"
+  },
+  {
+    "repo": "psf/black",
+    "branch": "main",
+    "language": "Python",
+    "description": "The uncompromising Python code formatter"
+  },
+  {
+    "repo": "TristanH/wikiwise",
     "branch": "main",
     "language": "HTML",
-    "description": "Claude Fable 5 as architect, GPT-5.5 Codex as builder, the repo as memory - a research-backed Claude Code skill for the cross-vendor agent loop"
-  },
-  {
-    "repo": "zzzhhh1/free-nodes",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "aaviasulin123-design/kms-pico-latest-m6",
+    "repo": "JakeWharton/butterknife",
+    "branch": "master",
+    "language": "Java",
+    "description": "Bind Android views and callbacks to fields and methods."
+  },
+  {
+    "repo": "fafathops152/Pokemon-Pokopia-For-PC",
     "branch": "main",
-    "language": "C#",
-    "description": "A secure, educational toolkit for understanding KMS activation, designed for lab environments."
+    "language": "C++",
+    "description": "Pokémon Pokopia For PC 2026 is the complete Windows edition of the beloved creature-collecting adventure game. Explore the beautiful Pokopia region, catch and train unique Pokémon, battle powerful trainers, and become the ultimate Champion. Now fully playable on PC with enhanced graphics, smooth performance"
+  },
+  {
+    "repo": "liyown/marknative",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A Markdown rendering engine that generates paginated PNG and SVG output — no browser, no Chromium, no DOM."
+  },
+  {
+    "repo": "S-Trespassing/claw-in-chrome",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "这是一个放在 Chrome 侧边栏里的助手扩展。解除了Claude in Chrome的登录限制和套餐限制,支持自定义模型供应商,并且支持编辑原插件不支持编辑的参数,让您的大模型在该插件中有更好的表现!"
+  },
+  {
+    "repo": "angular/angular-cli",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "CLI tool for Angular"
+  },
+  {
+    "repo": "raspberrypi/firmware",
+    "branch": "master",
+    "language": "Other",
+    "description": "This repository contains pre-compiled binaries of the current Raspberry Pi  kernel and modules, userspace libraries, and bootloader/GPU firmware."
+  },
+  {
+    "repo": "ReactiveX/RxAndroid",
+    "branch": "3.x",
+    "language": "Java",
+    "description": "RxJava bindings for Android"
+  },
+  {
+    "repo": "Uniswap/v2-core",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🦄 🦄  Core smart contracts of Uniswap V2"
+  },
+  {
+    "repo": "Robbyant/lingbot-world",
+    "branch": "main",
+    "language": "Python",
+    "description": "Advancing Open-source World Models"
+  },
+  {
+    "repo": "ToolSeRF/TaHa-Direct-Reverse-Tunnel-Runner",
+    "branch": "main",
+    "language": "Shell",
+    "description": "راه اندازی و مدیریت تانل مستقیم و معکوس(ریورس) با بیش از 150 پروتو برای عبور از فیلترینگ و پاسخگو برای سرورهایی با محدودیت بسیار شدید، راه اندازی بین یک یا چند سرور، به یاد طاها هوشیار کودک 12 ساله جان فدای میهن"
   }
 ]
