@@ -1,8 +1,8 @@
 {
-  "repo": "qiayuanl/roto",
+  "repo": "sahib453/WinMac",
   "branch": "main",
-  "language": "Python",
-  "description": "Whole-trajectory SQP retargeting of human motion to humanoid robots",
-  "stars": 228,
-  "forks": 12
+  "language": "HLSL",
+  "description": "Run an Xbox Series title you own on Apple Silicon Macs: native Metal backend, CrossOver Wine, Rosetta 2",
+  "stars": 298,
+  "forks": 50
 }
