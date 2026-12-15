@@ -1,8 +1,8 @@
 {
-  "repo": "sahib453/WinMac",
+  "repo": "HyunSeob/droidpod",
   "branch": "main",
-  "language": "HLSL",
-  "description": "Run an Xbox Series title you own on Apple Silicon Macs: native Metal backend, CrossOver Wine, Rosetta 2",
-  "stars": 298,
+  "language": "Java",
+  "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+  "stars": 294,
   "forks": 50
 }

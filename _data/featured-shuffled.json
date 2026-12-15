@@ -1,146 +1,146 @@
 [
   {
-    "repo": "unclebob/swarm-forge",
+    "repo": "crafter-station/Muelle",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect."
+  },
+  {
+    "repo": "iamfakeguru/claude-md",
     "branch": "main",
     "language": "Shell",
-    "description": "A simple tool for coordinating several AI agents."
+    "description": "Production-grade agent directives for Claude Code"
   },
   {
-    "repo": "Robbyant/lingbot-vla",
+    "repo": "silverstein/minutes",
     "branch": "main",
-    "language": "Python",
-    "description": "A Pragmatic VLA Foundation Model"
+    "language": "Rust",
+    "description": "Every meeting, every idea, every voice note — searchable by your AI. Open-source, privacy-first conversation memory layer."
   },
   {
-    "repo": "emberjs/ember.js",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Ember.js - A JavaScript framework for creating ambitious web applications"
-  },
-  {
-    "repo": "openTrinity/mycontext",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "MyContext is a local-first desktop app for everyday communication and knowledge work"
-  },
-  {
-    "repo": "massgravel/Microsoft-Activation-Scripts",
-    "branch": "master",
-    "language": "Batchfile",
-    "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting."
-  },
-  {
-    "repo": "MetaMask/metamask-extension",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": ":globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites"
-  },
-  {
-    "repo": "Unclecode/Crawl4AI",
-    "branch": "main",
-    "language": "Python",
-    "description": "🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN"
-  },
-  {
-    "repo": "tamnd/ascii-gif",
-    "branch": "main",
-    "language": "Go",
-    "description": "Turn a terminal session into a good-looking animated GIF. A vhs wrapper with an attractive default look."
-  },
-  {
-    "repo": "cdanielc293/Jenny-Mod-All-Versions",
-    "branch": "main",
-    "language": "C#",
-    "description": "Jenny Mod: Minecraft 1.12.2 Java download, Bedrock addon, Pocket Edition PE mcpack, Android APK. SchnuriTV original, Ellie companion, Slime Girl. Forge loader setup, Fabric port, custom animations, interactive skins. Installation guide, dependency files, .jar download, crash fix, portable."
-  },
-  {
-    "repo": "TryHarder-L/NiniMenu",
-    "branch": "main",
-    "language": "Go",
-    "description": "一款温馨的情侣家庭每日菜单推荐与食谱管理应用，告别今天吃什么的纠结。"
-  },
-  {
-    "repo": "sass/sass",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Sass makes CSS fun!"
-  },
-  {
-    "repo": "videolan/vlc",
-    "branch": "master",
-    "language": "C",
-    "description": "VLC media player - All pull requests are ignored, please use MRs on https://code.videolan.org/videolan/vlc"
-  },
-  {
-    "repo": "math-ai-org/mathcode",
-    "branch": "main",
-    "language": "Python",
-    "description": "MathCode: A Frontier Mathematical Coding Agent"
-  },
-  {
-    "repo": "tqdm/tqdm",
-    "branch": "master",
-    "language": "Python",
-    "description": ":zap: A Fast, Extensible Progress Bar for Python and CLI"
-  },
-  {
-    "repo": "goharbor/community",
-    "branch": "main",
-    "language": "Other",
-    "description": "Harbor community-related material"
-  },
-  {
-    "repo": "SnapKit/SnapKit",
-    "branch": "develop",
-    "language": "Swift",
-    "description": "A Swift Autolayout DSL for iOS & OS X"
-  },
-  {
-    "repo": "doctrine/orm",
-    "branch": "3.2.x",
-    "language": "PHP",
-    "description": "Doctrine Object Relational Mapper (ORM)"
-  },
-  {
-    "repo": "grafana/grafana",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more."
-  },
-  {
-    "repo": "apache/flink",
+    "repo": "confluentinc/schema-registry",
     "branch": "master",
     "language": "Java",
-    "description": "Apache Flink"
+    "description": "Confluent Schema Registry for Kafka"
   },
   {
-    "repo": "mrdoob/three.js",
-    "branch": "dev",
-    "language": "JavaScript",
-    "description": "JavaScript 3D Library."
-  },
-  {
-    "repo": "zengxiao-he/triton-llm-kernel-lab",
+    "repo": "aitradingbotspro/cryto-trading-ai-assistant",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "AI guardian for manual crypto traders — risk monitoring, strategy validation & emotional trading detection. No trade execution."
   },
   {
-    "repo": "trading-2028/polymarket-ai-trading",
+    "repo": "dsd2077/CyberVerse",
     "branch": "main",
-    "language": "HTML",
-    "description": "Polymarket Polymarket AI trading AI trading prediction markets prediction markets paper trading paper trading OpenAI OpenAI Node.js Node.js Express Express Docker Docker CLOB CLOB mean reversion mean reversion dashboard dashboard crypto bot crypto bot SQLite SQLite automated trading automated trading API API research trading research trading"
+    "language": "Python",
+    "description": "CyberVerse is an open-source digital human agent platform with real-time video calling. Create an AI agent you can see and talk to, face to face, just like a video call."
   },
   {
-    "repo": "haeyupi/hotmail_re_plugin",
+    "repo": "lightningpixel/modly",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Desktop app to generate 3D models from images using local AI — runs entirely on your GPU"
+  },
+  {
+    "repo": "microsoft/terminal",
+    "branch": "main",
+    "language": "C++",
+    "description": "The new Windows Terminal and the original Windows console host, all in the same place!"
+  },
+  {
+    "repo": "virgo777/buddyme",
+    "branch": "master",
+    "language": "Python",
+    "description": "Lightweight agent framework with layered personality evolution, three-tier skill loading and heartbeat memory system."
+  },
+  {
+    "repo": "dikurdikur/palmier-pro-windows",
+    "branch": "main",
+    "language": "C#",
+    "description": "Palmier Pro AI video editor macOS windows timeline multitrack NLE footage model context protocol MCP server agent Claude Cursor Swift SwiftUI AVFoundation storyboard audio prores metal automation rendering fx"
+  },
+  {
+    "repo": "thillygooth/questboard",
     "branch": "main",
     "language": "JavaScript",
-    "description": ""
+    "description": "A gamified family chore tracker built with React, FastAPI, and Docker. Family members claim daily and weekly chores to earn points, then redeem them for real-world rewards. Features per-player profiles, age-appropriate chore filtering, auto daily/weekly resets, and a shared backend for real-time sync across devices."
   },
   {
-    "repo": "samber/cc-skills-golang",
+    "repo": "jquery/jquery",
     "branch": "main",
-    "language": "Go",
-    "description": "🧑‍🎨 A collection of Golang agentic skills that works"
+    "language": "JavaScript",
+    "description": "jQuery JavaScript Library"
+  },
+  {
+    "repo": "brunch/brunch",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "🍴 Web applications made easy. Since 2011."
+  },
+  {
+    "repo": "HermannBjorgvin/Clawdmeter",
+    "branch": "main",
+    "language": "C",
+    "description": "ESP32 desk dashboard that shows Claude Code usage"
+  },
+  {
+    "repo": "behzadea12/Paqet-Tunnel-Manager",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Management script for paqet: raw socket KCP-based tunnel for firewall/DPI bypass. Supports kharej server and Iran client configurations."
+  },
+  {
+    "repo": "benlamiro/ShipGenAI",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "🚀 50 production-ready Generative AI SaaS apps — brand them, ship them, keep 100% of the revenue. Stripe billing · Google OAuth · Vercel deploy · MIT licensed"
+  },
+  {
+    "repo": "gcc-mirror/gcc",
+    "branch": "master",
+    "language": "C++",
+    "description": "Mirror of the GNU Compiler Collection master repository."
+  },
+  {
+    "repo": "AgriciDaniel/claude-seo",
+    "branch": "main",
+    "language": "Python",
+    "description": "Universal SEO skill for Claude Code. Comprehensive SEO analysis for any website or business type."
+  },
+  {
+    "repo": "nhevers/MoltBrain",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Long-term memory layer for OpenClaw & MoltBook agents that learns and recalls your project context automatically."
+  },
+  {
+    "repo": "samanalalokaya/polymarket-copy-trading-bot",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
+  },
+  {
+    "repo": "DARKHOLEUM/VoidStrap-For-Roblox",
+    "branch": "main",
+    "language": "C#",
+    "description": "VoidStrap: Roblox bootstrapper, launcher utility. FFlag Editor, FastFlags, FPS Unlocker, memory trimmer, CPU watcher. UI customization, Aero theme, AniWatch layout, Nvidia Profile Inspector, .NET 10. Font sharpening, skybox changer, Join-Game Notify, AppSettings JSON, client optimization."
+  },
+  {
+    "repo": "stackpathLab/polymarket-copy-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot"
+  },
+  {
+    "repo": "Xuanwo/xurl",
+    "branch": "main",
+    "language": "Rust",
+    "description": "xURL: Client for AI Agents URLs"
+  },
+  {
+    "repo": "nocodb/nocodb",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative"
   }
 ]
