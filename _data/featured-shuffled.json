@@ -1,146 +1,146 @@
 [
   {
-    "repo": "crafter-station/Muelle",
+    "repo": "Pixel20646/vulkan-directx-compatibility-layer",
     "branch": "main",
-    "language": "Rust",
-    "description": "A lightweight, macOS-style dock for Windows 11, with glass visuals, smooth magnification, and Genie effect."
+    "language": "C++",
+    "description": "Open-source Vulkan translation layer for Direct3D 8, 9, 10 and 11 gaming on Linux with Wine compatibility."
   },
   {
-    "repo": "iamfakeguru/claude-md",
+    "repo": "sgInnora/alipay-deeplink-research",
     "branch": "main",
-    "language": "Shell",
-    "description": "Production-grade agent directives for Claude Code"
+    "language": "HTML",
+    "description": "Alipay DeepLink + JSBridge Security Research - 17 Verified Vulnerabilities | 支付宝DeepLink安全研究 | Full Report: innora.ai/zfb"
   },
   {
-    "repo": "silverstein/minutes",
+    "repo": "spring-cloud/spring-cloud-kubernetes",
     "branch": "main",
-    "language": "Rust",
-    "description": "Every meeting, every idea, every voice note — searchable by your AI. Open-source, privacy-first conversation memory layer."
-  },
-  {
-    "repo": "confluentinc/schema-registry",
-    "branch": "master",
     "language": "Java",
-    "description": "Confluent Schema Registry for Kafka"
+    "description": "Kubernetes integration with Spring Cloud Discovery Client, Configuration, etc..."
   },
   {
-    "repo": "aitradingbotspro/cryto-trading-ai-assistant",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI guardian for manual crypto traders — risk monitoring, strategy validation & emotional trading detection. No trade execution."
-  },
-  {
-    "repo": "dsd2077/CyberVerse",
-    "branch": "main",
-    "language": "Python",
-    "description": "CyberVerse is an open-source digital human agent platform with real-time video calling. Create an AI agent you can see and talk to, face to face, just like a video call."
-  },
-  {
-    "repo": "lightningpixel/modly",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Desktop app to generate 3D models from images using local AI — runs entirely on your GPU"
-  },
-  {
-    "repo": "microsoft/terminal",
+    "repo": "aidenboomhero/Subnautica-2-PS5-Port",
     "branch": "main",
     "language": "C++",
-    "description": "The new Windows Terminal and the original Windows console host, all in the same place!"
+    "description": "Subnautica 2 PS5 Port download sequel underwater survival ocean base building crafting leviathans co-op multiplayer exploration biomes creatures sea submarines planet blueprints oxygen resources vehicles equipment abyss scuba ecosystem alien technology flora fauna deep sea diving."
   },
   {
-    "repo": "virgo777/buddyme",
-    "branch": "master",
+    "repo": "PsiACE/skills",
+    "branch": "main",
+    "language": "HTML",
+    "description": "A small, shared skill library by builders, for builders."
+  },
+  {
+    "repo": "cs50victor/claude-code-teams-mcp",
+    "branch": "main",
     "language": "Python",
-    "description": "Lightweight agent framework with layered personality evolution, three-tier skill loading and heartbeat memory system."
+    "description": "use claude code's agent teams orchestraction with any harness"
   },
   {
-    "repo": "dikurdikur/palmier-pro-windows",
-    "branch": "main",
-    "language": "C#",
-    "description": "Palmier Pro AI video editor macOS windows timeline multitrack NLE footage model context protocol MCP server agent Claude Cursor Swift SwiftUI AVFoundation storyboard audio prores metal automation rendering fx"
-  },
-  {
-    "repo": "thillygooth/questboard",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A gamified family chore tracker built with React, FastAPI, and Docker. Family members claim daily and weekly chores to earn points, then redeem them for real-world rewards. Features per-player profiles, age-appropriate chore filtering, auto daily/weekly resets, and a shared backend for real-time sync across devices."
-  },
-  {
-    "repo": "jquery/jquery",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "jQuery JavaScript Library"
-  },
-  {
-    "repo": "brunch/brunch",
+    "repo": "mui/mui-x",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "🍴 Web applications made easy. Since 2011."
+    "language": "TypeScript",
+    "description": "MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!"
   },
   {
-    "repo": "HermannBjorgvin/Clawdmeter",
+    "repo": "tvytlx/ai-agent-deep-dive",
     "branch": "main",
-    "language": "C",
-    "description": "ESP32 desk dashboard that shows Claude Code usage"
+    "language": "Python",
+    "description": "AI Agent 源码深度研究报告"
   },
   {
-    "repo": "behzadea12/Paqet-Tunnel-Manager",
+    "repo": "iamlukethedev/Claw3D",
     "branch": "main",
-    "language": "Shell",
-    "description": "Management script for paqet: raw socket KCP-based tunnel for firewall/DPI bypass. Supports kharej server and Iran client configurations."
+    "language": "TypeScript",
+    "description": "Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications."
   },
   {
-    "repo": "benlamiro/ShipGenAI",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "🚀 50 production-ready Generative AI SaaS apps — brand them, ship them, keep 100% of the revenue. Stripe billing · Google OAuth · Vercel deploy · MIT licensed"
-  },
-  {
-    "repo": "gcc-mirror/gcc",
+    "repo": "mongodb/mongo",
     "branch": "master",
     "language": "C++",
-    "description": "Mirror of the GNU Compiler Collection master repository."
+    "description": "The MongoDB Database"
   },
   {
-    "repo": "AgriciDaniel/claude-seo",
-    "branch": "main",
-    "language": "Python",
-    "description": "Universal SEO skill for Claude Code. Comprehensive SEO analysis for any website or business type."
-  },
-  {
-    "repo": "nhevers/MoltBrain",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Long-term memory layer for OpenClaw & MoltBook agents that learns and recalls your project context automatically."
-  },
-  {
-    "repo": "samanalalokaya/polymarket-copy-trading-bot",
+    "repo": "HBAI-Ltd/Toonflow-app",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
+    "language": "HTML",
+    "description": "Toonflow 是一款 AI 短剧漫剧工具，能够利用 AI 技术将小说自动转化为剧本，并结合 AI 生成的图片和视频，实现高效的短剧创作。借助 Toonflow，可以轻松完成从文字到影像的全流程，让短剧制作变得更加智能与便捷。"
   },
   {
-    "repo": "DARKHOLEUM/VoidStrap-For-Roblox",
+    "repo": "pluk-inc/md-preview.app",
     "branch": "main",
-    "language": "C#",
-    "description": "VoidStrap: Roblox bootstrapper, launcher utility. FFlag Editor, FastFlags, FPS Unlocker, memory trimmer, CPU watcher. UI customization, Aero theme, AniWatch layout, Nvidia Profile Inspector, .NET 10. Font sharpening, skybox changer, Join-Game Notify, AppSettings JSON, client optimization."
+    "language": "Swift",
+    "description": "A simple Markdown viewer for reading .md files"
   },
   {
-    "repo": "stackpathLab/polymarket-copy-trading-bot",
+    "repo": "JackChen-me/open-multi-agent",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot"
+    "description": "Production-grade multi-agent orchestration framework. Model-agnostic, supports team collaboration, task scheduling, and inter-agent communication."
   },
   {
-    "repo": "Xuanwo/xurl",
+    "repo": "facebook/hermes",
     "branch": "main",
+    "language": "JavaScript",
+    "description": "A JavaScript engine optimized for running React Native."
+  },
+  {
+    "repo": "sharkdp/fd",
+    "branch": "master",
     "language": "Rust",
-    "description": "xURL: Client for AI Agents URLs"
+    "description": "A simple, fast and user-friendly alternative to 'find'"
   },
   {
-    "repo": "nocodb/nocodb",
-    "branch": "develop",
+    "repo": "asdsadasdasdasdsd121/Crimson-Desert-RenoDX",
+    "branch": "main",
+    "language": "C++",
+    "description": "Crimson Desert RenoDX Full Version 2026 – Advanced Graphics Rendering Mod for Crimson Desert. Enhances lighting, dynamic shadows, realistic reflections, ambient occlusion and post-processing using RenoDX. Delivers significantly better visual fidelity and cinematic quality."
+  },
+  {
+    "repo": "openai/sora-prompt-engineering-guide",
+    "branch": "main",
+    "language": "Other",
+    "description": "Guide for prompt engineering for video generation with Sora."
+  },
+  {
+    "repo": "zats/permiso",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Permission dialog for accessibility settings as seen in Codex Computer Use https://x.com/lexrus/status/2044929029334245819"
+  },
+  {
+    "repo": "PabloLopezParada/RACCOIN-Coin-Pusher-Roguelike-Desktop",
+    "branch": "main",
+    "language": "C++",
+    "description": "RACCOIN: Coin Pusher Roguelike Full Version 2026 is an addictive blend of classic coin pusher machines and roguelike gameplay. Push coins, collect epic rewards, upgrade your raccoon, unlock powerful relics and new machines across endless runs. Deep progression, high replayability, and satisfying coin mechanics. 🦝"
+  },
+  {
+    "repo": "standardagents/sip",
+    "branch": "main",
     "language": "TypeScript",
-    "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative"
+    "description": "Small Image Processor - Ultra memory-efficient image processing for Cloudflare Workers 🟠"
+  },
+  {
+    "repo": "codetrybe/polymarket-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket arbitrage bot polymarket arbitrage bot"
+  },
+  {
+    "repo": "endless-sky-team/ai-trading-agent",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "llm trading bot ai agent crypto bitcoin ethereum perpetuals openrouter lighter algorithmic automated quant typescript react postgres bun fintech defi machine-learning open-source crypto-bot signals"
+  },
+  {
+    "repo": "tiangolo/fastapi",
+    "branch": "master",
+    "language": "Python",
+    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+  },
+  {
+    "repo": "michelleoincx/genspark.ai-openclaw",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OpenClaw for genspark.ai — open-source extension that claws through every paywall and rate limit. Install in one command, run forever free."
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "HyunSeob/droidpod",
+  "repo": "Steelman-Labs/dexter",
   "branch": "main",
-  "language": "Java",
-  "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-  "stars": 294,
-  "forks": 50
+  "language": "Python",
+  "description": "Steelman Labs Dexter-1: a visual-language-action model for computer use",
+  "stars": 253,
+  "forks": 27
 }
