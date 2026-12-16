@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Pixel20646/vulkan-directx-compatibility-layer",
-    "branch": "main",
-    "language": "C++",
-    "description": "Open-source Vulkan translation layer for Direct3D 8, 9, 10 and 11 gaming on Linux with Wine compatibility."
-  },
-  {
-    "repo": "sgInnora/alipay-deeplink-research",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Alipay DeepLink + JSBridge Security Research - 17 Verified Vulnerabilities | 支付宝DeepLink安全研究 | Full Report: innora.ai/zfb"
-  },
-  {
-    "repo": "spring-cloud/spring-cloud-kubernetes",
-    "branch": "main",
-    "language": "Java",
-    "description": "Kubernetes integration with Spring Cloud Discovery Client, Configuration, etc..."
-  },
-  {
-    "repo": "aidenboomhero/Subnautica-2-PS5-Port",
-    "branch": "main",
-    "language": "C++",
-    "description": "Subnautica 2 PS5 Port download sequel underwater survival ocean base building crafting leviathans co-op multiplayer exploration biomes creatures sea submarines planet blueprints oxygen resources vehicles equipment abyss scuba ecosystem alien technology flora fauna deep sea diving."
-  },
-  {
-    "repo": "PsiACE/skills",
-    "branch": "main",
-    "language": "HTML",
-    "description": "A small, shared skill library by builders, for builders."
-  },
-  {
-    "repo": "cs50victor/claude-code-teams-mcp",
-    "branch": "main",
-    "language": "Python",
-    "description": "use claude code's agent teams orchestraction with any harness"
-  },
-  {
-    "repo": "mui/mui-x",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!"
-  },
-  {
-    "repo": "tvytlx/ai-agent-deep-dive",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI Agent 源码深度研究报告"
-  },
-  {
-    "repo": "iamlukethedev/Claw3D",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Claw3D is an open source 3D engine built on OpenClaw for creating games, simulations, and high-performance 3D applications."
-  },
-  {
-    "repo": "mongodb/mongo",
-    "branch": "master",
-    "language": "C++",
-    "description": "The MongoDB Database"
-  },
-  {
-    "repo": "HBAI-Ltd/Toonflow-app",
-    "branch": "master",
-    "language": "HTML",
-    "description": "Toonflow 是一款 AI 短剧漫剧工具，能够利用 AI 技术将小说自动转化为剧本，并结合 AI 生成的图片和视频，实现高效的短剧创作。借助 Toonflow，可以轻松完成从文字到影像的全流程，让短剧制作变得更加智能与便捷。"
-  },
-  {
-    "repo": "pluk-inc/md-preview.app",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A simple Markdown viewer for reading .md files"
-  },
-  {
-    "repo": "JackChen-me/open-multi-agent",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Production-grade multi-agent orchestration framework. Model-agnostic, supports team collaboration, task scheduling, and inter-agent communication."
-  },
-  {
-    "repo": "facebook/hermes",
+    "repo": "direkturcrypto/polymarket-terminal",
     "branch": "main",
     "language": "JavaScript",
-    "description": "A JavaScript engine optimized for running React Native."
+    "description": "Copy, Scalping & Sniper for polymarket"
   },
   {
-    "repo": "sharkdp/fd",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A simple, fast and user-friendly alternative to 'find'"
+    "repo": "Allanlv5324F/Lossless-Scaling-Github",
+    "branch": "main",
+    "language": "C#",
+    "description": "lossless scaling steam github lsfg frame generation"
   },
   {
-    "repo": "asdsadasdasdasdsd121/Crimson-Desert-RenoDX",
+    "repo": "ni5arga/deanonymizer",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Deanonymize anyone based on their public commenting or posting history & pattern."
+  },
+  {
+    "repo": "Lucas-blip-png/dkb-pc-recomp",
+    "branch": "bananza",
+    "language": "C",
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows with Vulkan. The 3D tutorial renders; not playable yet. No game files included."
+  },
+  {
+    "repo": "localai-org/kimodo.cpp",
     "branch": "main",
     "language": "C++",
-    "description": "Crimson Desert RenoDX Full Version 2026 – Advanced Graphics Rendering Mod for Crimson Desert. Enhances lighting, dynamic shadows, realistic reflections, ambient occlusion and post-processing using RenoDX. Delivers significantly better visual fidelity and cinematic quality."
+    "description": "NVIDIA Kimodo ported to C++/GGML"
   },
   {
-    "repo": "openai/sora-prompt-engineering-guide",
+    "repo": "SandAI-org/MAGI-2-preview",
     "branch": "main",
-    "language": "Other",
-    "description": "Guide for prompt engineering for video generation with Sora."
+    "language": "Python",
+    "description": "MAGI-2-preview: Scaling Video Generation Models Efficiently"
   },
   {
-    "repo": "zats/permiso",
+    "repo": "adtexterry-lgtm/unigit-ecosystem",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "UNIGIT public brand and ecosystem hub — AI should work for everyone."
+  },
+  {
+    "repo": "i3T4AN/KADATH",
+    "branch": "main",
+    "language": "Python",
+    "description": "Evolutionary multi-agent runtime that breeds, evaluates, and improves autonomous agents across reproducible epochs to converge on optimization of a goal."
+  },
+  {
+    "repo": "Appllama/top-welcome-screens",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "How top iOS apps say hello | 10 animated welcome screens inspired by top-earning apps. Rebuilt in React Native + Expo."
+  },
+  {
+    "repo": "theo-kirby/tmax",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "chen10191200-hue/GlassQuota",
     "branch": "main",
     "language": "Swift",
-    "description": "Permission dialog for accessibility settings as seen in Codex Computer Use https://x.com/lexrus/status/2044929029334245819"
+    "description": "Native macOS menu bar app for real Codex, Gemini and Claude quota."
   },
   {
-    "repo": "PabloLopezParada/RACCOIN-Coin-Pusher-Roguelike-Desktop",
+    "repo": "Packets/Vanta",
+    "branch": "main",
+    "language": "Solidity",
+    "description": "A two-faction battle royale. Own what you earn. The $VANTA war begins 2026."
+  },
+  {
+    "repo": "kigner/audio.cpp-webui",
+    "branch": "release-0.2",
+    "language": "C++",
+    "description": "audio.cpp with a full-task WebUI - pure C++ audio-model inference engine powered by ggml. TTS, ASR/STT, VAD, voice conversion, speaker diarization, music generation. No Python dependency."
+  },
+  {
+    "repo": "DaniilSokolyuk/video2dlssnr",
     "branch": "main",
     "language": "C++",
-    "description": "RACCOIN: Coin Pusher Roguelike Full Version 2026 is an addictive blend of classic coin pusher machines and roguelike gameplay. Push coins, collect epic rewards, upgrade your raccoon, unlock powerful relics and new machines across endless runs. Deep progression, high replayability, and satisfying coin mechanics. 🦝"
+    "description": ""
   },
   {
-    "repo": "standardagents/sip",
+    "repo": "blixvip/NullMotion",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Small Image Processor - Ultra memory-efficient image processing for Cloudflare Workers 🟠"
+    "language": "HTML",
+    "description": "Launch-film preview: a finished motion-graphics ad over the black-and-white HyperFrames drafts it grew from, with frame-accurate MP4 export."
   },
   {
-    "repo": "codetrybe/polymarket-arbitrage-bot",
+    "repo": "FZ2000/da-cli",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitrage bot polymarket arbitrage bot"
-  },
-  {
-    "repo": "endless-sky-team/ai-trading-agent",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "llm trading bot ai agent crypto bitcoin ethereum perpetuals openrouter lighter algorithmic automated quant typescript react postgres bun fintech defi machine-learning open-source crypto-bot signals"
-  },
-  {
-    "repo": "tiangolo/fastapi",
-    "branch": "master",
     "language": "Python",
-    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
+    "description": "Sync DeviantArt galleries to local folders — zero-dependency Python CLI with OAuth 2.1 PKCE, a SQLite index, and scheduled macOS syncs."
   },
   {
-    "repo": "michelleoincx/genspark.ai-openclaw",
+    "repo": "haplollc/ThinkingOrbs",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Dotted, honestly-3D loading indicators for AI and agent interfaces in SwiftUI. Nine hand-tuned designs, two tuned sizes."
+  },
+  {
+    "repo": "timoncool/YuE2-Studio",
     "branch": "main",
     "language": "TypeScript",
-    "description": "OpenClaw for genspark.ai — open-source extension that claws through every paywall and rate limit. Install in one command, run forever free."
+    "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update."
+  },
+  {
+    "repo": "sanjanvandijk/SwarmSync",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Edge-empowered SwarmSync orchestrates real-time data-driven workflows across self-healing, multi-cloud deployments. implementing modern self-healing patterns"
+  },
+  {
+    "repo": "CodeDrobe/skills",
+    "branch": "main",
+    "language": "CSS",
+    "description": "Open-source OpenAI Codex theming Skill, AI theme generator, and cross-platform runtime for custom Codex desktop themes."
+  },
+  {
+    "repo": "kaomei/stickman-video-director",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Turn copy into rich one-minute Gemini Omni Flash stickman video prompt packages."
+  },
+  {
+    "repo": "OpenWAM-Official/OpenWAM",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official repository for OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining."
+  },
+  {
+    "repo": "0xNatoshi/jev-codex-router",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Per-turn model & reasoning routing for Codex, driven by Jev (TypeSafe System One): picks the model, thinking depth and speed mode for every turn."
+  },
+  {
+    "repo": "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+    "branch": "main",
+    "language": "C++",
+    "description": "Experimental OptiScaler DLSS Neural Rendering fork with guarded pre-SR placement and configurable 1-3 pass processing."
   }
 ]

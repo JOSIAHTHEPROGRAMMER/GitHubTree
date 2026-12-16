@@ -1,8 +1,8 @@
 {
-  "repo": "Steelman-Labs/dexter",
+  "repo": "imdeepak20/paramount-configuration",
   "branch": "main",
-  "language": "Python",
-  "description": "Steelman Labs Dexter-1: a visual-language-action model for computer use",
-  "stars": 253,
-  "forks": 27
+  "language": "HTML",
+  "description": "Paramount Configuration previews workstation changes and logs deployment progress.",
+  "stars": 223,
+  "forks": 0
 }
