@@ -1,8 +1,8 @@
 {
-  "repo": "imdeepak20/paramount-configuration",
+  "repo": "Vishnuvpr/safe-software-fme-desktop",
   "branch": "main",
   "language": "HTML",
-  "description": "Paramount Configuration previews workstation changes and logs deployment progress.",
+  "description": "Build spatial data workflows by connecting readers, transformers, and writers in FME Workbench.",
   "stars": 223,
   "forks": 0
 }

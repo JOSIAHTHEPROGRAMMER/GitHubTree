@@ -1,146 +1,146 @@
 [
   {
-    "repo": "direkturcrypto/polymarket-terminal",
+    "repo": "perplexityai/bumblebee",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Copy, Scalping & Sniper for polymarket"
+    "language": "Go",
+    "description": "Read-only inventory collector for package, extension, and developer-tool metadata on macOS and Linux developer endpoints, built for fast supply-chain exposure checks."
   },
   {
-    "repo": "Allanlv5324F/Lossless-Scaling-Github",
-    "branch": "main",
-    "language": "C#",
-    "description": "lossless scaling steam github lsfg frame generation"
-  },
-  {
-    "repo": "ni5arga/deanonymizer",
+    "repo": "osolmaz/switch",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Deanonymize anyone based on their public commenting or posting history & pattern."
+    "description": "A framework for building decision-model harnesses for any kind of task. Your program offers the model a short list of next steps, and the model picks one at a time until it can answer."
   },
   {
-    "repo": "Lucas-blip-png/dkb-pc-recomp",
-    "branch": "bananza",
-    "language": "C",
-    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows with Vulkan. The 3D tutorial renders; not playable yet. No game files included."
-  },
-  {
-    "repo": "localai-org/kimodo.cpp",
-    "branch": "main",
-    "language": "C++",
-    "description": "NVIDIA Kimodo ported to C++/GGML"
-  },
-  {
-    "repo": "SandAI-org/MAGI-2-preview",
-    "branch": "main",
-    "language": "Python",
-    "description": "MAGI-2-preview: Scaling Video Generation Models Efficiently"
-  },
-  {
-    "repo": "adtexterry-lgtm/unigit-ecosystem",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "UNIGIT public brand and ecosystem hub — AI should work for everyone."
-  },
-  {
-    "repo": "i3T4AN/KADATH",
-    "branch": "main",
-    "language": "Python",
-    "description": "Evolutionary multi-agent runtime that breeds, evaluates, and improves autonomous agents across reproducible epochs to converge on optimization of a goal."
-  },
-  {
-    "repo": "Appllama/top-welcome-screens",
+    "repo": "vercel/swr",
     "branch": "main",
     "language": "TypeScript",
-    "description": "How top iOS apps say hello | 10 animated welcome screens inspired by top-earning apps. Rebuilt in React Native + Expo."
+    "description": "React Hooks for Data Fetching"
   },
   {
-    "repo": "theo-kirby/tmax",
+    "repo": "nolenroyalty/yt-browse",
     "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "Go",
+    "description": "it's like search, but for youtube"
   },
   {
-    "repo": "chen10191200-hue/GlassQuota",
+    "repo": "yearn/yearn-finance",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "🏦 yearn v2 web interface"
+  },
+  {
+    "repo": "openai/CLIP",
     "branch": "main",
-    "language": "Swift",
-    "description": "Native macOS menu bar app for real Codex, Gemini and Claude quota."
+    "language": "Jupyter Notebook",
+    "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image"
   },
   {
-    "repo": "Packets/Vanta",
-    "branch": "main",
-    "language": "Solidity",
-    "description": "A two-faction battle royale. Own what you earn. The $VANTA war begins 2026."
+    "repo": "vuejs/awesome-vue",
+    "branch": "master",
+    "language": "Other",
+    "description": "🎉 A curated list of awesome things related to Vue.js"
   },
   {
-    "repo": "kigner/audio.cpp-webui",
-    "branch": "release-0.2",
-    "language": "C++",
-    "description": "audio.cpp with a full-task WebUI - pure C++ audio-model inference engine powered by ggml. TTS, ASR/STT, VAD, voice conversion, speaker diarization, music generation. No Python dependency."
-  },
-  {
-    "repo": "DaniilSokolyuk/video2dlssnr",
-    "branch": "main",
-    "language": "C++",
-    "description": ""
-  },
-  {
-    "repo": "blixvip/NullMotion",
-    "branch": "main",
+    "repo": "ripienaar/free-for-dev",
+    "branch": "master",
     "language": "HTML",
-    "description": "Launch-film preview: a finished motion-graphics ad over the black-and-white HyperFrames drafts it grew from, with frame-accurate MP4 export."
+    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
   },
   {
-    "repo": "FZ2000/da-cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "Sync DeviantArt galleries to local folders — zero-dependency Python CLI with OAuth 2.1 PKCE, a SQLite index, and scheduled macOS syncs."
-  },
-  {
-    "repo": "haplollc/ThinkingOrbs",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Dotted, honestly-3D loading indicators for AI and agent interfaces in SwiftUI. Nine hand-tuned designs, two tuned sizes."
-  },
-  {
-    "repo": "timoncool/YuE2-Studio",
+    "repo": "TanStack/table",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update."
+    "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table"
   },
   {
-    "repo": "sanjanvandijk/SwarmSync",
+    "repo": "PaddlePaddle/PaddleSpeech",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award."
+  },
+  {
+    "repo": "axios/axios",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Edge-empowered SwarmSync orchestrates real-time data-driven workflows across self-healing, multi-cloud deployments. implementing modern self-healing patterns"
+    "description": "Promise based HTTP client for the browser and node.js"
   },
   {
-    "repo": "CodeDrobe/skills",
-    "branch": "main",
-    "language": "CSS",
-    "description": "Open-source OpenAI Codex theming Skill, AI theme generator, and cross-platform runtime for custom Codex desktop themes."
-  },
-  {
-    "repo": "kaomei/stickman-video-director",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Turn copy into rich one-minute Gemini Omni Flash stickman video prompt packages."
-  },
-  {
-    "repo": "OpenWAM-Official/OpenWAM",
+    "repo": "google/generative-ai-python",
     "branch": "main",
     "language": "Python",
-    "description": "Official repository for OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining."
+    "description": "This SDK is now deprecated, use the new unified Google GenAI SDK."
   },
   {
-    "repo": "0xNatoshi/jev-codex-router",
+    "repo": "firecracker-microvm/firecracker",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Secure and fast microVMs for serverless computing."
+  },
+  {
+    "repo": "dwzhu-pku/PaperBanana",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Per-turn model & reasoning routing for Codex, driven by Jev (TypeSafe System One): picks the model, thinking depth and speed mode for every turn."
+    "description": "PaperBanana: Automating Academic Illustration For AI Scientists"
   },
   {
-    "repo": "wilsjo2/OptiScaler-DLSSNR-PreSR-Multipass",
+    "repo": "ory/oathkeeper",
+    "branch": "master",
+    "language": "Go",
+    "description": "A cloud native Identity & Access Proxy / API (IAP) and Access Control Decision API that authenticates, authorizes, and mutates incoming HTTP(s) requests. Inspired by the BeyondCorp / Zero Trust white paper. Written in Go."
+  },
+  {
+    "repo": "chalk/chalk",
     "branch": "main",
+    "language": "JavaScript",
+    "description": "🖍 Terminal string styling done right"
+  },
+  {
+    "repo": "validatorjs/validator.js",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "String validation"
+  },
+  {
+    "repo": "projectdiscovery/nuclei",
+    "branch": "master",
+    "language": "Go",
+    "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations."
+  },
+  {
+    "repo": "typesense/typesense",
+    "branch": "master",
     "language": "C++",
-    "description": "Experimental OptiScaler DLSS Neural Rendering fork with guarded pre-SR placement and configurable 1-3 pass processing."
+    "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences"
+  },
+  {
+    "repo": "cheeriojs/cheerio",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML."
+  },
+  {
+    "repo": "unjs/nitro",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Next Generation Server Toolkit. Create web servers with everything you need and deploy them wherever you prefer."
+  },
+  {
+    "repo": "tensorflow/tfx",
+    "branch": "master",
+    "language": "Python",
+    "description": "TFX is an end-to-end platform for deploying production ML pipelines"
+  },
+  {
+    "repo": "phpmyadmin/phpmyadmin",
+    "branch": "master",
+    "language": "PHP",
+    "description": "A web interface for MySQL and MariaDB"
+  },
+  {
+    "repo": "fermyon/spin",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Spin is the open source developer tool for building and running serverless applications powered by WebAssembly."
   }
 ]
