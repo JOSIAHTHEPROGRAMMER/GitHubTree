@@ -1,146 +1,146 @@
 [
   {
-    "repo": "status-im/nimbus-eth2",
-    "branch": "stable",
-    "language": "Nim",
-    "description": "Nim implementation of the Ethereum Beacon Chain"
-  },
-  {
-    "repo": "facebookresearch/audiocraft",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning."
-  },
-  {
-    "repo": "dapr/dapr",
-    "branch": "master",
-    "language": "Go",
-    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration."
-  },
-  {
-    "repo": "3DCF-Labs/safepilot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "AI assistant that executes real work, safely."
-  },
-  {
-    "repo": "rohitg00/awesome-claude-code-toolkit",
+    "repo": "vikasprogrammer/walkie",
     "branch": "main",
     "language": "JavaScript",
-    "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills (+15,000 via SkillKit), 42 commands, 120 plugins, 19 hooks, 15 rules, 7 templates, 6 MCP configs, and more."
+    "description": "P2P communication for AI agents. No server. No setup. Just talk."
   },
   {
-    "repo": "chatgptprojects/clear-code",
-    "branch": "main",
-    "language": "Shell",
-    "description": "See your claude code logs in clear details in your dashboard"
-  },
-  {
-    "repo": "CodeDrobe/skills",
-    "branch": "main",
-    "language": "CSS",
-    "description": "Open-source OpenAI Codex theming Skill, AI theme generator, and cross-platform runtime for custom Codex desktop themes."
-  },
-  {
-    "repo": "WhiskeyCoder/Qwen3-Audiobook-Converter",
-    "branch": "main",
-    "language": "Python",
-    "description": "Convert PDFs, EPUBs, DOCX, DOC, and TXT files into high-quality audiobooks using **Qwen3 TTS Voice Model** - an open-source voice synthesis system that excels at natural speech generation and voice cloning."
-  },
-  {
-    "repo": "0xpoIygon/polymarket-trading-bot-example",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Polymarket Bot - TypeScript bot for Polymarket 15-minute BTC up/down markets: Gamma market discovery, CLOB quotes, weighted signal fusion, risk checks, and optional live orders via @polymarket/clob-client. Clue: Polymarket Bot, Polymarket Trading Bot, Polymarket Copy Trading Bot, Polymarket Arbitrage Trading Bot, Polymarket Copytrading Bot"
-  },
-  {
-    "repo": "TX-Leo/HumanEgo",
-    "branch": "main",
-    "language": "Python",
-    "description": "HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos"
-  },
-  {
-    "repo": "starkware-libs/cairo",
+    "repo": "WarriorRemember/IPTV_Player_2.0",
     "branch": "main",
     "language": "Rust",
-    "description": "Cairo is the first Turing-complete language for creating provable programs for general computation."
+    "description": "🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android & TV Boxes."
   },
   {
-    "repo": "cslol-manager/ltk-manager",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "ltk manager league of legends lol custom skins mod manager github download free cslol manager cslol manager runeforge  divine skins  not working successor modpkg fantome runeforge overlay patcher windows 11 setup guide tutorial error fix latest version 2026"
-  },
-  {
-    "repo": "FireRedTeam/FireRedASR2S",
-    "branch": "main",
-    "language": "Python",
-    "description": "FireRedASR2S is a SOTA Industrial-Grade All-in-One ASR system with ASR, VAD, LID, and Punc modules. FireRedASR2 supports Chinese (Mandarin, 20+ dialects/accents), English, code-switching, and singing lyrics recognition. FireRedVAD supports speech/singing/music in 100+ langs. FireRedLID supports 100+ langs and 20+ zh dialects."
-  },
-  {
-    "repo": "ThatXliner/rust-but-lisp",
-    "branch": "main",
+    "repo": "fish-shell/fish-shell",
+    "branch": "master",
     "language": "Rust",
-    "description": "Rust but LISP"
+    "description": "The user-friendly command line shell."
   },
   {
-    "repo": "QwenLM/Qwen3-ASR",
+    "repo": "nats-io/nats-server",
     "branch": "main",
+    "language": "Go",
+    "description": "High-Performance server for NATS.io, the cloud and edge native messaging system."
+  },
+  {
+    "repo": "1-dr-eam/RecommenderSystem",
+    "branch": "RecommenderSystem",
     "language": "Python",
-    "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction."
+    "description": "本项目复现了工业界常用的且有效的推荐系统各模块，将其进行全链路整合，并提供外部调用API"
   },
   {
-    "repo": "snarktank/compound-product",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A self-improving product system that reads reports, identifies priorities, and autonomously implements fixes"
-  },
-  {
-    "repo": "fasheartheater1853/kmspico-lol-2026",
+    "repo": "cote-tony/walletgen",
     "branch": "main",
     "language": "C++",
-    "description": "A powerful Windows-native (.exe) management utility for Microsoft KMS (Key Management Service) orchestration. Designed for enterprise volume license validation, GVLK deployment, and automated asset maintenance."
+    "description": "Seed phrase generator / checker for Bitcoin & Ethereum crypto wallets. Recovery your BTC or ETH wallet via seed phrase / private key bruteforce finding or brain wallet generator."
   },
   {
-    "repo": "linkedin/school-of-sre",
-    "branch": "main",
-    "language": "HTML",
-    "description": "At LinkedIn, we are using this curriculum for onboarding our entry-level talents into the SRE role."
-  },
-  {
-    "repo": "Evokoa/pgGraph",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Open-source graph database superpowers for your existing Postgres data."
-  },
-  {
-    "repo": "trading-2028/polymarket-ai-trading",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Polymarket Polymarket AI trading AI trading prediction markets prediction markets paper trading paper trading OpenAI OpenAI Node.js Node.js Express Express Docker Docker CLOB CLOB mean reversion mean reversion dashboard dashboard crypto bot crypto bot SQLite SQLite automated trading automated trading API API research trading research trading"
-  },
-  {
-    "repo": "windowsMarketLab/polymarket-arbitrage-bot-v2",
+    "repo": "Ansub/wiki-os",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket arbitrage bot V2 to interact with CLOB V2 polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
+    "description": "Open-source web app for search, browsing, graphs, and local knowledge exploration."
   },
   {
-    "repo": "memovai/mimiclaw",
-    "branch": "main",
-    "language": "C",
-    "description": "MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS.😗Local-first memory. Shareable. Portable. Privacy-first."
+    "repo": "alibaba/ice",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🚀 ice.js: The Progressive App Framework Based On React（基于 React 的渐进式应用框架）"
   },
   {
-    "repo": "brianc/node-postgres",
+    "repo": "mui/material-ui",
     "branch": "master",
     "language": "JavaScript",
-    "description": "PostgreSQL client for node.js."
+    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever."
   },
   {
-    "repo": "kargnas/damn-my-slow-kt",
+    "repo": "Dokhacgiakhoa/google-antigravity",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "thesSmartApe/polymarket-copy-trading-bot-rust",
+    "branch": "main",
+    "language": "Rust",
+    "description": "polymarket rust copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot"
+  },
+  {
+    "repo": "Dhravya/webpull",
     "branch": "main",
     "language": "TypeScript",
-    "description": "명령어 설치 한번으로 한달 KT 인터넷 요금을 무료로 쓸 수 있습니다. 귀찮은 공문 작성 필요 없습니다."
+    "description": ""
+  },
+  {
+    "repo": "maria-rcks/miri",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Niri-ish, keyboard-first window manager for macOS."
+  },
+  {
+    "repo": "Shubhamsaboo/awesome-llm-apps",
+    "branch": "main",
+    "language": "Python",
+    "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models."
+  },
+  {
+    "repo": "LightTable/LightTable",
+    "branch": "master",
+    "language": "Clojure",
+    "description": "The Light Table IDE ⛺"
+  },
+  {
+    "repo": "remotion-dev/html-in-canvas",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "samyns/Unit-3",
+    "branch": "main",
+    "language": "QML",
+    "description": "Hyprland + Quickshell + Waybar rice for Arch Linux, NieR:Automata themed"
+  },
+  {
+    "repo": "arendst/Tasmota",
+    "branch": "development",
+    "language": "C",
+    "description": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at"
+  },
+  {
+    "repo": "dadi1921/Tomodachi-Life-Living-The-Dream-PC",
+    "branch": "main",
+    "language": "C++",
+    "description": "Tomodachi Life: Living the Dream PC Version is an optimized Windows port of the popular life simulation game. Create unique Miis, develop relationships, host concerts and events on your own island in high resolution. Features improved performance, widescreen support, smooth FPS"
+  },
+  {
+    "repo": "TQZHR/grok2api",
+    "branch": "main",
+    "language": "Python",
+    "description": "Grok2API (Cloudflare Workers) one-click deploy with auto D1+KV provisioning"
+  },
+  {
+    "repo": "charlie947/social-media-skills",
+    "branch": "main",
+    "language": "Shell",
+    "description": ""
+  },
+  {
+    "repo": "earendil-works/gondolin",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Experimental Linux microvm setup with a TypeScript Control Plane"
+  },
+  {
+    "repo": "onesuper/tui-use",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "tui-use lets agents interact with programs that expect a human at the keyboard — REPLs, debuggers, TUI apps, and anything else bash can't reach."
+  },
+  {
+    "repo": "EvolutionAPI/evo-nexus",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The open source operating system for AI-powered businesses — built on Claude Code"
   }
 ]
