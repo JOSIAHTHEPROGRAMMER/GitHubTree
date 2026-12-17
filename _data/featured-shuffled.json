@@ -1,146 +1,146 @@
 [
   {
-    "repo": "perplexityai/bumblebee",
-    "branch": "main",
-    "language": "Go",
-    "description": "Read-only inventory collector for package, extension, and developer-tool metadata on macOS and Linux developer endpoints, built for fast supply-chain exposure checks."
+    "repo": "status-im/nimbus-eth2",
+    "branch": "stable",
+    "language": "Nim",
+    "description": "Nim implementation of the Ethereum Beacon Chain"
   },
   {
-    "repo": "osolmaz/switch",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A framework for building decision-model harnesses for any kind of task. Your program offers the model a short list of next steps, and the model picks one at a time until it can answer."
-  },
-  {
-    "repo": "vercel/swr",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "React Hooks for Data Fetching"
-  },
-  {
-    "repo": "nolenroyalty/yt-browse",
-    "branch": "main",
-    "language": "Go",
-    "description": "it's like search, but for youtube"
-  },
-  {
-    "repo": "yearn/yearn-finance",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "🏦 yearn v2 web interface"
-  },
-  {
-    "repo": "openai/CLIP",
+    "repo": "facebookresearch/audiocraft",
     "branch": "main",
     "language": "Jupyter Notebook",
-    "description": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image"
+    "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning."
   },
   {
-    "repo": "vuejs/awesome-vue",
+    "repo": "dapr/dapr",
     "branch": "master",
-    "language": "Other",
-    "description": "🎉 A curated list of awesome things related to Vue.js"
+    "language": "Go",
+    "description": "Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration."
   },
   {
-    "repo": "ripienaar/free-for-dev",
-    "branch": "master",
-    "language": "HTML",
-    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
-  },
-  {
-    "repo": "TanStack/table",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table"
-  },
-  {
-    "repo": "PaddlePaddle/PaddleSpeech",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award."
-  },
-  {
-    "repo": "axios/axios",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Promise based HTTP client for the browser and node.js"
-  },
-  {
-    "repo": "google/generative-ai-python",
-    "branch": "main",
-    "language": "Python",
-    "description": "This SDK is now deprecated, use the new unified Google GenAI SDK."
-  },
-  {
-    "repo": "firecracker-microvm/firecracker",
+    "repo": "3DCF-Labs/safepilot",
     "branch": "main",
     "language": "Rust",
-    "description": "Secure and fast microVMs for serverless computing."
+    "description": "AI assistant that executes real work, safely."
   },
   {
-    "repo": "dwzhu-pku/PaperBanana",
+    "repo": "rohitg00/awesome-claude-code-toolkit",
     "branch": "main",
     "language": "JavaScript",
-    "description": "PaperBanana: Automating Academic Illustration For AI Scientists"
+    "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills (+15,000 via SkillKit), 42 commands, 120 plugins, 19 hooks, 15 rules, 7 templates, 6 MCP configs, and more."
   },
   {
-    "repo": "ory/oathkeeper",
-    "branch": "master",
-    "language": "Go",
-    "description": "A cloud native Identity & Access Proxy / API (IAP) and Access Control Decision API that authenticates, authorizes, and mutates incoming HTTP(s) requests. Inspired by the BeyondCorp / Zero Trust white paper. Written in Go."
-  },
-  {
-    "repo": "chalk/chalk",
+    "repo": "chatgptprojects/clear-code",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "🖍 Terminal string styling done right"
+    "language": "Shell",
+    "description": "See your claude code logs in clear details in your dashboard"
   },
   {
-    "repo": "validatorjs/validator.js",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "String validation"
+    "repo": "CodeDrobe/skills",
+    "branch": "main",
+    "language": "CSS",
+    "description": "Open-source OpenAI Codex theming Skill, AI theme generator, and cross-platform runtime for custom Codex desktop themes."
   },
   {
-    "repo": "projectdiscovery/nuclei",
-    "branch": "master",
-    "language": "Go",
-    "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations."
+    "repo": "WhiskeyCoder/Qwen3-Audiobook-Converter",
+    "branch": "main",
+    "language": "Python",
+    "description": "Convert PDFs, EPUBs, DOCX, DOC, and TXT files into high-quality audiobooks using **Qwen3 TTS Voice Model** - an open-source voice synthesis system that excels at natural speech generation and voice cloning."
   },
   {
-    "repo": "typesense/typesense",
-    "branch": "master",
+    "repo": "0xpoIygon/polymarket-trading-bot-example",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket Bot - TypeScript bot for Polymarket 15-minute BTC up/down markets: Gamma market discovery, CLOB quotes, weighted signal fusion, risk checks, and optional live orders via @polymarket/clob-client. Clue: Polymarket Bot, Polymarket Trading Bot, Polymarket Copy Trading Bot, Polymarket Arbitrage Trading Bot, Polymarket Copytrading Bot"
+  },
+  {
+    "repo": "TX-Leo/HumanEgo",
+    "branch": "main",
+    "language": "Python",
+    "description": "HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos"
+  },
+  {
+    "repo": "starkware-libs/cairo",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Cairo is the first Turing-complete language for creating provable programs for general computation."
+  },
+  {
+    "repo": "cslol-manager/ltk-manager",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "ltk manager league of legends lol custom skins mod manager github download free cslol manager cslol manager runeforge  divine skins  not working successor modpkg fantome runeforge overlay patcher windows 11 setup guide tutorial error fix latest version 2026"
+  },
+  {
+    "repo": "FireRedTeam/FireRedASR2S",
+    "branch": "main",
+    "language": "Python",
+    "description": "FireRedASR2S is a SOTA Industrial-Grade All-in-One ASR system with ASR, VAD, LID, and Punc modules. FireRedASR2 supports Chinese (Mandarin, 20+ dialects/accents), English, code-switching, and singing lyrics recognition. FireRedVAD supports speech/singing/music in 100+ langs. FireRedLID supports 100+ langs and 20+ zh dialects."
+  },
+  {
+    "repo": "ThatXliner/rust-but-lisp",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Rust but LISP"
+  },
+  {
+    "repo": "QwenLM/Qwen3-ASR",
+    "branch": "main",
+    "language": "Python",
+    "description": "Qwen3-ASR is an open-source series of ASR models developed by the Qwen team at Alibaba Cloud, supporting stable multilingual speech/music/song recognition, language detection and timestamp prediction."
+  },
+  {
+    "repo": "snarktank/compound-product",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A self-improving product system that reads reports, identifies priorities, and autonomously implements fixes"
+  },
+  {
+    "repo": "fasheartheater1853/kmspico-lol-2026",
+    "branch": "main",
     "language": "C++",
-    "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences"
+    "description": "A powerful Windows-native (.exe) management utility for Microsoft KMS (Key Management Service) orchestration. Designed for enterprise volume license validation, GVLK deployment, and automated asset maintenance."
   },
   {
-    "repo": "cheeriojs/cheerio",
+    "repo": "linkedin/school-of-sre",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML."
+    "language": "HTML",
+    "description": "At LinkedIn, we are using this curriculum for onboarding our entry-level talents into the SRE role."
   },
   {
-    "repo": "unjs/nitro",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Next Generation Server Toolkit. Create web servers with everything you need and deploy them wherever you prefer."
-  },
-  {
-    "repo": "tensorflow/tfx",
-    "branch": "master",
-    "language": "Python",
-    "description": "TFX is an end-to-end platform for deploying production ML pipelines"
-  },
-  {
-    "repo": "phpmyadmin/phpmyadmin",
-    "branch": "master",
-    "language": "PHP",
-    "description": "A web interface for MySQL and MariaDB"
-  },
-  {
-    "repo": "fermyon/spin",
+    "repo": "Evokoa/pgGraph",
     "branch": "main",
     "language": "Rust",
-    "description": "Spin is the open source developer tool for building and running serverless applications powered by WebAssembly."
+    "description": "Open-source graph database superpowers for your existing Postgres data."
+  },
+  {
+    "repo": "trading-2028/polymarket-ai-trading",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Polymarket Polymarket AI trading AI trading prediction markets prediction markets paper trading paper trading OpenAI OpenAI Node.js Node.js Express Express Docker Docker CLOB CLOB mean reversion mean reversion dashboard dashboard crypto bot crypto bot SQLite SQLite automated trading automated trading API API research trading research trading"
+  },
+  {
+    "repo": "windowsMarketLab/polymarket-arbitrage-bot-v2",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket arbitrage bot V2 to interact with CLOB V2 polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
+  },
+  {
+    "repo": "memovai/mimiclaw",
+    "branch": "main",
+    "language": "C",
+    "description": "MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS.😗Local-first memory. Shareable. Portable. Privacy-first."
+  },
+  {
+    "repo": "brianc/node-postgres",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "PostgreSQL client for node.js."
+  },
+  {
+    "repo": "kargnas/damn-my-slow-kt",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "명령어 설치 한번으로 한달 KT 인터넷 요금을 무료로 쓸 수 있습니다. 귀찮은 공문 작성 필요 없습니다."
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "Vishnuvpr/safe-software-fme-desktop",
+  "repo": "Elpanararo/voicemeeter-banana",
   "branch": "main",
   "language": "HTML",
-  "description": "Build spatial data workflows by connecting readers, transformers, and writers in FME Workbench.",
+  "description": "Voicemeeter Banana mixes five inputs across five buses into separate outputs.",
   "stars": 223,
   "forks": 0
 }
