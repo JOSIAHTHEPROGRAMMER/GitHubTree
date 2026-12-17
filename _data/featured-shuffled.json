@@ -1,146 +1,146 @@
 [
   {
-    "repo": "vikasprogrammer/walkie",
+    "repo": "ziplab/ATAS",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "P2P communication for AI agents. No server. No setup. Just talk."
+    "language": "Python",
+    "description": "Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation"
   },
   {
-    "repo": "WarriorRemember/IPTV_Player_2.0",
-    "branch": "main",
-    "language": "Rust",
-    "description": "🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android & TV Boxes."
+    "repo": "thangchung/awesome-dotnet-core",
+    "branch": "master",
+    "language": "C#",
+    "description": ":honeybee: A collection of awesome .NET core libraries, tools, frameworks and software"
   },
   {
-    "repo": "fish-shell/fish-shell",
+    "repo": "marshmallow-code/marshmallow",
+    "branch": "dev",
+    "language": "Python",
+    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
+  },
+  {
+    "repo": "NVIDIA/cuda-python",
+    "branch": "main",
+    "language": "Cython",
+    "description": "CUDA Python: Performance meets Productivity"
+  },
+  {
+    "repo": "obsidianmd/obsidian-releases",
+    "branch": "master",
+    "language": "Other",
+    "description": "Community plugins list, theme list, and releases of Obsidian."
+  },
+  {
+    "repo": "lllyasviel/Fooocus",
+    "branch": "main",
+    "language": "Python",
+    "description": "Focus on prompting and generating"
+  },
+  {
+    "repo": "ossu/computer-science",
+    "branch": "master",
+    "language": "HTML",
+    "description": "🎓 Path to a free self-taught education in Computer Science!"
+  },
+  {
+    "repo": "dotnet/maui",
+    "branch": "main",
+    "language": "C#",
+    "description": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet, and desktop."
+  },
+  {
+    "repo": "spring-guides/gs-spring-boot",
+    "branch": "main",
+    "language": "Java",
+    "description": "Building an Application with Spring Boot :: Learn how to build an application with minimal configuration."
+  },
+  {
+    "repo": "kdenlive/kdenlive",
+    "branch": "master",
+    "language": "Other",
+    "description": "Kdenlive is a free and open source video editor, available for GNU/Linux, Windows and macOS."
+  },
+  {
+    "repo": "ogham/exa",
     "branch": "master",
     "language": "Rust",
-    "description": "The user-friendly command line shell."
+    "description": "A modern replacement for ‘ls’."
   },
   {
-    "repo": "nats-io/nats-server",
+    "repo": "dotnet/efcore",
+    "branch": "main",
+    "language": "C#",
+    "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations."
+  },
+  {
+    "repo": "dair-ai/ML-YouTube-Courses",
+    "branch": "main",
+    "language": "Other",
+    "description": "📺 Discover the latest machine learning / AI courses on YouTube."
+  },
+  {
+    "repo": "valeriansaliou/sonic",
+    "branch": "master",
+    "language": "Rust",
+    "description": "🦔 Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM."
+  },
+  {
+    "repo": "spring-cloud/spring-cloud-gateway",
+    "branch": "main",
+    "language": "Java",
+    "description": "An API Gateway built on Spring Framework and Spring Boot providing routing and more."
+  },
+  {
+    "repo": "electron-userland/electron-builder",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A complete solution to package and build a ready for distribution Electron app with “auto update” support out of the box"
+  },
+  {
+    "repo": "godotengine/godot-docs",
+    "branch": "master",
+    "language": "reStructuredText",
+    "description": "Godot Engine official documentation"
+  },
+  {
+    "repo": "quic-go/quic-go",
+    "branch": "master",
+    "language": "Go",
+    "description": "A production-ready QUIC implementation in pure Go"
+  },
+  {
+    "repo": "apache/commons-lang",
+    "branch": "master",
+    "language": "Java",
+    "description": "Apache Commons Lang"
+  },
+  {
+    "repo": "AriPath/AriMando",
+    "branch": "main",
+    "language": "Python",
+    "description": "در این پروژه تلاش شده است روش قدرتمند SNI-Spoofing به‌صورت یک اپلیکیشن گرافیکی (GUI)، مدرن و بسیار ساده برای ویندوز پیاده‌سازی شود؛ به‌طوری‌که کاربران بتوانند بدون درگیری با محیط ترمینال، کدهای پیچیده یا قطعی‌های پی‌درپی، با پایداری صددرصد از اینترنت آزاد لذت ببرند."
+  },
+  {
+    "repo": "GoogleContainerTools/skaffold",
     "branch": "main",
     "language": "Go",
-    "description": "High-Performance server for NATS.io, the cloud and edge native messaging system."
+    "description": "Easy and Repeatable Kubernetes Development"
   },
   {
-    "repo": "1-dr-eam/RecommenderSystem",
-    "branch": "RecommenderSystem",
-    "language": "Python",
-    "description": "本项目复现了工业界常用的且有效的推荐系统各模块，将其进行全链路整合，并提供外部调用API"
-  },
-  {
-    "repo": "cote-tony/walletgen",
-    "branch": "main",
-    "language": "C++",
-    "description": "Seed phrase generator / checker for Bitcoin & Ethereum crypto wallets. Recovery your BTC or ETH wallet via seed phrase / private key bruteforce finding or brain wallet generator."
-  },
-  {
-    "repo": "Ansub/wiki-os",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source web app for search, browsing, graphs, and local knowledge exploration."
-  },
-  {
-    "repo": "alibaba/ice",
+    "repo": "xi-editor/xi-editor",
     "branch": "master",
-    "language": "TypeScript",
-    "description": "🚀 ice.js: The Progressive App Framework Based On React（基于 React 的渐进式应用框架）"
-  },
-  {
-    "repo": "mui/material-ui",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever."
-  },
-  {
-    "repo": "Dokhacgiakhoa/google-antigravity",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "thesSmartApe/polymarket-copy-trading-bot-rust",
-    "branch": "main",
     "language": "Rust",
-    "description": "polymarket rust copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot"
+    "description": "A modern editor with a backend written in Rust."
   },
   {
-    "repo": "Dhravya/webpull",
+    "repo": "wallpapers-engine/Wallpaper-Engine",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "wallpaper engine pc  free download steam windows 11 workshop live wallpaper creator dynamic animated backgrounds custom themes 4k 8k interactive desktop"
   },
   {
-    "repo": "maria-rcks/miri",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Niri-ish, keyboard-first window manager for macOS."
-  },
-  {
-    "repo": "Shubhamsaboo/awesome-llm-apps",
-    "branch": "main",
-    "language": "Python",
-    "description": "Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models."
-  },
-  {
-    "repo": "LightTable/LightTable",
+    "repo": "apache/groovy",
     "branch": "master",
-    "language": "Clojure",
-    "description": "The Light Table IDE ⛺"
-  },
-  {
-    "repo": "remotion-dev/html-in-canvas",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "samyns/Unit-3",
-    "branch": "main",
-    "language": "QML",
-    "description": "Hyprland + Quickshell + Waybar rice for Arch Linux, NieR:Automata themed"
-  },
-  {
-    "repo": "arendst/Tasmota",
-    "branch": "development",
-    "language": "C",
-    "description": "Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local control over MQTT, HTTP, Serial or KNX. Full documentation at"
-  },
-  {
-    "repo": "dadi1921/Tomodachi-Life-Living-The-Dream-PC",
-    "branch": "main",
-    "language": "C++",
-    "description": "Tomodachi Life: Living the Dream PC Version is an optimized Windows port of the popular life simulation game. Create unique Miis, develop relationships, host concerts and events on your own island in high resolution. Features improved performance, widescreen support, smooth FPS"
-  },
-  {
-    "repo": "TQZHR/grok2api",
-    "branch": "main",
-    "language": "Python",
-    "description": "Grok2API (Cloudflare Workers) one-click deploy with auto D1+KV provisioning"
-  },
-  {
-    "repo": "charlie947/social-media-skills",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "earendil-works/gondolin",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Experimental Linux microvm setup with a TypeScript Control Plane"
-  },
-  {
-    "repo": "onesuper/tui-use",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "tui-use lets agents interact with programs that expect a human at the keyboard — REPLs, debuggers, TUI apps, and anything else bash can't reach."
-  },
-  {
-    "repo": "EvolutionAPI/evo-nexus",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The open source operating system for AI-powered businesses — built on Claude Code"
+    "language": "Java",
+    "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
   }
 ]
