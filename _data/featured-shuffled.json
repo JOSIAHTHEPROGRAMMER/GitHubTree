@@ -1,146 +1,146 @@
 [
   {
-    "repo": "guardrailsio/awesome-python-security",
+    "repo": "facebookresearch/llama",
+    "branch": "main",
+    "language": "Python",
+    "description": "Inference code for Llama models"
+  },
+  {
+    "repo": "oscar-sops19g1/path-of-exile-2-auto-flask-dodge-roll-portable-x64",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Path of Exile 2 Auto-Flask, Dodge-Roll & Life-Threshold Macro: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
+  },
+  {
+    "repo": "facebook/jest",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Delightful JavaScript Testing."
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "branch": "3.x",
+    "language": "Java",
+    "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM."
+  },
+  {
+    "repo": "pretyflaco/meetscribe",
+    "branch": "main",
+    "language": "Python",
+    "description": "Fully local meeting transcription with speaker diarization, AI summaries, and PDF output"
+  },
+  {
+    "repo": "planetscale/database-skills",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Skills for AI agents working with databases"
+  },
+  {
+    "repo": "XiaomiRobotics/Xiaomi-Robotics-0",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "jackwener/bilibili-cli",
+    "branch": "main",
+    "language": "Python",
+    "description": "A CLI for Bilibili — browse videos, users, favorites from the terminal 📺"
+  },
+  {
+    "repo": "mgks/GitHubTree",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+  },
+  {
+    "repo": "CrewSX/polymarket-esports-trading-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Automated prediction market trading bot for Polymarket esports markets — LoL, Dota 2, CS2, Valorant, Rainbow Six, Call of Duty, Mobile Legends, StarCraft II & Overwatch."
+  },
+  {
+    "repo": "vinta/awesome-python",
     "branch": "master",
+    "language": "Python",
+    "description": "An opinionated list of awesome Python frameworks, libraries, software and resources."
+  },
+  {
+    "repo": "qwikverse/qwik",
+    "branch": "main",
     "language": "Other",
-    "description": "Awesome Python Security resources 🕶🐍🔐"
+    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
   },
   {
-    "repo": "flux1811/universal-x86-tuning-utility",
-    "branch": "main",
-    "language": "HLSL",
-    "description": "Open-source Windows CPU and GPU tuning utility for AMD Ryzen, Intel processors, undervolting and power management."
-  },
-  {
-    "repo": "Yinsongxu/LLM2Jev",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn local language models into Jev-style structured decision models. Get results from text and images with prefill alone—no token-by-token decoding required."
-  },
-  {
-    "repo": "Akash123201akashp/Stock_Market_Scanner",
-    "branch": "main",
-    "language": "Python",
-    "description": "Real-time stock scanner with alerts and auto-buy triggers. Find breakout stocks, price alerts, buy when conditions met, and test strategies. Trade smarter."
-  },
-  {
-    "repo": "DexCrancer/AdelanSoulx-PM-Trading-Bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "PM: tail-end / endcycle sniper opportunities"
-  },
-  {
-    "repo": "achrefelouafi/LinearAbilityExtThreeJS",
+    "repo": "goehou/tabbit-toy",
     "branch": "main",
     "language": "JavaScript",
-    "description": ""
+    "description": "这是一个基于tabbit的研究包，可以转化成OAI格式出来，同时增加了会员认证功能和一键提取cookie的浏览器拓展，方便快速本地快速使用claude gpt等模型"
   },
   {
-    "repo": "bruc3van/awesome-dsh-plugin",
+    "repo": "HKUDS/CLI-Anything",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "用 30 秒找到适合你的 DeepSeek Harness 插件。 不只是仓库列表：这里告诉你插件解决什么问题、适合谁，以及从哪里开始。"
+    "language": "Python",
+    "description": "CLI-Anything: Making ALL Software Agent-Native"
   },
   {
-    "repo": "pocket-stack/pocketjs",
+    "repo": "EbookFoundation/free-programming-books",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "High-performance JSX UI outside the browser, with hardware rendering, standard Vue Vapor and Solid support, a Tailwind design system, and 60 FPS animation under an 8 MB memory budget."
+    "language": "Python",
+    "description": ":books: Freely available programming books"
   },
   {
-    "repo": "lucid-softworks/lumen",
+    "repo": "LeoYeAI/openclaw-backup",
+    "branch": "main",
+    "language": "Shell",
+    "description": "One-click backup & restore for OpenClaw instances — workspace, credentials, skills, agent history. Powered by MyClaw.ai"
+  },
+  {
+    "repo": "flutter/flutter",
+    "branch": "master",
+    "language": "Dart",
+    "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
+  },
+  {
+    "repo": "WecomTeam/wecom-cli",
     "branch": "main",
     "language": "Rust",
-    "description": "A from-scratch JavaScript engine in Rust — std only, zero deps, 100% test262 (53,376/53,376)"
+    "description": "企业微信开放平台命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信"
   },
   {
-    "repo": "Eason4real/releaseguard-ai",
+    "repo": "Happy-Chen-CH/Educational_RAG_System",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Auditable AI release intelligence agent with deterministic public demo replay."
+    "language": "Python",
+    "description": "面向教育场景的RAG智能问答系统，融合关键词匹配与语义检索双引擎，融合MySQL和RAG技术，先经过MySQL数据库的检索(还融合了Redis辅助储存和搜索)，若无符合条件答案，则进入RAG系统，RAG知识库中的知识储存在Milvus向量数据库中"
   },
   {
-    "repo": "finna/Finn-loop",
+    "repo": "Kato-Shoko705/Phoebe-Hub",
     "branch": "main",
     "language": "JavaScript",
-    "description": "The Finn-loop: a 3-skill AI software factory for Claude Code — spec, build, review. Humans merge."
+    "description": "全球最可爱的鸣潮角色菲比表情包收集站"
   },
   {
-    "repo": "Xie0s/Xie0s-Code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Xie0s Code"
+    "repo": "udacity/deep-learning",
+    "branch": "master",
+    "language": "Jupyter Notebook",
+    "description": "Repo for the Deep Learning Nanodegree Foundations program."
   },
   {
-    "repo": "edison-land/paragravity",
-    "branch": "main",
-    "language": "Python",
-    "description": "Native, non-invasive parallel multi-account & sandbox manager for Google Antigravity"
-  },
-  {
-    "repo": "BenMakesEverything/Pocket-Lab-Power-Supply",
-    "branch": "main",
-    "language": "C++",
-    "description": "A lab bench power supply, but pocket-sized and battery powered."
-  },
-  {
-    "repo": "codejunkie99/meridian-company-os",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "myfanhua/turb-gpt-free-register",
+    "repo": "fendouai/CodexSaver",
     "branch": "main",
     "language": "Python",
-    "description": "纯协议+指纹浏览器自动GPT FREE注册机+Codex自动接码授权"
+    "description": "Make Codex cheaper without making it dumber with DeepSeek."
   },
   {
-    "repo": "NextWeb4/lan-file-transfer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Local LAN file transfer desktop app with user/group permissions and audit logs."
-  },
-  {
-    "repo": "joeseesun/qiaomu-cut-skill",
+    "repo": "iflytek/astronclaw-tutorial",
     "branch": "main",
     "language": "JavaScript",
-    "description": "乔木智能视频导演 Skill：素材治理、双语字幕、品牌包装与可复现渲染 | Agent-native video director with governed sourcing and verifiable rendering"
+    "description": "从零到工作流，掌握 AstronClaw（云端）与 Loomy（桌面）的 AI 助手实战教程 | A complete tutorial to master AstronClaw (cloud AI) & Loomy (desktop AI)"
   },
   {
-    "repo": "lukilabs/beautiful-mermaid-swift",
+    "repo": "louislva/claude-peers-mcp",
     "branch": "main",
-    "language": "Swift",
-    "description": "Native Mermaid diagram renderer for Swift"
-  },
-  {
-    "repo": "soltia48/sdrplusplus-j-alert-plugin",
-    "branch": "main",
-    "language": "C++",
-    "description": "Out-of-tree decoder plugin for SDR++ that demodulates and decodes the J-ALERT (全国瞬時警報システム) satellite downlink."
-  },
-  {
-    "repo": "cfinke/EpsteIn",
-    "branch": "main",
-    "language": "Python",
-    "description": "See which of your LinkedIn connections appear in the Epstein files."
-  },
-  {
-    "repo": "peiyizhi0724/ChatGpt-Image-Studio",
-    "branch": "main",
-    "language": "Go",
-    "description": ""
-  },
-  {
-    "repo": "bevyengine/bevy",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A refreshingly simple data-driven game engine built in Rust"
-  },
-  {
-    "repo": "metauto-ai/NeuralComputer",
-    "branch": "main",
-    "language": "Python",
-    "description": "🖥 Neural Computers' Data Engine"
+    "language": "TypeScript",
+    "description": "Allow all your Claude Codes to message each other ad-hoc!"
   }
 ]
