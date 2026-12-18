@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ziplab/ATAS",
-    "branch": "main",
-    "language": "Python",
-    "description": "Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation"
-  },
-  {
-    "repo": "thangchung/awesome-dotnet-core",
-    "branch": "master",
-    "language": "C#",
-    "description": ":honeybee: A collection of awesome .NET core libraries, tools, frameworks and software"
-  },
-  {
-    "repo": "marshmallow-code/marshmallow",
-    "branch": "dev",
-    "language": "Python",
-    "description": "A lightweight library for converting complex objects to and from simple Python datatypes."
-  },
-  {
-    "repo": "NVIDIA/cuda-python",
-    "branch": "main",
-    "language": "Cython",
-    "description": "CUDA Python: Performance meets Productivity"
-  },
-  {
-    "repo": "obsidianmd/obsidian-releases",
+    "repo": "guardrailsio/awesome-python-security",
     "branch": "master",
     "language": "Other",
-    "description": "Community plugins list, theme list, and releases of Obsidian."
+    "description": "Awesome Python Security resources 🕶🐍🔐"
   },
   {
-    "repo": "lllyasviel/Fooocus",
+    "repo": "flux1811/universal-x86-tuning-utility",
+    "branch": "main",
+    "language": "HLSL",
+    "description": "Open-source Windows CPU and GPU tuning utility for AMD Ryzen, Intel processors, undervolting and power management."
+  },
+  {
+    "repo": "Yinsongxu/LLM2Jev",
     "branch": "main",
     "language": "Python",
-    "description": "Focus on prompting and generating"
+    "description": "Turn local language models into Jev-style structured decision models. Get results from text and images with prefill alone—no token-by-token decoding required."
   },
   {
-    "repo": "ossu/computer-science",
-    "branch": "master",
-    "language": "HTML",
-    "description": "🎓 Path to a free self-taught education in Computer Science!"
-  },
-  {
-    "repo": "dotnet/maui",
-    "branch": "main",
-    "language": "C#",
-    "description": ".NET MAUI is the .NET Multi-platform App UI, a framework for building native device applications spanning mobile, tablet, and desktop."
-  },
-  {
-    "repo": "spring-guides/gs-spring-boot",
-    "branch": "main",
-    "language": "Java",
-    "description": "Building an Application with Spring Boot :: Learn how to build an application with minimal configuration."
-  },
-  {
-    "repo": "kdenlive/kdenlive",
-    "branch": "master",
-    "language": "Other",
-    "description": "Kdenlive is a free and open source video editor, available for GNU/Linux, Windows and macOS."
-  },
-  {
-    "repo": "ogham/exa",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A modern replacement for ‘ls’."
-  },
-  {
-    "repo": "dotnet/efcore",
-    "branch": "main",
-    "language": "C#",
-    "description": "EF Core is a modern object-database mapper for .NET. It supports LINQ queries, change tracking, updates, and schema migrations."
-  },
-  {
-    "repo": "dair-ai/ML-YouTube-Courses",
-    "branch": "main",
-    "language": "Other",
-    "description": "📺 Discover the latest machine learning / AI courses on YouTube."
-  },
-  {
-    "repo": "valeriansaliou/sonic",
-    "branch": "master",
-    "language": "Rust",
-    "description": "🦔 Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM."
-  },
-  {
-    "repo": "spring-cloud/spring-cloud-gateway",
-    "branch": "main",
-    "language": "Java",
-    "description": "An API Gateway built on Spring Framework and Spring Boot providing routing and more."
-  },
-  {
-    "repo": "electron-userland/electron-builder",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "A complete solution to package and build a ready for distribution Electron app with “auto update” support out of the box"
-  },
-  {
-    "repo": "godotengine/godot-docs",
-    "branch": "master",
-    "language": "reStructuredText",
-    "description": "Godot Engine official documentation"
-  },
-  {
-    "repo": "quic-go/quic-go",
-    "branch": "master",
-    "language": "Go",
-    "description": "A production-ready QUIC implementation in pure Go"
-  },
-  {
-    "repo": "apache/commons-lang",
-    "branch": "master",
-    "language": "Java",
-    "description": "Apache Commons Lang"
-  },
-  {
-    "repo": "AriPath/AriMando",
+    "repo": "Akash123201akashp/Stock_Market_Scanner",
     "branch": "main",
     "language": "Python",
-    "description": "در این پروژه تلاش شده است روش قدرتمند SNI-Spoofing به‌صورت یک اپلیکیشن گرافیکی (GUI)، مدرن و بسیار ساده برای ویندوز پیاده‌سازی شود؛ به‌طوری‌که کاربران بتوانند بدون درگیری با محیط ترمینال، کدهای پیچیده یا قطعی‌های پی‌درپی، با پایداری صددرصد از اینترنت آزاد لذت ببرند."
+    "description": "Real-time stock scanner with alerts and auto-buy triggers. Find breakout stocks, price alerts, buy when conditions met, and test strategies. Trade smarter."
   },
   {
-    "repo": "GoogleContainerTools/skaffold",
+    "repo": "DexCrancer/AdelanSoulx-PM-Trading-Bot",
     "branch": "main",
-    "language": "Go",
-    "description": "Easy and Repeatable Kubernetes Development"
+    "language": "Python",
+    "description": "PM: tail-end / endcycle sniper opportunities"
   },
   {
-    "repo": "xi-editor/xi-editor",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A modern editor with a backend written in Rust."
+    "repo": "achrefelouafi/LinearAbilityExtThreeJS",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
   },
   {
-    "repo": "wallpapers-engine/Wallpaper-Engine",
+    "repo": "bruc3van/awesome-dsh-plugin",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "用 30 秒找到适合你的 DeepSeek Harness 插件。 不只是仓库列表：这里告诉你插件解决什么问题、适合谁，以及从哪里开始。"
+  },
+  {
+    "repo": "pocket-stack/pocketjs",
     "branch": "main",
     "language": "TypeScript",
-    "description": "wallpaper engine pc  free download steam windows 11 workshop live wallpaper creator dynamic animated backgrounds custom themes 4k 8k interactive desktop"
+    "description": "High-performance JSX UI outside the browser, with hardware rendering, standard Vue Vapor and Solid support, a Tailwind design system, and 60 FPS animation under an 8 MB memory budget."
   },
   {
-    "repo": "apache/groovy",
-    "branch": "master",
-    "language": "Java",
-    "description": "Apache Groovy: A powerful multi-faceted programming language for the JVM platform"
+    "repo": "lucid-softworks/lumen",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A from-scratch JavaScript engine in Rust — std only, zero deps, 100% test262 (53,376/53,376)"
+  },
+  {
+    "repo": "Eason4real/releaseguard-ai",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Auditable AI release intelligence agent with deterministic public demo replay."
+  },
+  {
+    "repo": "finna/Finn-loop",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "The Finn-loop: a 3-skill AI software factory for Claude Code — spec, build, review. Humans merge."
+  },
+  {
+    "repo": "Xie0s/Xie0s-Code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Xie0s Code"
+  },
+  {
+    "repo": "edison-land/paragravity",
+    "branch": "main",
+    "language": "Python",
+    "description": "Native, non-invasive parallel multi-account & sandbox manager for Google Antigravity"
+  },
+  {
+    "repo": "BenMakesEverything/Pocket-Lab-Power-Supply",
+    "branch": "main",
+    "language": "C++",
+    "description": "A lab bench power supply, but pocket-sized and battery powered."
+  },
+  {
+    "repo": "codejunkie99/meridian-company-os",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "myfanhua/turb-gpt-free-register",
+    "branch": "main",
+    "language": "Python",
+    "description": "纯协议+指纹浏览器自动GPT FREE注册机+Codex自动接码授权"
+  },
+  {
+    "repo": "NextWeb4/lan-file-transfer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Local LAN file transfer desktop app with user/group permissions and audit logs."
+  },
+  {
+    "repo": "joeseesun/qiaomu-cut-skill",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "乔木智能视频导演 Skill：素材治理、双语字幕、品牌包装与可复现渲染 | Agent-native video director with governed sourcing and verifiable rendering"
+  },
+  {
+    "repo": "lukilabs/beautiful-mermaid-swift",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Native Mermaid diagram renderer for Swift"
+  },
+  {
+    "repo": "soltia48/sdrplusplus-j-alert-plugin",
+    "branch": "main",
+    "language": "C++",
+    "description": "Out-of-tree decoder plugin for SDR++ that demodulates and decodes the J-ALERT (全国瞬時警報システム) satellite downlink."
+  },
+  {
+    "repo": "cfinke/EpsteIn",
+    "branch": "main",
+    "language": "Python",
+    "description": "See which of your LinkedIn connections appear in the Epstein files."
+  },
+  {
+    "repo": "peiyizhi0724/ChatGpt-Image-Studio",
+    "branch": "main",
+    "language": "Go",
+    "description": ""
+  },
+  {
+    "repo": "bevyengine/bevy",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A refreshingly simple data-driven game engine built in Rust"
+  },
+  {
+    "repo": "metauto-ai/NeuralComputer",
+    "branch": "main",
+    "language": "Python",
+    "description": "🖥 Neural Computers' Data Engine"
   }
 ]
