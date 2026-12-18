@@ -1,8 +1,8 @@
 {
-  "repo": "fundotinc/joyride",
+  "repo": "teakcode5699/reshade-post-processing",
   "branch": "main",
-  "language": "Kotlin",
-  "description": "Skydive foreground prototype for stock Android",
-  "stars": 274,
-  "forks": 38
+  "language": "C++",
+  "description": "Windows post-processing injector for games and video software with custom shaders, graphics APIs and add-on support.",
+  "stars": 223,
+  "forks": 1
 }

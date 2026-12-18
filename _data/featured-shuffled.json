@@ -1,146 +1,146 @@
 [
   {
-    "repo": "facebookresearch/llama",
+    "repo": "skydoves/compose-animations",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "⚡️ A collection of Jetpack Compose animations for the best practices. Tweak literals at the top of any file, save, and watch the motion morph in real-time."
+  },
+  {
+    "repo": "lxl0825/InfernoCanvas",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "InfernoCanvas utilizes a highly scalable, distributed architecture to deliver rendering and multi-threaded processing through its robust Graphics Platform."
+  },
+  {
+    "repo": "CIntellifusion/MultiWorld",
     "branch": "main",
     "language": "Python",
-    "description": "Inference code for Llama models"
+    "description": "Official Implementation of MultiWorld: Scalable Multi-Agent Multi-View Video World Models"
   },
   {
-    "repo": "oscar-sops19g1/path-of-exile-2-auto-flask-dodge-roll-portable-x64",
+    "repo": "vigorX777/content-collector-skill",
     "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "Path of Exile 2 Auto-Flask, Dodge-Roll & Life-Threshold Macro: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
+    "language": "Python",
+    "description": "OpenClaw skill: 自动收集社交媒体内容并整理成结构化笔记存入飞书文档"
   },
   {
-    "repo": "facebook/jest",
+    "repo": "D1a0y1bb/CloverSec-CTF-Build-Dockerizer-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "四叶草安全-创研中心竞赛专用题目容器构建Skills，面向 CTF Jeopardy 的容器交付引擎：自动探测栈、生成合规题目镜像构建文件、执行规则校验并给出可修复建议，实现标准化工作流程的质量对齐。"
+  },
+  {
+    "repo": "facebookresearch/faiss",
+    "branch": "main",
+    "language": "C++",
+    "description": "A library for efficient similarity search and clustering of dense vectors."
+  },
+  {
+    "repo": "Ahmad-progr/claude-leaked-files",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Delightful JavaScript Testing."
+    "description": "Mirrored snapshot of Claude Code's source (exposed 2026-03-31) preserved for educational purposes, defensive security research, and software supply-chain analysis."
   },
   {
-    "repo": "ReactiveX/RxJava",
-    "branch": "3.x",
-    "language": "Java",
-    "description": "RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM."
+    "repo": "golang-migrate/migrate",
+    "branch": "master",
+    "language": "Go",
+    "description": "Database migrations. CLI and Golang library."
   },
   {
-    "repo": "pretyflaco/meetscribe",
+    "repo": "icebear0828/clio",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A Claude Code clone CLI - agentic coding assistant in your terminal"
+  },
+  {
+    "repo": "xr843/Master-skill",
     "branch": "main",
     "language": "Python",
-    "description": "Fully local meeting transcription with speaker diarization, AI summaries, and PDF output"
+    "description": "Chinese Buddhist Master-skill powered by FoJin — 基于佛教经典文献的汉传祖师大德教学角色生成器"
   },
   {
-    "repo": "planetscale/database-skills",
+    "repo": "Kuberwastaken/claude-code",
     "branch": "main",
-    "language": "HTML",
-    "description": "Skills for AI agents working with databases"
+    "language": "TypeScript",
+    "description": "Claude Code's Source Code & Breakdown from a leaked map file in their NPM registry"
   },
   {
-    "repo": "XiaomiRobotics/Xiaomi-Robotics-0",
+    "repo": "VexedWilosn/AetherSwap",
+    "branch": "main",
+    "language": "Python",
+    "description": "⚗️ AetherSwap：全自动、零代码配置的 Steam 低价余额助手。提供现代化可视化 Web 控制台，基于数学模型智能选品，实现从买入到全自动上架的无人值守交易。"
+  },
+  {
+    "repo": "ironsh/iron-proxy",
+    "branch": "main",
+    "language": "Go",
+    "description": "An egress firewall for untrusted workloads."
+  },
+  {
+    "repo": "garinasset/leak-check",
+    "branch": "main",
+    "language": "Python",
+    "description": "个人信息 “泄漏” 检测接口"
+  },
+  {
+    "repo": "susanudgzf/Aave-Claw",
+    "branch": "main",
+    "language": "Rust",
+    "description": ""
+  },
+  {
+    "repo": "elastic/supply-chain-monitor",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "jackwener/bilibili-cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CLI for Bilibili — browse videos, users, favorites from the terminal 📺"
-  },
-  {
-    "repo": "mgks/GitHubTree",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
-  },
-  {
-    "repo": "CrewSX/polymarket-esports-trading-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automated prediction market trading bot for Polymarket esports markets — LoL, Dota 2, CS2, Valorant, Rainbow Six, Call of Duty, Mobile Legends, StarCraft II & Overwatch."
-  },
-  {
-    "repo": "vinta/awesome-python",
+    "repo": "KXJ-WQL/PortalWebsiteSystem",
     "branch": "master",
-    "language": "Python",
-    "description": "An opinionated list of awesome Python frameworks, libraries, software and resources."
+    "language": "Java",
+    "description": "☃企业门户系统，基于Springboot和Thymeleaf🎪，使用layui前后端分离"
   },
   {
-    "repo": "qwikverse/qwik",
-    "branch": "main",
-    "language": "Other",
-    "description": "The HTML-first framework. Instant apps of any size with ~ 1kb JS"
-  },
-  {
-    "repo": "goehou/tabbit-toy",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "这是一个基于tabbit的研究包，可以转化成OAI格式出来，同时增加了会员认证功能和一键提取cookie的浏览器拓展，方便快速本地快速使用claude gpt等模型"
-  },
-  {
-    "repo": "HKUDS/CLI-Anything",
-    "branch": "main",
-    "language": "Python",
-    "description": "CLI-Anything: Making ALL Software Agent-Native"
-  },
-  {
-    "repo": "EbookFoundation/free-programming-books",
-    "branch": "main",
-    "language": "Python",
-    "description": ":books: Freely available programming books"
-  },
-  {
-    "repo": "LeoYeAI/openclaw-backup",
-    "branch": "main",
-    "language": "Shell",
-    "description": "One-click backup & restore for OpenClaw instances — workspace, credentials, skills, agent history. Powered by MyClaw.ai"
-  },
-  {
-    "repo": "flutter/flutter",
-    "branch": "master",
-    "language": "Dart",
-    "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
-  },
-  {
-    "repo": "WecomTeam/wecom-cli",
-    "branch": "main",
-    "language": "Rust",
-    "description": "企业微信开放平台命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信"
-  },
-  {
-    "repo": "Happy-Chen-CH/Educational_RAG_System",
-    "branch": "main",
-    "language": "Python",
-    "description": "面向教育场景的RAG智能问答系统，融合关键词匹配与语义检索双引擎，融合MySQL和RAG技术，先经过MySQL数据库的检索(还融合了Redis辅助储存和搜索)，若无符合条件答案，则进入RAG系统，RAG知识库中的知识储存在Milvus向量数据库中"
-  },
-  {
-    "repo": "Kato-Shoko705/Phoebe-Hub",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "全球最可爱的鸣潮角色菲比表情包收集站"
-  },
-  {
-    "repo": "udacity/deep-learning",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "Repo for the Deep Learning Nanodegree Foundations program."
-  },
-  {
-    "repo": "fendouai/CodexSaver",
-    "branch": "main",
-    "language": "Python",
-    "description": "Make Codex cheaper without making it dumber with DeepSeek."
-  },
-  {
-    "repo": "iflytek/astronclaw-tutorial",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "从零到工作流，掌握 AstronClaw（云端）与 Loomy（桌面）的 AI 助手实战教程 | A complete tutorial to master AstronClaw (cloud AI) & Loomy (desktop AI)"
-  },
-  {
-    "repo": "louislva/claude-peers-mcp",
+    "repo": "TrendTechVista/polymarket-sports-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Allow all your Claude Codes to message each other ad-hoc!"
+    "description": "polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket spots"
+  },
+  {
+    "repo": "typicode/json-server",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)"
+  },
+  {
+    "repo": "carlosazaustre/tenacitOS",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OpenClaw Mission Control Dashboard"
+  },
+  {
+    "repo": "cheeriojs/cheerio",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML."
+  },
+  {
+    "repo": "LeoYeAI/teammate-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Distill a teammate into an AI Skill. Auto-collect Slack/Teams/GitHub data, generate Work Skill + 5-layer Persona, with continuous evolution. Powered by MyClaw.ai. Works with Claude Code, OpenClaw, and any AgentSkills-compatible agent."
+  },
+  {
+    "repo": "Euro-Office/DocumentServer",
+    "branch": "main",
+    "language": "Shell",
+    "description": ""
+  },
+  {
+    "repo": "kellyclaudeai/openclaw-deck",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Multi-column chat interface for OpenClaw agents"
   }
 ]
