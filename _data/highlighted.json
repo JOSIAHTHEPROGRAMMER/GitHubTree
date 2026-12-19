@@ -1,8 +1,8 @@
 {
-  "repo": "omer-brown/spitfire-audio-albion-solstice",
+  "repo": "Softpatchtree70/gb-studio",
   "branch": "main",
   "language": "Rust",
-  "description": "Spitfire Audio Albion Solstice is a sample library that layers folk and orchestral instruments into cinematic scoring textures for film and TV composers.",
-  "stars": 356,
+  "description": "Gb Studio is a retro adventure game creator that lets you build Game Boy-style RPGs with a visual scripting interface and export them as playable ROMs.",
+  "stars": 380,
   "forks": 0
 }

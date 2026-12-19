@@ -1,146 +1,146 @@
 [
   {
-    "repo": "HSJ-BanFan/grok-register-web",
-    "branch": "master",
-    "language": "Python",
-    "description": "Grok 自动注册 Web 平台：Outlook 别名批量注册、SSO 采集，注册成功后自动导入 grok2api（Web / Build）"
-  },
-  {
-    "repo": "h9zdev/WireTapper",
+    "repo": "catsing/oot-pc-port",
     "branch": "main",
-    "language": "HTML",
-    "description": "WireTapper is a wireless OSINT tool that passively detects and maps Wi-Fi, Bluetooth, CCTV cameras, vehicles, headphones, TVs, IoT devices, and cell towers, turning nearby radio signals into clear situational intelligence 📡"
+    "language": "C#",
+    "description": "ocarina of time pc port ship of harkinian oot native pc port harbour masters github decompilation project rom extraction asset compiler widescreen support 60fps unlocked framerate hd texture pack custom models randomizer built in retro gaming nintendo 64 pc gaming desktop utility linux macos steam deck compatible graphics enhancement"
   },
   {
-    "repo": "istio/istio.io",
-    "branch": "master",
-    "language": "HTML",
-    "description": "Source for the istio.io site"
-  },
-  {
-    "repo": "buckle42/claude-code-remote",
-    "branch": "master",
-    "language": "Python",
-    "description": "Use Claude Code from your phone — or anywhere — over a secure VPN connection."
-  },
-  {
-    "repo": "The-Vibe-Company/companion",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Web UI for Claude Code built on a reverse-engineered WebSocket protocol. Launch sessions, stream responses, approve tools.  All from your browser / mobile"
-  },
-  {
-    "repo": "nestjs/nest",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "A progressive Node.js framework for building efficient, scalable, and enterprise-grade server-side applications with TypeScript/JavaScript 🚀"
-  },
-  {
-    "repo": "letta-ai/lettabot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Your personal AI assistant that remembers everything across Telegram, Slack, WhatsApp, and Signal"
-  },
-  {
-    "repo": "openai/whisper",
+    "repo": "nihe0909/xiaohongshu-ai-workbench",
     "branch": "main",
     "language": "Python",
-    "description": "Robust Speech Recognition via Large-Scale Weak Supervision"
+    "description": "《小红书运营手册 · AI工作台》: free Codex Skills for Xiaohongshu operations"
   },
   {
-    "repo": "rohitg00/pro-workflow",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, and the 80/20 AI coding ratio."
-  },
-  {
-    "repo": "getify/You-Dont-Know-JS",
-    "branch": "master",
-    "language": "Other",
-    "description": "A book series (2 published editions) on the JS language."
-  },
-  {
-    "repo": "supermemoryai/openclaw-supermemory",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Supermemory allows Clawdbot / Molt bot to have PERFECT memory and recall for their own personal agent."
-  },
-  {
-    "repo": "facebook/hermes",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A JavaScript engine optimized for running React Native."
-  },
-  {
-    "repo": "protocolbuffers/protobuf",
+    "repo": "stepfun-ai/Step-3.5-Flash",
     "branch": "main",
     "language": "C++",
-    "description": "Protocol Buffers - Google's data interchange format"
+    "description": "Fast, Sharp & Reliable Agentic Intelligence"
   },
   {
-    "repo": "simonw/rodney",
+    "repo": "remotion-dev/html-in-canvas",
     "branch": "main",
-    "language": "Go",
-    "description": "CLI tool for interacting with the web"
-  },
-  {
-    "repo": "requestsession/IndexGPT",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "IndexGPT: 本地科研助手（RAG + SFT + LoRA）| Local research assistant for PDF parsing, retrieval QA, SFT data generation, and LoRA training."
-  },
-  {
-    "repo": "1186258278/OpenClawChineseTranslation",
-    "branch": "main",
-    "language": "Shell",
-    "description": "🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文 | 全流程搭建教程，以及排错指南！"
-  },
-  {
-    "repo": "xbhatsmymom39/tradingview-full-version-unlocker",
-    "branch": "main",
-    "language": "Python",
-    "description": "TradingView Full version unlocker"
-  },
-  {
-    "repo": "Lyy-iiis/pMF",
-    "branch": "main",
-    "language": "Python",
-    "description": "Official Implementation of pMF https://arxiv.org/abs/2601.22158"
-  },
-  {
-    "repo": "storybookjs/storybook",
-    "branch": "next",
     "language": "TypeScript",
-    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation"
+    "description": ""
   },
   {
-    "repo": "facebook/create-react-app",
+    "repo": "ab-613/OpenGravity",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Set up a modern web app by running one command."
+    "language": "CSS",
+    "description": "A lightweight, BYOK (Bring Your Own Key) recreation of the Google Antigravity UI. It currently features a live xterm.js terminal with direct local file system sync and a sidebar agent capable of running commands and editing files. Built in pure HTML/CSS/JS for maximum speed and zero installation."
   },
   {
-    "repo": "metric-anything/metric-anything",
+    "repo": "EleutherAI/gpt-neox",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "An implementation of model parallel autoregressive transformers on GPUs, based on the Megatron and DeepSpeed libraries"
   },
   {
-    "repo": "wy51ai/moltbotCNAPP",
+    "repo": "redmine/redmine",
+    "branch": "master",
+    "language": "Ruby",
+    "description": "Mirror of redmine code source - Official Subversion repository is at https://svn.redmine.org/redmine - contact: @vividtone or maeda (at) farend (dot) jp"
+  },
+  {
+    "repo": "npm/cli",
+    "branch": "latest",
+    "language": "JavaScript",
+    "description": "the package manager for JavaScript"
+  },
+  {
+    "repo": "node-fetch/node-fetch",
     "branch": "main",
-    "language": "Go",
-    "description": ""
+    "language": "JavaScript",
+    "description": "A light-weight module that brings the Fetch API to Node.js"
   },
   {
-    "repo": "vuetifyjs/vuetify",
+    "repo": "nhost/nhost",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The Open Source Firebase Alternative with GraphQL."
+  },
+  {
+    "repo": "Novaquant-labs/hyperliquid-trading-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot, hyperliquid trading bot, perp trading bot, hyperliquid profitable trading bot,"
+  },
+  {
+    "repo": "tensorflow/tensorboard",
     "branch": "master",
     "language": "TypeScript",
-    "description": "🐉 Vue Component Framework"
+    "description": "TensorFlow's Visualization Toolkit"
   },
   {
-    "repo": "sheeki03/tirith",
+    "repo": "rodrigojpgamer2022/JourneyMap-Minecraft-Modpack",
     "branch": "main",
-    "language": "Rust",
-    "description": "Your browser catches homograph attacks. Your terminal doesn't. Tirith guards the gate — intercepts suspicious URLs, ANSI injection, and pipe-to-shell attacks before they execute."
+    "language": "Java",
+    "description": "Journeymap Minecraft Modpack download minimap waypoints fullscreen map cartography Forge Fabric world map mobs tracking caves biomes teleport markers."
+  },
+  {
+    "repo": "locustio/locust",
+    "branch": "master",
+    "language": "Python",
+    "description": "Write scalable load tests in plain Python 🚗💨"
+  },
+  {
+    "repo": "ChristianJR19/Goblin-Agent",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "PHjont/Wallpaper-Engine-Live-wallpaper-engine",
+    "branch": "main",
+    "language": "C++",
+    "description": "Wallpaper Engine Steam: Live wallpaper engine. Features: 3D interactive scenes, audio visualizer, clock widgets. Android sync, mobile companion, playlist scheduler. Performance optimization, low CPU usage, LED hardware lighting, Razer Chroma, Corsair iCUE, Steam Workshop integration, SceneScript."
+  },
+  {
+    "repo": "dexhorthy/shannon",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "alternative to claude -p that lifecycles interactive sessions in tmux"
+  },
+  {
+    "repo": "open-telemetry/opentelemetry-python",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenTelemetry Python API and SDK"
+  },
+  {
+    "repo": "spinnaker/spinnaker",
+    "branch": "master",
+    "language": "Java",
+    "description": "Spinnaker is an open source, multi-cloud continuous delivery platform for releasing software changes with high velocity and confidence."
+  },
+  {
+    "repo": "react-native-maps/react-native-maps",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "React Native Mapview component for iOS + Android"
+  },
+  {
+    "repo": "Janlaywss/hu-chenfeng-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "户晨风Skill"
+  },
+  {
+    "repo": "zy-zmc/tianming-novel-ai-writer",
+    "branch": "main",
+    "language": "C#",
+    "description": "天命 — AI网文创作系统 | 12维事实快照 · 9类变更声明 · 6道生成门禁 | 写到3000章依然连贯，不靠模型记忆，靠每章状态回写"
+  },
+  {
+    "repo": "nikolinakovacevic1/MLB-The-Show-26-PC",
+    "branch": "main",
+    "language": "C++",
+    "description": "MLB The Show 26 PC: Modding tools, roster editors & Diamond Dynasty API. Automation scripts, market analytics, and save utilities for ultimate gameplay."
+  },
+  {
+    "repo": "k3s-io/k3s",
+    "branch": "master",
+    "language": "Go",
+    "description": "Lightweight Kubernetes"
   }
 ]
