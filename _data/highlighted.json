@@ -1,8 +1,8 @@
 {
-  "repo": "LukmanDogan/adobe-substance-3d-designer-2026",
+  "repo": "omer-brown/spitfire-audio-albion-solstice",
   "branch": "main",
   "language": "Rust",
-  "description": "Adobe Substance 3D Designer 2026; procedural material authoring tool for Windows desktop; node-based graph editing, PBR texture export and parametric pattern generation. Material and look-dev artists.",
-  "stars": 336,
+  "description": "Spitfire Audio Albion Solstice is a sample library that layers folk and orchestral instruments into cinematic scoring textures for film and TV composers.",
+  "stars": 356,
   "forks": 0
 }

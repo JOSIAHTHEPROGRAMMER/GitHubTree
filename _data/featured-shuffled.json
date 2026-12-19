@@ -1,146 +1,146 @@
 [
   {
-    "repo": "YellowLaborerMarket/Gemini-Config-Checker-",
-    "branch": "main",
-    "language": "Makefile",
-    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+    "repo": "HSJ-BanFan/grok-register-web",
+    "branch": "master",
+    "language": "Python",
+    "description": "Grok 自动注册 Web 平台：Outlook 别名批量注册、SSO 采集，注册成功后自动导入 grok2api（Web / Build）"
   },
   {
-    "repo": "spindlemarble/rvc-v2-voice-changer-webui-x64",
+    "repo": "h9zdev/WireTapper",
+    "branch": "main",
+    "language": "HTML",
+    "description": "WireTapper is a wireless OSINT tool that passively detects and maps Wi-Fi, Bluetooth, CCTV cameras, vehicles, headphones, TVs, IoT devices, and cell towers, turning nearby radio signals into clear situational intelligence 📡"
+  },
+  {
+    "repo": "istio/istio.io",
+    "branch": "master",
+    "language": "HTML",
+    "description": "Source for the istio.io site"
+  },
+  {
+    "repo": "buckle42/claude-code-remote",
+    "branch": "master",
+    "language": "Python",
+    "description": "Use Claude Code from your phone — or anywhere — over a secure VPN connection."
+  },
+  {
+    "repo": "The-Vibe-Company/companion",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Web UI for Claude Code built on a reverse-engineered WebSocket protocol. Launch sessions, stream responses, approve tools.  All from your browser / mobile"
+  },
+  {
+    "repo": "nestjs/nest",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A progressive Node.js framework for building efficient, scalable, and enterprise-grade server-side applications with TypeScript/JavaScript 🚀"
+  },
+  {
+    "repo": "letta-ai/lettabot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Your personal AI assistant that remembers everything across Telegram, Slack, WhatsApp, and Signal"
+  },
+  {
+    "repo": "openai/whisper",
     "branch": "main",
     "language": "Python",
-    "description": "RVC v2 Voice Changer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.0.3)."
+    "description": "Robust Speech Recognition via Large-Scale Weak Supervision"
   },
   {
-    "repo": "alex-wells-65/iobit-driver-booster-desktop",
+    "repo": "rohitg00/pro-workflow",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Battle-tested Claude Code workflows from power users. Self-correcting memory, parallel worktrees, wrap-up rituals, and the 80/20 AI coding ratio."
+  },
+  {
+    "repo": "getify/You-Dont-Know-JS",
+    "branch": "master",
+    "language": "Other",
+    "description": "A book series (2 published editions) on the JS language."
+  },
+  {
+    "repo": "supermemoryai/openclaw-supermemory",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Supermemory allows Clawdbot / Molt bot to have PERFECT memory and recall for their own personal agent."
+  },
+  {
+    "repo": "facebook/hermes",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A JavaScript engine optimized for running React Native."
+  },
+  {
+    "repo": "protocolbuffers/protobuf",
     "branch": "main",
     "language": "C++",
-    "description": "iObit Driver Booster 2026 desktop setup with one-click driver scan, offline installer with rollback, and game boost mode for Windows 11"
+    "description": "Protocol Buffers - Google's data interchange format"
   },
   {
-    "repo": "rochatushar/goodhertz-tupe",
+    "repo": "simonw/rodney",
     "branch": "main",
-    "language": "Rust",
-    "description": "Goodhertz Tupe for Windows 10/11. Shapes and colors audio with analog-style tape saturation, tube warmth and tone controls, letting you add character to mixes, instruments and vocal tracks during production."
+    "language": "Go",
+    "description": "CLI tool for interacting with the web"
   },
   {
-    "repo": "51bodila/Gemini-TradingAgents",
+    "repo": "requestsession/IndexGPT",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "IndexGPT: 本地科研助手（RAG + SFT + LoRA）| Local research assistant for PDF parsing, retrieval QA, SFT data generation, and LoRA training."
+  },
+  {
+    "repo": "1186258278/OpenClawChineseTranslation",
+    "branch": "main",
+    "language": "Shell",
+    "description": "🦞 OpenClaw (Clawdbot/Moltbot) 汉化版 - 开源个人 AI 助手中文版 | Claude/ChatGPT LLM 接入 | WhatsApp/Telegram/Discord 多平台 | 每小时自动同步 | CLI + Dashboard 全中文 | 全流程搭建教程，以及排错指南！"
+  },
+  {
+    "repo": "xbhatsmymom39/tradingview-full-version-unlocker",
+    "branch": "main",
+    "language": "Python",
+    "description": "TradingView Full version unlocker"
+  },
+  {
+    "repo": "Lyy-iiis/pMF",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official Implementation of pMF https://arxiv.org/abs/2601.22158"
+  },
+  {
+    "repo": "storybookjs/storybook",
+    "branch": "next",
+    "language": "TypeScript",
+    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation"
+  },
+  {
+    "repo": "facebook/create-react-app",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Set up a modern web app by running one command."
+  },
+  {
+    "repo": "metric-anything/metric-anything",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "CzzzzzzJ/mdldm-maitian",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏"
-  },
-  {
-    "repo": "Fanch-hui/agy-lab",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Isolated local experiment harness for Antigravity on macOS Apple Silicon and Windows x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, and optional Chinese UI integration."
-  },
-  {
-    "repo": "sgray58/anime-brawlers-simulator-roblox-script",
+    "repo": "wy51ai/moltbotCNAPP",
     "branch": "main",
     "language": "Go",
-    "description": "Anime Brawlers Simulator Script — Anime Brawlers Simulator Roblox Script & Auto Farm GUI"
+    "description": ""
   },
   {
-    "repo": "sybil-solutions/inference-optimisation-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
+    "repo": "vuetifyjs/vuetify",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🐉 Vue Component Framework"
   },
   {
-    "repo": "VortexHostFeel/Gemini-Config-Checker-",
-    "branch": "main",
-    "language": "Makefile",
-    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
-  },
-  {
-    "repo": "TurquoiseFarmer/IPTV_Player_2.0",
+    "repo": "sheeki03/tirith",
     "branch": "main",
     "language": "Rust",
-    "description": "🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android & TV Boxes."
-  },
-  {
-    "repo": "closure5573/facefusion-fp8",
-    "branch": "main",
-    "language": "Python",
-    "description": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8)."
-  },
-  {
-    "repo": "Violetnyudress/Gemini-Config-Checker-",
-    "branch": "main",
-    "language": "Go",
-    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
-  },
-  {
-    "repo": "sol1560/Captae",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
-  },
-  {
-    "repo": "TurtleReside/Gemini-Config-Checker-",
-    "branch": "main",
-    "language": "Go",
-    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
-  },
-  {
-    "repo": "Slaktarn700/SlaktarnVI",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Valhalla, by Slaktarn: an Xbox Series compatibility layer (VIctory fork) for Linux under Proton, tuned for AMD RX 9070 XT. No game files."
-  },
-  {
-    "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-    "branch": "main",
-    "language": "Python",
-    "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation."
-  },
-  {
-    "repo": "cirquegilding2943/dont-splash-script-hub",
-    "branch": "main",
-    "language": "Lua",
-    "description": "DONT SPLASH — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.3.4)."
-  },
-  {
-    "repo": "bradburns2001/topaz-video-ai-desktop",
-    "branch": "main",
-    "language": "C++",
-    "description": "Topaz Video AI 2026 desktop setup with AI upscaling up to 16K with detail recovery, frame interpolation for smooth slow-motion, plus deinterlace, denoise and stabilize footage for Windows 11"
-  },
-  {
-    "repo": "aykhanium/MacBox",
-    "branch": "main",
-    "language": "Python",
-    "description": "Experimental Apple Silicon (ARM macOS) compatibility layer for XCL using CrossOver, Rosetta 2 and D3DMetal. Native ARM64 runtime is not implemented; retail gameplay is unverified."
-  },
-  {
-    "repo": "chunkbuffer/gemma-3-local-ai-win64",
-    "branch": "main",
-    "language": "Python",
-    "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3)."
-  },
-  {
-    "repo": "pragyaangaur/VIctory-macOS",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Attempting to run GTA VI on macOS."
-  },
-  {
-    "repo": "xeriussssss/Flee_the_Facility_-_Auto-Escape___Speed_Hack",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-escape and speed hack for Flee the Facility, the horror survival game with 5.6 billion visits[reference:29]. Escape the beast, hack computers, and survive every round."
-  },
-  {
-    "repo": "StormBrawlerSack/legwork-osint-ai-investigator",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "AI OSINT investigator for Windows: ask a question in plain words and get an answer built from public sources, with a source on every sentence."
+    "description": "Your browser catches homograph attacks. Your terminal doesn't. Tirith guards the gate — intercepts suspicious URLs, ANSI injection, and pipe-to-shell attacks before they execute."
   }
 ]
