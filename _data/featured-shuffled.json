@@ -1,146 +1,146 @@
 [
   {
-    "repo": "qaml-ai/camelAI",
+    "repo": "YellowLaborerMarket/Gemini-Config-Checker-",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "camelAI — an AI coding assistant platform built on Cloudflare Workers and Durable Objects"
+    "language": "Makefile",
+    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
   },
   {
-    "repo": "wcoxptzhhdbo/solana-sniper-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "Solana sniper bot: pump.fun launch sniping, mempool/geyser monitoring, instant buy, auto sell, Jito MEV bundles"
-  },
-  {
-    "repo": "sanjanvandijk/DataVault",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Intelligently safeguarding sensitive information through machine-learning-enhanced security protocols and comprehensive audit trails for optimal DataVault Manager."
-  },
-  {
-    "repo": "sequilade/tokentab",
+    "repo": "spindlemarble/rvc-v2-voice-changer-webui-x64",
     "branch": "main",
     "language": "Python",
-    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
+    "description": "RVC v2 Voice Changer — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v2.0.3)."
   },
   {
-    "repo": "LoAy-Ashraf-744/The_Sims_4_Cheat_Engine",
+    "repo": "alex-wells-65/iobit-driver-booster-desktop",
     "branch": "main",
-    "language": "Python",
-    "description": "Unlimited money, all aspirations, and relationship editor for Sims 4. Max simoleons, unlock all traits, edit relationships, and build mode unlock."
+    "language": "C++",
+    "description": "iObit Driver Booster 2026 desktop setup with one-click driver scan, offline installer with rollback, and game boost mode for Windows 11"
   },
   {
-    "repo": "deltabarbershopofficial-cloud/DBD-AutoGrind-Trainer-2026-Extreme",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Extreme edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "x4gKing/X4G",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "livetennisapi/livetennisapi-mcp",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "MCP server for the Live Tennis API — give Claude, Cursor and other LLM agents real-time tennis scores, odds and model win-probability"
-  },
-  {
-    "repo": "lightningnull/Discord_Auto-Reaction___Moderation_Bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automatically add reactions to messages and perform basic moderation (delete spam, warn users) on Discord servers."
-  },
-  {
-    "repo": "Nai64/Nai64Patches",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "Morphe patches: Ads Free Rewards, No Ads, Remove telemetry and more."
-  },
-  {
-    "repo": "awplanets/awplanet",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "AI 原生 3D 导演工作台与场景创作工具 / AI-native 3D direction and scene creation studio"
-  },
-  {
-    "repo": "sandbaseai/managed-agents",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source CMA-compatible agent runtime. Run multi-agent systems locally with any model (Ollama/vLLM/Claude/GPT), MCP tools, scenario templates, and a beautiful dashboard. One command start. Built for enterprise teams."
-  },
-  {
-    "repo": "mrgrey565-ux/File_Shredder",
-    "branch": "main",
-    "language": "Python",
-    "description": "Securely delete files so they cannot be recovered. Overwrite with random data multiple times. Protect your sensitive data."
-  },
-  {
-    "repo": "thanhtu150/powerbi-campaign-roi-analyzer",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Social Media Marketing KPIs & Campaign ROI Dashboard 2026"
-  },
-  {
-    "repo": "triangkas/DBD-AutoGrind-Trainer-2026-Elite",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Elite edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "tobicoo/Google_Drive_Organizer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-organize files, upload backups, and share links. Sort files into folders, auto-backup local folders, generate shareable links, and advanced search. Keep Drive tidy."
-  },
-  {
-    "repo": "dimasarestuprasmanto/Pet-Simulator-99-Auto-Farm-Trainer-2026-Tera",
-    "branch": "main",
-    "language": "Python",
-    "description": "Tera edition of the most advanced Pet Simulator 99 automation tool. Farm coins, hatch eggs, complete Backrooms League tasks automatically. Fully undetected and user-friendly."
-  },
-  {
-    "repo": "NagaaSaketh/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Hyper",
-    "branch": "main",
-    "language": "Python",
-    "description": "Blox Fruits Dragon Update 2026 trainer with auto farm, ESP, auto raid, and more. The Hyper version offers enhanced performance and reliability."
-  },
-  {
-    "repo": "alishamari/DecentralPurse",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "zerx-lab/FluxDown",
+    "repo": "rochatushar/goodhertz-tupe",
     "branch": "main",
     "language": "Rust",
-    "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。"
+    "description": "Goodhertz Tupe for Windows 10/11. Shapes and colors audio with analog-style tape saturation, tube warmth and tone controls, letting you add character to mixes, instruments and vocal tracks during production."
   },
   {
-    "repo": "mistydew/tokenicode-deepseek-alpha",
+    "repo": "51bodila/Gemini-TradingAgents",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "TOKENICODE DeepSeek Alpha: a DeepSeek/CC Switch focused TOKENICODE fork"
-  },
-  {
-    "repo": "HUANGCHIHHUNGLeo/claude-real-video",
-    "branch": "master",
     "language": "Python",
-    "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
+    "description": ""
   },
   {
-    "repo": "Utopia-V/codex-deepseek-subagent",
+    "repo": "CzzzzzzJ/mdldm-maitian",
     "branch": "main",
-    "language": "PowerShell",
-    "description": "Run DeepSeek V4 Flash as a native Codex subagent without replacing the OpenAI main agent."
+    "language": "JavaScript",
+    "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏"
   },
   {
-    "repo": "Guess-eng/cli-sonic-harvester",
+    "repo": "Fanch-hui/agy-lab",
     "branch": "main",
-    "language": "HTML",
-    "description": "2026 Spotify to MP3 Converter CLI – High-Speed Terminal Metadata Saver"
+    "language": "JavaScript",
+    "description": "Isolated local experiment harness for Antigravity on macOS Apple Silicon and Windows x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, and optional Chinese UI integration."
+  },
+  {
+    "repo": "sgray58/anime-brawlers-simulator-roblox-script",
+    "branch": "main",
+    "language": "Go",
+    "description": "Anime Brawlers Simulator Script — Anime Brawlers Simulator Roblox Script & Auto Farm GUI"
+  },
+  {
+    "repo": "sybil-solutions/inference-optimisation-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
+  },
+  {
+    "repo": "VortexHostFeel/Gemini-Config-Checker-",
+    "branch": "main",
+    "language": "Makefile",
+    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+  },
+  {
+    "repo": "TurquoiseFarmer/IPTV_Player_2.0",
+    "branch": "main",
+    "language": "Rust",
+    "description": "🎬 A powerful, intuitive IPTV streaming app supporting M3U playlists, EPG, and community lists. Available for Windows, macOS, Linux, Android & TV Boxes."
+  },
+  {
+    "repo": "closure5573/facefusion-fp8",
+    "branch": "main",
+    "language": "Python",
+    "description": "FaceFusion — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.1.8)."
+  },
+  {
+    "repo": "Violetnyudress/Gemini-Config-Checker-",
+    "branch": "main",
+    "language": "Go",
+    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+  },
+  {
+    "repo": "sol1560/Captae",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+  },
+  {
+    "repo": "TurtleReside/Gemini-Config-Checker-",
+    "branch": "main",
+    "language": "Go",
+    "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)"
+  },
+  {
+    "repo": "Slaktarn700/SlaktarnVI",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Valhalla, by Slaktarn: an Xbox Series compatibility layer (VIctory fork) for Linux under Proton, tuned for AMD RX 9070 XT. No game files."
+  },
+  {
+    "repo": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "branch": "main",
+    "language": "Python",
+    "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation."
+  },
+  {
+    "repo": "cirquegilding2943/dont-splash-script-hub",
+    "branch": "main",
+    "language": "Lua",
+    "description": "DONT SPLASH — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.3.4)."
+  },
+  {
+    "repo": "bradburns2001/topaz-video-ai-desktop",
+    "branch": "main",
+    "language": "C++",
+    "description": "Topaz Video AI 2026 desktop setup with AI upscaling up to 16K with detail recovery, frame interpolation for smooth slow-motion, plus deinterlace, denoise and stabilize footage for Windows 11"
+  },
+  {
+    "repo": "aykhanium/MacBox",
+    "branch": "main",
+    "language": "Python",
+    "description": "Experimental Apple Silicon (ARM macOS) compatibility layer for XCL using CrossOver, Rosetta 2 and D3DMetal. Native ARM64 runtime is not implemented; retail gameplay is unverified."
+  },
+  {
+    "repo": "chunkbuffer/gemma-3-local-ai-win64",
+    "branch": "main",
+    "language": "Python",
+    "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3)."
+  },
+  {
+    "repo": "pragyaangaur/VIctory-macOS",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Attempting to run GTA VI on macOS."
+  },
+  {
+    "repo": "xeriussssss/Flee_the_Facility_-_Auto-Escape___Speed_Hack",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-escape and speed hack for Flee the Facility, the horror survival game with 5.6 billion visits[reference:29]. Escape the beast, hack computers, and survive every round."
+  },
+  {
+    "repo": "StormBrawlerSack/legwork-osint-ai-investigator",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "AI OSINT investigator for Windows: ask a question in plain words and get an answer built from public sources, with a source on every sentence."
   }
 ]
