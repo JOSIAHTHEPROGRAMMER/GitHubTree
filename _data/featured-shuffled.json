@@ -1,146 +1,146 @@
 [
   {
-    "repo": "skydoves/compose-animations",
+    "repo": "qaml-ai/camelAI",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "camelAI — an AI coding assistant platform built on Cloudflare Workers and Durable Objects"
+  },
+  {
+    "repo": "wcoxptzhhdbo/solana-sniper-bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Solana sniper bot: pump.fun launch sniping, mempool/geyser monitoring, instant buy, auto sell, Jito MEV bundles"
+  },
+  {
+    "repo": "sanjanvandijk/DataVault",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Intelligently safeguarding sensitive information through machine-learning-enhanced security protocols and comprehensive audit trails for optimal DataVault Manager."
+  },
+  {
+    "repo": "sequilade/tokentab",
+    "branch": "main",
+    "language": "Python",
+    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
+  },
+  {
+    "repo": "LoAy-Ashraf-744/The_Sims_4_Cheat_Engine",
+    "branch": "main",
+    "language": "Python",
+    "description": "Unlimited money, all aspirations, and relationship editor for Sims 4. Max simoleons, unlock all traits, edit relationships, and build mode unlock."
+  },
+  {
+    "repo": "deltabarbershopofficial-cloud/DBD-AutoGrind-Trainer-2026-Extreme",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Extreme edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "x4gKing/X4G",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "livetennisapi/livetennisapi-mcp",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "MCP server for the Live Tennis API — give Claude, Cursor and other LLM agents real-time tennis scores, odds and model win-probability"
+  },
+  {
+    "repo": "lightningnull/Discord_Auto-Reaction___Moderation_Bot",
+    "branch": "main",
+    "language": "Python",
+    "description": "Automatically add reactions to messages and perform basic moderation (delete spam, warn users) on Discord servers."
+  },
+  {
+    "repo": "Nai64/Nai64Patches",
     "branch": "main",
     "language": "Kotlin",
-    "description": "⚡️ A collection of Jetpack Compose animations for the best practices. Tweak literals at the top of any file, save, and watch the motion morph in real-time."
+    "description": "Morphe patches: Ads Free Rewards, No Ads, Remove telemetry and more."
   },
   {
-    "repo": "lxl0825/InfernoCanvas",
+    "repo": "awplanets/awplanet",
     "branch": "main",
     "language": "JavaScript",
-    "description": "InfernoCanvas utilizes a highly scalable, distributed architecture to deliver rendering and multi-threaded processing through its robust Graphics Platform."
+    "description": "AI 原生 3D 导演工作台与场景创作工具 / AI-native 3D direction and scene creation studio"
   },
   {
-    "repo": "CIntellifusion/MultiWorld",
-    "branch": "main",
-    "language": "Python",
-    "description": "Official Implementation of MultiWorld: Scalable Multi-Agent Multi-View Video World Models"
-  },
-  {
-    "repo": "vigorX777/content-collector-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "OpenClaw skill: 自动收集社交媒体内容并整理成结构化笔记存入飞书文档"
-  },
-  {
-    "repo": "D1a0y1bb/CloverSec-CTF-Build-Dockerizer-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "四叶草安全-创研中心竞赛专用题目容器构建Skills，面向 CTF Jeopardy 的容器交付引擎：自动探测栈、生成合规题目镜像构建文件、执行规则校验并给出可修复建议，实现标准化工作流程的质量对齐。"
-  },
-  {
-    "repo": "facebookresearch/faiss",
-    "branch": "main",
-    "language": "C++",
-    "description": "A library for efficient similarity search and clustering of dense vectors."
-  },
-  {
-    "repo": "Ahmad-progr/claude-leaked-files",
+    "repo": "sandbaseai/managed-agents",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Mirrored snapshot of Claude Code's source (exposed 2026-03-31) preserved for educational purposes, defensive security research, and software supply-chain analysis."
+    "description": "Open-source CMA-compatible agent runtime. Run multi-agent systems locally with any model (Ollama/vLLM/Claude/GPT), MCP tools, scenario templates, and a beautiful dashboard. One command start. Built for enterprise teams."
   },
   {
-    "repo": "golang-migrate/migrate",
-    "branch": "master",
-    "language": "Go",
-    "description": "Database migrations. CLI and Golang library."
-  },
-  {
-    "repo": "icebear0828/clio",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "A Claude Code clone CLI - agentic coding assistant in your terminal"
-  },
-  {
-    "repo": "xr843/Master-skill",
+    "repo": "mrgrey565-ux/File_Shredder",
     "branch": "main",
     "language": "Python",
-    "description": "Chinese Buddhist Master-skill powered by FoJin — 基于佛教经典文献的汉传祖师大德教学角色生成器"
+    "description": "Securely delete files so they cannot be recovered. Overwrite with random data multiple times. Protect your sensitive data."
   },
   {
-    "repo": "Kuberwastaken/claude-code",
+    "repo": "thanhtu150/powerbi-campaign-roi-analyzer",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Claude Code's Source Code & Breakdown from a leaked map file in their NPM registry"
+    "language": "HTML",
+    "description": "Social Media Marketing KPIs & Campaign ROI Dashboard 2026"
   },
   {
-    "repo": "VexedWilosn/AetherSwap",
-    "branch": "main",
-    "language": "Python",
-    "description": "⚗️ AetherSwap：全自动、零代码配置的 Steam 低价余额助手。提供现代化可视化 Web 控制台，基于数学模型智能选品，实现从买入到全自动上架的无人值守交易。"
-  },
-  {
-    "repo": "ironsh/iron-proxy",
-    "branch": "main",
-    "language": "Go",
-    "description": "An egress firewall for untrusted workloads."
-  },
-  {
-    "repo": "garinasset/leak-check",
+    "repo": "triangkas/DBD-AutoGrind-Trainer-2026-Elite",
     "branch": "main",
     "language": "Python",
-    "description": "个人信息 “泄漏” 检测接口"
+    "description": "Ultimate Dead by Daylight auto-grind trainer Elite edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
   },
   {
-    "repo": "susanudgzf/Aave-Claw",
+    "repo": "tobicoo/Google_Drive_Organizer",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-organize files, upload backups, and share links. Sort files into folders, auto-backup local folders, generate shareable links, and advanced search. Keep Drive tidy."
+  },
+  {
+    "repo": "dimasarestuprasmanto/Pet-Simulator-99-Auto-Farm-Trainer-2026-Tera",
+    "branch": "main",
+    "language": "Python",
+    "description": "Tera edition of the most advanced Pet Simulator 99 automation tool. Farm coins, hatch eggs, complete Backrooms League tasks automatically. Fully undetected and user-friendly."
+  },
+  {
+    "repo": "NagaaSaketh/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Hyper",
+    "branch": "main",
+    "language": "Python",
+    "description": "Blox Fruits Dragon Update 2026 trainer with auto farm, ESP, auto raid, and more. The Hyper version offers enhanced performance and reliability."
+  },
+  {
+    "repo": "alishamari/DecentralPurse",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "zerx-lab/FluxDown",
     "branch": "main",
     "language": "Rust",
-    "description": ""
+    "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。"
   },
   {
-    "repo": "elastic/supply-chain-monitor",
+    "repo": "mistydew/tokenicode-deepseek-alpha",
     "branch": "main",
+    "language": "TypeScript",
+    "description": "TOKENICODE DeepSeek Alpha: a DeepSeek/CC Switch focused TOKENICODE fork"
+  },
+  {
+    "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+    "branch": "master",
     "language": "Python",
-    "description": ""
+    "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
   },
   {
-    "repo": "KXJ-WQL/PortalWebsiteSystem",
-    "branch": "master",
-    "language": "Java",
-    "description": "☃企业门户系统，基于Springboot和Thymeleaf🎪，使用layui前后端分离"
-  },
-  {
-    "repo": "TrendTechVista/polymarket-sports-bot",
+    "repo": "Utopia-V/codex-deepseek-subagent",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket sports bot polymarket spots"
+    "language": "PowerShell",
+    "description": "Run DeepSeek V4 Flash as a native Codex subagent without replacing the OpenAI main agent."
   },
   {
-    "repo": "typicode/json-server",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)"
-  },
-  {
-    "repo": "carlosazaustre/tenacitOS",
+    "repo": "Guess-eng/cli-sonic-harvester",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenClaw Mission Control Dashboard"
-  },
-  {
-    "repo": "cheeriojs/cheerio",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The fast, flexible, and elegant library for parsing and manipulating HTML and XML."
-  },
-  {
-    "repo": "LeoYeAI/teammate-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Distill a teammate into an AI Skill. Auto-collect Slack/Teams/GitHub data, generate Work Skill + 5-layer Persona, with continuous evolution. Powered by MyClaw.ai. Works with Claude Code, OpenClaw, and any AgentSkills-compatible agent."
-  },
-  {
-    "repo": "Euro-Office/DocumentServer",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "kellyclaudeai/openclaw-deck",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Multi-column chat interface for OpenClaw agents"
+    "language": "HTML",
+    "description": "2026 Spotify to MP3 Converter CLI – High-Speed Terminal Metadata Saver"
   }
 ]

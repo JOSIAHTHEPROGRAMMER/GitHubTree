@@ -1,8 +1,8 @@
 {
-  "repo": "teakcode5699/reshade-post-processing",
+  "repo": "Corisl32/avid-pro-tools-sibelius-ultimate",
   "branch": "main",
-  "language": "C++",
-  "description": "Windows post-processing injector for games and video software with custom shaders, graphics APIs and add-on support.",
-  "stars": 223,
-  "forks": 1
+  "language": "Rust",
+  "description": "Avid Pro Tools Sibelius Ultimate; music notation and score engraving software for Windows desktop; staff notation editing, MIDI playback and layout publishing. Composers, arrangers and music educators.",
+  "stars": 295,
+  "forks": 0
 }
