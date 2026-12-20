@@ -1,146 +1,146 @@
 [
   {
-    "repo": "metric-anything/metric-anything",
+    "repo": "JasonCharb/directory-opus",
+    "branch": "main",
+    "language": "HTML",
+    "description": "directory-opus: complete standalone desktop setup with all features pre-enabled, ready to run"
+  },
+  {
+    "repo": "op7418/m5-paper-buddy",
+    "branch": "main",
+    "language": "C++",
+    "description": "📟 Claude Code physical companion on M5Paper V1.1 e-ink. Multi-session dashboard, hardware approval (buttons + touch), AskUserQuestion option cards, CJK, USB/BLE, installable as a Claude Code plugin. / Claude Code 实体搭档，把 M5Paper 变成 Claude Code 的多会话看板 + 硬件审批面板。"
+  },
+  {
+    "repo": "pytorch/pytorch",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
   },
   {
-    "repo": "pnpm/pnpm",
+    "repo": "argoproj/argo-events",
+    "branch": "master",
+    "language": "Go",
+    "description": "Event-driven Automation Framework for Kubernetes"
+  },
+  {
+    "repo": "npm/cli",
+    "branch": "latest",
+    "language": "JavaScript",
+    "description": "the package manager for JavaScript"
+  },
+  {
+    "repo": "MarlinFirmware/Marlin",
+    "branch": "bugfix-2.1.x",
+    "language": "C++",
+    "description": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine."
+  },
+  {
+    "repo": "Klipper3d/klipper",
+    "branch": "master",
+    "language": "C",
+    "description": "Klipper is a 3d-printer firmware"
+  },
+  {
+    "repo": "zeromicro/go-zero",
+    "branch": "master",
+    "language": "Go",
+    "description": "A cloud-native Go microservices framework with cli tool for productivity."
+  },
+  {
+    "repo": "Doriandarko/webmcp-starter",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Fast, disk space efficient package manager"
+    "language": "HTML",
+    "description": "WebMCP starter demo — a DoorDash-style food delivery app with 9 AI agent tools (imperative + declarative)"
   },
   {
-    "repo": "Daniel-dutta/topaz-jpeg-to-raw-ai",
+    "repo": "envoyproxy/envoy",
     "branch": "main",
-    "language": "Rust",
-    "description": "Topaz Jpeg To Raw Ai is an image converter that turns JPEG photos into RAW files for editing on Windows."
+    "language": "C++",
+    "description": "Cloud-native high-performance edge/middle/service proxy"
   },
   {
-    "repo": "fendouai/CodexSaver",
-    "branch": "main",
-    "language": "Python",
-    "description": "Make Codex cheaper without making it dumber with DeepSeek."
-  },
-  {
-    "repo": "codetrybe/polymarket-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "komunite/kalfa",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Claude Code için Türkçe profesyonel işletim sistemi — 10 uzman agent, 22 komut, 993 skill, 6 katmanlı hafıza"
-  },
-  {
-    "repo": "nats-io/nats-server",
+    "repo": "bufbuild/buf",
     "branch": "main",
     "language": "Go",
-    "description": "High-Performance server for NATS.io, the cloud and edge native messaging system."
+    "description": "The best way of working with Protocol Buffers."
   },
   {
-    "repo": "magnum6actual/flipoff",
+    "repo": "cilium/cilium",
+    "branch": "main",
+    "language": "Go",
+    "description": "eBPF-based Networking, Security, and Observability"
+  },
+  {
+    "repo": "ByteByteGoHq/system-design-101",
+    "branch": "main",
+    "language": "Other",
+    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
+  },
+  {
+    "repo": "ConardLi/rag-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Skill dedicated to local knowledge base retrieval"
+  },
+  {
+    "repo": "tauri-apps/tauri",
+    "branch": "dev",
+    "language": "Rust",
+    "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend."
+  },
+  {
+    "repo": "securo-finance/securo",
+    "branch": "main",
+    "language": "Python",
+    "description": "Open-source personal finance manager. Self-hosted, privacy-first."
+  },
+  {
+    "repo": "linguo2625469/qq-farm-bot",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Free split-flap display emulator for any TV. The classic flip-board look, without the $3,500 hardware."
+    "description": "基于 Node.js 的 QQ 经典农场小程序自动化挂机脚本。通过分析小程序 WebSocket 通信协议（Protocol Buffers），实现全自动农场管理。"
   },
   {
-    "repo": "openscad/openscad",
-    "branch": "master",
-    "language": "C++",
-    "description": "OpenSCAD - The Programmers Solid 3D CAD Modeller"
-  },
-  {
-    "repo": "RastProxy88/Zephyr-Executor-Free-Roblox-Executor-PC-No-Key-Required-2026",
-    "branch": "main",
-    "language": "Lua",
-    "description": "Free undetected Roblox script executor with instant injection, full UNC support, and no key system. Clean UI, built-in script hub, regular updates."
-  },
-  {
-    "repo": "CodMughees/envradar",
+    "repo": "Danu-Nur/Resident-Evil-Requiem-Ultimate-Trainer-2026_v_2",
     "branch": "main",
     "language": "Python",
-    "description": "Catch undocumented, unused, and drifting environment variables in your repo"
+    "description": "Ultimate trainer for Resident Evil Requiem (RE9) – 42+ features including God Mode, Infinite Ammo, CP Editor, FOV fix, and more."
   },
   {
-    "repo": "pengchengneo/Claude-Code",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "可运行的Claude Code源码"
-  },
-  {
-    "repo": "edmicho/mm-probe-kit",
-    "branch": "main",
-    "language": "Python",
-    "description": "A small, hackable toolkit for probing multimodal LLMs — attention, hidden states, alignment, and causal tracing."
-  },
-  {
-    "repo": "element-hq/element-web",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "A glossy Matrix collaboration client for the web."
-  },
-  {
-    "repo": "x1xhlol/better-clawd",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Claude Code, but better: better performance, OpenAI/OpenRouter support, no telemetry, no lock-in."
-  },
-  {
-    "repo": "Maoleio/CPA-Codex-Manager",
-    "branch": "main",
-    "language": "Python",
-    "description": "CPA-Codex-Manager 是一款专为 OpenAI 账号池设计的高性能管理面板，集成全自动批量注册、CLIProxyAPI 平台账号池实时监控与智能维护功能"
-  },
-  {
-    "repo": "lsd-rs/lsd",
+    "repo": "data-science-on-aws/data-science-on-aws",
     "branch": "master",
-    "language": "Rust",
-    "description": "The next gen ls command"
-  },
-  {
-    "repo": "krahets/hello-algo",
-    "branch": "main",
-    "language": "Java",
-    "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现"
-  },
-  {
-    "repo": "Sunislazi/rbxfpsunlocker-boost-More-240FPS",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "rbxfpsunlocker Roblox FPS BOOST: Roblox FPS unlocker download free More 240 FPS, uncap 60 FPS limit, axst GitHub source code, high refresh rate monitor, Roblox client lag fix, Byfron Hyperion anti-cheat compatibility, safe to use ban status, settings.ini configuration, rfu.exe not working error, ClientAppSettings json,bloxtstrap fps unlocke"
-  },
-  {
-    "repo": "google/sentencepiece",
-    "branch": "master",
-    "language": "C++",
-    "description": "Unsupervised text tokenizer for Neural Network-based text generation."
-  },
-  {
-    "repo": "earthly/earthly",
-    "branch": "main",
-    "language": "Go",
-    "description": "Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby."
-  },
-  {
-    "repo": "expo/expo",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
-  },
-  {
-    "repo": "jupyter/notebook",
-    "branch": "main",
     "language": "Jupyter Notebook",
-    "description": "Jupyter Interactive Notebook"
+    "description": "AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker"
   },
   {
-    "repo": "microsoft/PowerToys",
+    "repo": "Christian-Katzmann/app-it",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A Claude Code + Codex skill that turns a local project into a macOS Dock-launchable app — native window, its own icon, no Electron. [The Windows version is in BETA]"
+  },
+  {
+    "repo": "kunchenguid/autopreso",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Realtime speech to presentation. Let the whiteboard whiteboard itself."
+  },
+  {
+    "repo": "netblue30/firejail",
+    "branch": "master",
+    "language": "C",
+    "description": "Linux namespaces and seccomp-bpf sandbox"
+  },
+  {
+    "repo": "beykantemel0702azfy8144/WorpGPT-Latest-2026-AllPrompts",
     "branch": "main",
     "language": "C#",
-    "description": "Microsoft PowerToys is a collection of utilities that help you customize Windows and streamline everyday tasks"
+    "description": "A comprehensive Red Teaming framework for testing Large Language Model (LLM) robustness against adversarial prompt engineering and jailbreak vectors."
+  },
+  {
+    "repo": "v9ai/ai-engineer-roadmap",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
   }
 ]
