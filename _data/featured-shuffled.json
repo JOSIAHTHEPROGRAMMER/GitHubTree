@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Johell1NS/browser-search",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "A skill for AI agents: search the web with SearXNG, browse with Camofox, bypass protections with CloakBrowser. Self-hosted, free, unlimited."
-  },
-  {
-    "repo": "patterniha/Free-Configs",
+    "repo": "metric-anything/metric-anything",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "agentic-in/inferoa",
+    "repo": "pnpm/pnpm",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Inference-native Tokenmaxxing Agent Harness for Loop Engineering"
+    "description": "Fast, disk space efficient package manager"
   },
   {
-    "repo": "kubeedge/kubeedge",
-    "branch": "master",
-    "language": "Go",
-    "description": "Kubernetes Native Edge Computing Framework (project under CNCF)"
-  },
-  {
-    "repo": "Tencent/omi",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Web Components Framework - Web组件框架"
-  },
-  {
-    "repo": "supperzl/ita",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "kossisoroyce/timber",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to load, one command to serve. 336x faster than Python inference."
-  },
-  {
-    "repo": "ziwang-Physics/AgentChat",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "Eronred/expo-agent-spinners",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "54 terminal-style agent-like spinners for React Native & Expo. Lightweight, zero native dependencies — just Text. No heavy UI threads"
-  },
-  {
-    "repo": "activepieces/activepieces",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents"
-  },
-  {
-    "repo": "helix-editor/helix",
-    "branch": "master",
-    "language": "Rust",
-    "description": "A post-modern modal text editor."
-  },
-  {
-    "repo": "iamzifei/bookmark-is-learned",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "收藏到就是学到，解决光收藏不看的问题。收藏的当下立刻学习或者丢弃"
-  },
-  {
-    "repo": "mli55/pdfdelta",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "sheeki03/tirith",
+    "repo": "Daniel-dutta/topaz-jpeg-to-raw-ai",
     "branch": "main",
     "language": "Rust",
-    "description": "Your browser catches homograph attacks. Your terminal doesn't. Tirith guards the gate — intercepts suspicious URLs, ANSI injection, and pipe-to-shell attacks before they execute."
+    "description": "Topaz Jpeg To Raw Ai is an image converter that turns JPEG photos into RAW files for editing on Windows."
   },
   {
-    "repo": "livehl/aimirror",
+    "repo": "fendouai/CodexSaver",
     "branch": "main",
     "language": "Python",
-    "description": "🚀 200倍速！AI时代的下载神器 | Docker/PyPI/HuggingFace/CRAN 全加速 | 并行分片+智能缓存，让下载飞起来"
+    "description": "Make Codex cheaper without making it dumber with DeepSeek."
   },
   {
-    "repo": "eduwass/tmux-palette",
+    "repo": "codetrybe/polymarket-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Raycast-style command palette for tmux — fast, scriptable, easy to extend"
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
   },
   {
-    "repo": "SkyBlue997/enableMacosAI",
+    "repo": "komunite/kalfa",
     "branch": "main",
     "language": "Shell",
-    "description": "国行 Mac 一键开启完整 Apple 智能(端侧 + Private Cloud Compute 云端)· macOS 27 / Apple Silicon"
+    "description": "Claude Code için Türkçe profesyonel işletim sistemi — 10 uzman agent, 22 komut, 993 skill, 6 katmanlı hafıza"
   },
   {
-    "repo": "tastyeffectco/sandboxd",
+    "repo": "nats-io/nats-server",
     "branch": "main",
     "language": "Go",
-    "description": "Self-hosted dev sandboxes with preview URLs. One command. No Kubernetes, perfect for coding agents and Saas factories"
+    "description": "High-Performance server for NATS.io, the cloud and edge native messaging system."
   },
   {
-    "repo": "SKYFIRE5836/Slay-the-Spire-2-Drawing",
-    "branch": "main",
-    "language": "Python",
-    "description": "杀戮尖塔2 数字琥珀自动画板 | A Python automation drawing tool for Slay the Spire 2"
-  },
-  {
-    "repo": "igoruehara/spec-driven",
+    "repo": "magnum6actual/flipoff",
     "branch": "main",
     "language": "JavaScript",
-    "description": ""
+    "description": "Free split-flap display emulator for any TV. The classic flip-board look, without the $3,500 hardware."
   },
   {
-    "repo": "vigorX777/content-collector-skill",
+    "repo": "openscad/openscad",
+    "branch": "master",
+    "language": "C++",
+    "description": "OpenSCAD - The Programmers Solid 3D CAD Modeller"
+  },
+  {
+    "repo": "RastProxy88/Zephyr-Executor-Free-Roblox-Executor-PC-No-Key-Required-2026",
+    "branch": "main",
+    "language": "Lua",
+    "description": "Free undetected Roblox script executor with instant injection, full UNC support, and no key system. Clean UI, built-in script hub, regular updates."
+  },
+  {
+    "repo": "CodMughees/envradar",
     "branch": "main",
     "language": "Python",
-    "description": "OpenClaw skill: 自动收集社交媒体内容并整理成结构化笔记存入飞书文档"
+    "description": "Catch undocumented, unused, and drifting environment variables in your repo"
   },
   {
-    "repo": "withkynam/vibecode-pro-max-kit",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 12 agents, 32 skills. Kills context rot, ships features, not spaghetti. Claude Code & Codex. Any stack. 30 seconds"
-  },
-  {
-    "repo": "win4r/lossless-claw-enhanced",
+    "repo": "pengchengneo/Claude-Code",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Fork of Martian-Engineering/lossless-claw with CJK-aware token estimation"
+    "description": "可运行的Claude Code源码"
   },
   {
-    "repo": "operator-framework/operator-sdk",
+    "repo": "edmicho/mm-probe-kit",
+    "branch": "main",
+    "language": "Python",
+    "description": "A small, hackable toolkit for probing multimodal LLMs — attention, hidden states, alignment, and causal tracing."
+  },
+  {
+    "repo": "element-hq/element-web",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "A glossy Matrix collaboration client for the web."
+  },
+  {
+    "repo": "x1xhlol/better-clawd",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code, but better: better performance, OpenAI/OpenRouter support, no telemetry, no lock-in."
+  },
+  {
+    "repo": "Maoleio/CPA-Codex-Manager",
+    "branch": "main",
+    "language": "Python",
+    "description": "CPA-Codex-Manager 是一款专为 OpenAI 账号池设计的高性能管理面板，集成全自动批量注册、CLIProxyAPI 平台账号池实时监控与智能维护功能"
+  },
+  {
+    "repo": "lsd-rs/lsd",
     "branch": "master",
+    "language": "Rust",
+    "description": "The next gen ls command"
+  },
+  {
+    "repo": "krahets/hello-algo",
+    "branch": "main",
+    "language": "Java",
+    "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现"
+  },
+  {
+    "repo": "Sunislazi/rbxfpsunlocker-boost-More-240FPS",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "rbxfpsunlocker Roblox FPS BOOST: Roblox FPS unlocker download free More 240 FPS, uncap 60 FPS limit, axst GitHub source code, high refresh rate monitor, Roblox client lag fix, Byfron Hyperion anti-cheat compatibility, safe to use ban status, settings.ini configuration, rfu.exe not working error, ClientAppSettings json,bloxtstrap fps unlocke"
+  },
+  {
+    "repo": "google/sentencepiece",
+    "branch": "master",
+    "language": "C++",
+    "description": "Unsupervised text tokenizer for Neural Network-based text generation."
+  },
+  {
+    "repo": "earthly/earthly",
+    "branch": "main",
     "language": "Go",
-    "description": "SDK for building Kubernetes applications. Provides high level APIs, useful abstractions, and project scaffolding."
+    "description": "Super simple build framework with fast, repeatable builds and an instantly familiar syntax – like Dockerfile and Makefile had a baby."
+  },
+  {
+    "repo": "expo/expo",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web."
+  },
+  {
+    "repo": "jupyter/notebook",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Jupyter Interactive Notebook"
+  },
+  {
+    "repo": "microsoft/PowerToys",
+    "branch": "main",
+    "language": "C#",
+    "description": "Microsoft PowerToys is a collection of utilities that help you customize Windows and streamline everyday tasks"
   }
 ]
