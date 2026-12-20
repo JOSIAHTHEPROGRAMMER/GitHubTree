@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ethanfel/ComfyUI-MiniMax-H3-Guide",
-    "branch": "main",
-    "language": "Python",
-    "description": "Guided MiniMax H3 prompt preparation node for ComfyUI"
-  },
-  {
-    "repo": "ForgetMeAI/FreeDeepseekAPI",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Локальный API-прокси для DeepSeek Web Chat с поддержкой OpenAI/Anthropic API, streaming, tool calling, Responses API и Open WebUI"
-  },
-  {
-    "repo": "terausss/polymarket-copy-trading-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "polymarket bot polymarket bot polymarket bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot"
-  },
-  {
-    "repo": "krajekisbtc/PolymarketBTC15mAssistant",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Real-time Polymarket BTC 15m trading assistant for every trader! created by @krajekisbtc"
-  },
-  {
-    "repo": "MeisnerDan/mission-control",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents."
-  },
-  {
-    "repo": "ynsmroztas/AndroHunter",
-    "branch": "main",
-    "language": "Java",
-    "description": "AndroHunter"
-  },
-  {
-    "repo": "jlevy/the-art-of-command-line",
-    "branch": "master",
-    "language": "Other",
-    "description": "Master the command line, in one page"
-  },
-  {
-    "repo": "minix3/minix",
-    "branch": "master",
-    "language": "Other",
-    "description": "Redirection to the real github page only."
-  },
-  {
-    "repo": "binhnguyennus/awesome-scalability",
-    "branch": "master",
-    "language": "Other",
-    "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems"
-  },
-  {
-    "repo": "graphprotocol/graph-node",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL"
-  },
-  {
-    "repo": "vasilytrofimchuk/domainsearcher-app",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Score and choose the best domain name for your startup — AI-powered generation, real-time availability, and multi-dimensional scoring (LEN, PRO, MEM, BRD, FIT). Free, no signup."
-  },
-  {
-    "repo": "smartcontractkit/chainlink",
-    "branch": "develop",
-    "language": "Go",
-    "description": "node of the decentralized oracle network, bridging on and off-chain computation"
-  },
-  {
-    "repo": "OasAIStudio/symphony-ts",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Typecript version of https://github.com/openai/symphony"
-  },
-  {
-    "repo": "yizhiyanhua-ai/skills-updater",
-    "branch": "main",
-    "language": "Python",
-    "description": "Manage, update, and discover Claude Code skills. 管理、更新和发现 Claude Code 技能。"
-  },
-  {
-    "repo": "teorth/optimizationproblems",
-    "branch": "main",
-    "language": "HTML",
-    "description": "A collection of optimization problems in mathematics"
-  },
-  {
-    "repo": "Tencent-Hunyuan/HY-WU",
-    "branch": "main",
-    "language": "Python",
-    "description": "HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing"
-  },
-  {
-    "repo": "dazzyddos/lsawhisper-bof",
-    "branch": "main",
-    "language": "C",
-    "description": "A Beacon Object File (BOF) that talks directly to Windows authentication packages through the LSA untrusted/trusted client interface, without touching LSASS process memory."
-  },
-  {
-    "repo": "Higangssh/gitcredits",
-    "branch": "main",
-    "language": "Go",
-    "description": "Roll movie-style credits for your git repo — right in the terminal"
-  },
-  {
-    "repo": "ory/oathkeeper",
-    "branch": "master",
-    "language": "Go",
-    "description": "A cloud native Identity & Access Proxy / API (IAP) and Access Control Decision API that authenticates, authorizes, and mutates incoming HTTP(s) requests. Inspired by the BeyondCorp / Zero Trust white paper. Written in Go."
-  },
-  {
-    "repo": "NoizAI/skills",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Allow your 🦞 bot to Shout, Speak, with human vibe"
-  },
-  {
-    "repo": "astro/astro",
-    "branch": "main",
-    "language": "Other",
-    "description": "The web framework that scales with you, with server-first rendering and an all-in-one build flow."
-  },
-  {
-    "repo": "charlax/professional-programming",
-    "branch": "master",
-    "language": "Python",
-    "description": "A collection of learning resources for curious software engineers"
-  },
-  {
-    "repo": "expressjs/express",
+    "repo": "Johell1NS/browser-search",
     "branch": "master",
     "language": "JavaScript",
-    "description": "Fast, unopinionated, minimalist web framework for node."
+    "description": "A skill for AI agents: search the web with SearXNG, browse with Camofox, bypass protections with CloakBrowser. Self-hosted, free, unlimited."
   },
   {
-    "repo": "helenigtxu/TradingView-Claw",
+    "repo": "patterniha/Free-Configs",
     "branch": "main",
     "language": "Python",
     "description": ""
+  },
+  {
+    "repo": "agentic-in/inferoa",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Inference-native Tokenmaxxing Agent Harness for Loop Engineering"
+  },
+  {
+    "repo": "kubeedge/kubeedge",
+    "branch": "master",
+    "language": "Go",
+    "description": "Kubernetes Native Edge Computing Framework (project under CNCF)"
+  },
+  {
+    "repo": "Tencent/omi",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Web Components Framework - Web组件框架"
+  },
+  {
+    "repo": "supperzl/ita",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "kossisoroyce/timber",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to load, one command to serve. 336x faster than Python inference."
+  },
+  {
+    "repo": "ziwang-Physics/AgentChat",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "Eronred/expo-agent-spinners",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "54 terminal-style agent-like spinners for React Native & Expo. Lightweight, zero native dependencies — just Text. No heavy UI threads"
+  },
+  {
+    "repo": "activepieces/activepieces",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents"
+  },
+  {
+    "repo": "helix-editor/helix",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A post-modern modal text editor."
+  },
+  {
+    "repo": "iamzifei/bookmark-is-learned",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "收藏到就是学到，解决光收藏不看的问题。收藏的当下立刻学习或者丢弃"
+  },
+  {
+    "repo": "mli55/pdfdelta",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "sheeki03/tirith",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Your browser catches homograph attacks. Your terminal doesn't. Tirith guards the gate — intercepts suspicious URLs, ANSI injection, and pipe-to-shell attacks before they execute."
+  },
+  {
+    "repo": "livehl/aimirror",
+    "branch": "main",
+    "language": "Python",
+    "description": "🚀 200倍速！AI时代的下载神器 | Docker/PyPI/HuggingFace/CRAN 全加速 | 并行分片+智能缓存，让下载飞起来"
+  },
+  {
+    "repo": "eduwass/tmux-palette",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Raycast-style command palette for tmux — fast, scriptable, easy to extend"
+  },
+  {
+    "repo": "SkyBlue997/enableMacosAI",
+    "branch": "main",
+    "language": "Shell",
+    "description": "国行 Mac 一键开启完整 Apple 智能(端侧 + Private Cloud Compute 云端)· macOS 27 / Apple Silicon"
+  },
+  {
+    "repo": "tastyeffectco/sandboxd",
+    "branch": "main",
+    "language": "Go",
+    "description": "Self-hosted dev sandboxes with preview URLs. One command. No Kubernetes, perfect for coding agents and Saas factories"
+  },
+  {
+    "repo": "SKYFIRE5836/Slay-the-Spire-2-Drawing",
+    "branch": "main",
+    "language": "Python",
+    "description": "杀戮尖塔2 数字琥珀自动画板 | A Python automation drawing tool for Slay the Spire 2"
+  },
+  {
+    "repo": "igoruehara/spec-driven",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "vigorX777/content-collector-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenClaw skill: 自动收集社交媒体内容并整理成结构化笔记存入飞书文档"
+  },
+  {
+    "repo": "withkynam/vibecode-pro-max-kit",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Your AI forgets. This remembers. Spec-driven coding harness for vibecoders, product owners, CEOs and real builders — self-improving context memory, 12 agents, 32 skills. Kills context rot, ships features, not spaghetti. Claude Code & Codex. Any stack. 30 seconds"
+  },
+  {
+    "repo": "win4r/lossless-claw-enhanced",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Fork of Martian-Engineering/lossless-claw with CJK-aware token estimation"
+  },
+  {
+    "repo": "operator-framework/operator-sdk",
+    "branch": "master",
+    "language": "Go",
+    "description": "SDK for building Kubernetes applications. Provides high level APIs, useful abstractions, and project scaffolding."
   }
 ]
