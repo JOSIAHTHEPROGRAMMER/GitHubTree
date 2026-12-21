@@ -1,8 +1,8 @@
 {
-  "repo": "shan-sanchez/eastwest-voices-of-soul",
+  "repo": "izulin/thinmatmul",
   "branch": "main",
-  "language": "Rust",
-  "description": "Eastwest Voices Of Soul is a soul and gospel vocal sample library for music production on Windows. Includes lead vocal phrases, ad-lib and harmony multisamples, and word-building patches.",
-  "stars": 396,
-  "forks": 0
+  "language": "Lean",
+  "description": "Repo for the paper on thin matrix multiplication.",
+  "stars": 563,
+  "forks": 4
 }

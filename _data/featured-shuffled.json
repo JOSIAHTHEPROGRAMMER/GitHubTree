@@ -1,15 +1,57 @@
 [
   {
-    "repo": "mui/mui-x",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!"
+    "repo": "pyca/cryptography",
+    "branch": "main",
+    "language": "Python",
+    "description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers."
   },
   {
-    "repo": "telepath-computer/television",
+    "repo": "SIDHU11/soundpad-desktop-setup",
     "branch": "main",
+    "language": "HTML",
+    "description": "SoundPad 2026: Standalone Desktop Audio Routing and Playback Software"
+  },
+  {
+    "repo": "avelino/awesome-go",
+    "branch": "main",
+    "language": "Go",
+    "description": "A curated list of awesome Go frameworks, libraries and software"
+  },
+  {
+    "repo": "knowsuchagency/mcp2cli",
+    "branch": "main",
+    "language": "Python",
+    "description": "Turn any MCP server or OpenAPI spec into a CLI — at runtime, with zero codegen"
+  },
+  {
+    "repo": "opencmit/alphora",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Production-Ready Framework for Building Composable AI Agents"
+  },
+  {
+    "repo": "ToolSeRF/Sepehr-GRE-FORWARDER",
+    "branch": "main",
+    "language": "Shell",
+    "description": "اسکریپت سپهر برای راه‌اندازی و مدیریت سریع  و آسان تونل GRE و پورت فورارد که میتوان بین یک یا چند سرور از آن استفاده کرد، یا جان فدای میهن، سپهر عزیز (سپهر کجایی بابا؟)"
+  },
+  {
+    "repo": "alchaincyf/codex-orange-book",
+    "branch": "main",
+    "language": "HTML",
+    "description": "OpenAI Codex: The Complete Guide · 橙皮书系列 · GPT-5.5 时代的 AI 编程实战手册"
+  },
+  {
+    "repo": "tendermint/tendermint",
+    "branch": "main",
+    "language": "Go",
+    "description": "⟁ Tendermint Core (BFT Consensus) in Go"
+  },
+  {
+    "repo": "reduxjs/redux",
+    "branch": "master",
     "language": "TypeScript",
-    "description": "The missing GUI for personal agents. Television gives you and your agent a visual space for creating and working with artifacts."
+    "description": "A JS library for predictable global state management"
   },
   {
     "repo": "jarodise/XQuery",
@@ -18,129 +60,87 @@
     "description": ""
   },
   {
-    "repo": "wesm/msgvault",
-    "branch": "main",
-    "language": "Go",
-    "description": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB"
-  },
-  {
-    "repo": "HKUDS/OpenHarness",
+    "repo": "tomascupr/sandstorm",
     "branch": "main",
     "language": "Python",
-    "description": "OpenHarness: Open Agent Harness"
+    "description": "One API call. Full Claude agent. Completely sandboxed."
   },
   {
-    "repo": "nhevers/claude-recall",
+    "repo": "ResearAI/AutoFigure-Edit",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Long-term memory layer for Clawd & Claude Code that learns and recalls your project context automatically"
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "6551Team/claude-code-design-guide",
+    "repo": "harrymunro/nelson",
     "branch": "main",
+    "language": "Shell",
+    "description": "A Claude Code skill for coordinating agent work based on a Royal Navy themed framework. It provides structured sailing orders, battle plans, action stations, and a captain's log to manage complex tasks; from single-session work through to parallel subagent squadrons."
+  },
+  {
+    "repo": "vsouza/awesome-ios",
+    "branch": "master",
+    "language": "Swift",
+    "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects"
+  },
+  {
+    "repo": "Danm72/home-assistant-automation-suggestions",
+    "branch": "main",
+    "language": "Python",
+    "description": "A Home Assistant integration that analyzes your manual actions and suggests automations to create"
+  },
+  {
+    "repo": "tompftampffern/polyseed-monero",
+    "branch": "main",
+    "language": "C",
+    "description": "Polyseed Monero"
+  },
+  {
+    "repo": "poteto/hiring-without-whiteboards",
+    "branch": "master",
     "language": "JavaScript",
-    "description": ""
+    "description": "⭐️  Companies that don't have a broken hiring process"
   },
   {
-    "repo": "spool-lab/spool",
+    "repo": "trumpet-noek/sora2-free-watermark-remover",
+    "branch": "main",
+    "language": "Python",
+    "description": "sora2 free watermark remover"
+  },
+  {
+    "repo": "Castor6/tactus",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The missing search engine for your own data."
+    "description": "The first browser AI Agent extension to support Agent Skills, enabling AI to perform complex tasks through an expandable skill system. 🌟 Star if you like it! | 首个支持 Agent Skills 的浏览器 AI Agent 扩展，让 AI 通过可扩展技能系统执行复杂任务 🌟 如果喜欢请点个 Star！"
   },
   {
-    "repo": "apkclaw-team/ApkClaw",
+    "repo": "BquantFinance/licitaciones-espana",
     "branch": "main",
-    "language": "Kotlin",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "TheOdinProject/css-exercises",
+    "repo": "pedrohcgs/claude-code-my-workflow",
     "branch": "main",
     "language": "HTML",
-    "description": "A repository for practicing CSS concepts."
+    "description": "A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols."
   },
   {
-    "repo": "dimartarmizi/map-to-poster",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "MapToPoster JS is a client-side web app that turns any location into a high-resolution, customizable map poster with various themes, layouts, and export options."
-  },
-  {
-    "repo": "google/trax",
+    "repo": "sbilly/awesome-security",
     "branch": "master",
-    "language": "Python",
-    "description": "Trax — Deep Learning with Clear Code and Speed"
+    "language": "Other",
+    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
   },
   {
-    "repo": "tanviet12/chat-quality-agent",
+    "repo": "m1heng/clawdbot-feishu",
     "branch": "main",
-    "language": "Go",
+    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "nekename/emergent",
-    "branch": "main",
-    "language": "Svelte",
-    "description": "Emergent is an open-source web-based game engine and editor."
-  },
-  {
-    "repo": "drizzle-team/drizzle-orm",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "ORM"
-  },
-  {
-    "repo": "lorryjovens-hub/claude-code-rust",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "🚀 Rust 全量重构的 Claude Code - 性能提升 2.5x，体积减少 97% | High-performance Rust implementation of Claude Code with 2.5x faster startup and 97% smaller binary"
-  },
-  {
-    "repo": "openabdev/openab",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A lightweight, secure, cloud-native ACP harness that bridges Discord and any ACP-compatible coding CLI."
-  },
-  {
-    "repo": "Robbyant/lingbot-world",
-    "branch": "main",
-    "language": "Python",
-    "description": "Advancing Open-source World Models"
-  },
-  {
-    "repo": "HKUDS/CLI-Anything",
-    "branch": "main",
-    "language": "Python",
-    "description": "CLI-Anything: Making ALL Software Agent-Native"
-  },
-  {
-    "repo": "godagoo/claude-telegram-relay",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Minimal pattern for running Claude Code as an always-on Telegram bot. Cross-platform daemon setup included."
-  },
-  {
-    "repo": "FlowiseAI/Flowise",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Build AI Agents, Visually"
-  },
-  {
-    "repo": "benqi-finance/legalmarkdown",
-    "branch": "master",
-    "language": "Go",
-    "description": "Eris Legal Markdown -- Putting the Contract in Smart Contracts"
-  },
-  {
-    "repo": "thClaws/thClaws",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "ahmadawais/terminui",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Super fast double buffered toolkit for building terminal UIs."
+    "repo": "dair-ai/ML-Papers-Explained",
+    "branch": "gh-pages",
+    "language": "Other",
+    "description": "Explanation to key concepts in ML"
   }
 ]
