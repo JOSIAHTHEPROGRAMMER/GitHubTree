@@ -1,146 +1,146 @@
 [
   {
-    "repo": "JasonCharb/directory-opus",
-    "branch": "main",
-    "language": "HTML",
-    "description": "directory-opus: complete standalone desktop setup with all features pre-enabled, ready to run"
-  },
-  {
-    "repo": "op7418/m5-paper-buddy",
-    "branch": "main",
-    "language": "C++",
-    "description": "📟 Claude Code physical companion on M5Paper V1.1 e-ink. Multi-session dashboard, hardware approval (buttons + touch), AskUserQuestion option cards, CJK, USB/BLE, installable as a Claude Code plugin. / Claude Code 实体搭档，把 M5Paper 变成 Claude Code 的多会话看板 + 硬件审批面板。"
-  },
-  {
-    "repo": "pytorch/pytorch",
-    "branch": "main",
-    "language": "Python",
-    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration"
-  },
-  {
-    "repo": "argoproj/argo-events",
+    "repo": "mui/mui-x",
     "branch": "master",
-    "language": "Go",
-    "description": "Event-driven Automation Framework for Kubernetes"
+    "language": "TypeScript",
+    "description": "MUI X: Build complex and data-rich applications using a growing list of advanced React components, like the Data Grid, Date and Time Pickers, Charts, and more!"
   },
   {
-    "repo": "npm/cli",
-    "branch": "latest",
-    "language": "JavaScript",
-    "description": "the package manager for JavaScript"
-  },
-  {
-    "repo": "MarlinFirmware/Marlin",
-    "branch": "bugfix-2.1.x",
-    "language": "C++",
-    "description": "Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.  Marlin supports all common platforms.   Many commercial 3D printers come with Marlin installed.  Check with your vendor if you need source code for your specific machine."
-  },
-  {
-    "repo": "Klipper3d/klipper",
-    "branch": "master",
-    "language": "C",
-    "description": "Klipper is a 3d-printer firmware"
-  },
-  {
-    "repo": "zeromicro/go-zero",
-    "branch": "master",
-    "language": "Go",
-    "description": "A cloud-native Go microservices framework with cli tool for productivity."
-  },
-  {
-    "repo": "Doriandarko/webmcp-starter",
-    "branch": "main",
-    "language": "HTML",
-    "description": "WebMCP starter demo — a DoorDash-style food delivery app with 9 AI agent tools (imperative + declarative)"
-  },
-  {
-    "repo": "envoyproxy/envoy",
-    "branch": "main",
-    "language": "C++",
-    "description": "Cloud-native high-performance edge/middle/service proxy"
-  },
-  {
-    "repo": "bufbuild/buf",
-    "branch": "main",
-    "language": "Go",
-    "description": "The best way of working with Protocol Buffers."
-  },
-  {
-    "repo": "cilium/cilium",
-    "branch": "main",
-    "language": "Go",
-    "description": "eBPF-based Networking, Security, and Observability"
-  },
-  {
-    "repo": "ByteByteGoHq/system-design-101",
-    "branch": "main",
-    "language": "Other",
-    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
-  },
-  {
-    "repo": "ConardLi/rag-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Skill dedicated to local knowledge base retrieval"
-  },
-  {
-    "repo": "tauri-apps/tauri",
-    "branch": "dev",
-    "language": "Rust",
-    "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend."
-  },
-  {
-    "repo": "securo-finance/securo",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open-source personal finance manager. Self-hosted, privacy-first."
-  },
-  {
-    "repo": "linguo2625469/qq-farm-bot",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "基于 Node.js 的 QQ 经典农场小程序自动化挂机脚本。通过分析小程序 WebSocket 通信协议（Protocol Buffers），实现全自动农场管理。"
-  },
-  {
-    "repo": "Danu-Nur/Resident-Evil-Requiem-Ultimate-Trainer-2026_v_2",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate trainer for Resident Evil Requiem (RE9) – 42+ features including God Mode, Infinite Ammo, CP Editor, FOV fix, and more."
-  },
-  {
-    "repo": "data-science-on-aws/data-science-on-aws",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "AI and Machine Learning with Kubeflow, Amazon EKS, and SageMaker"
-  },
-  {
-    "repo": "Christian-Katzmann/app-it",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A Claude Code + Codex skill that turns a local project into a macOS Dock-launchable app — native window, its own icon, no Electron. [The Windows version is in BETA]"
-  },
-  {
-    "repo": "kunchenguid/autopreso",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Realtime speech to presentation. Let the whiteboard whiteboard itself."
-  },
-  {
-    "repo": "netblue30/firejail",
-    "branch": "master",
-    "language": "C",
-    "description": "Linux namespaces and seccomp-bpf sandbox"
-  },
-  {
-    "repo": "beykantemel0702azfy8144/WorpGPT-Latest-2026-AllPrompts",
-    "branch": "main",
-    "language": "C#",
-    "description": "A comprehensive Red Teaming framework for testing Large Language Model (LLM) robustness against adversarial prompt engineering and jailbreak vectors."
-  },
-  {
-    "repo": "v9ai/ai-engineer-roadmap",
+    "repo": "telepath-computer/television",
     "branch": "main",
     "language": "TypeScript",
+    "description": "The missing GUI for personal agents. Television gives you and your agent a visual space for creating and working with artifacts."
+  },
+  {
+    "repo": "jarodise/XQuery",
+    "branch": "master",
+    "language": "TypeScript",
     "description": ""
+  },
+  {
+    "repo": "wesm/msgvault",
+    "branch": "main",
+    "language": "Go",
+    "description": "Archive a lifetime of email and chat. Offline search, analytics, and AI query over your full message history. Powered by DuckDB"
+  },
+  {
+    "repo": "HKUDS/OpenHarness",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenHarness: Open Agent Harness"
+  },
+  {
+    "repo": "nhevers/claude-recall",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Long-term memory layer for Clawd & Claude Code that learns and recalls your project context automatically"
+  },
+  {
+    "repo": "6551Team/claude-code-design-guide",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "spool-lab/spool",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The missing search engine for your own data."
+  },
+  {
+    "repo": "apkclaw-team/ApkClaw",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": ""
+  },
+  {
+    "repo": "TheOdinProject/css-exercises",
+    "branch": "main",
+    "language": "HTML",
+    "description": "A repository for practicing CSS concepts."
+  },
+  {
+    "repo": "dimartarmizi/map-to-poster",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "MapToPoster JS is a client-side web app that turns any location into a high-resolution, customizable map poster with various themes, layouts, and export options."
+  },
+  {
+    "repo": "google/trax",
+    "branch": "master",
+    "language": "Python",
+    "description": "Trax — Deep Learning with Clear Code and Speed"
+  },
+  {
+    "repo": "tanviet12/chat-quality-agent",
+    "branch": "main",
+    "language": "Go",
+    "description": ""
+  },
+  {
+    "repo": "nekename/emergent",
+    "branch": "main",
+    "language": "Svelte",
+    "description": "Emergent is an open-source web-based game engine and editor."
+  },
+  {
+    "repo": "drizzle-team/drizzle-orm",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "ORM"
+  },
+  {
+    "repo": "lorryjovens-hub/claude-code-rust",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🚀 Rust 全量重构的 Claude Code - 性能提升 2.5x，体积减少 97% | High-performance Rust implementation of Claude Code with 2.5x faster startup and 97% smaller binary"
+  },
+  {
+    "repo": "openabdev/openab",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A lightweight, secure, cloud-native ACP harness that bridges Discord and any ACP-compatible coding CLI."
+  },
+  {
+    "repo": "Robbyant/lingbot-world",
+    "branch": "main",
+    "language": "Python",
+    "description": "Advancing Open-source World Models"
+  },
+  {
+    "repo": "HKUDS/CLI-Anything",
+    "branch": "main",
+    "language": "Python",
+    "description": "CLI-Anything: Making ALL Software Agent-Native"
+  },
+  {
+    "repo": "godagoo/claude-telegram-relay",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Minimal pattern for running Claude Code as an always-on Telegram bot. Cross-platform daemon setup included."
+  },
+  {
+    "repo": "FlowiseAI/Flowise",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Build AI Agents, Visually"
+  },
+  {
+    "repo": "benqi-finance/legalmarkdown",
+    "branch": "master",
+    "language": "Go",
+    "description": "Eris Legal Markdown -- Putting the Contract in Smart Contracts"
+  },
+  {
+    "repo": "thClaws/thClaws",
+    "branch": "main",
+    "language": "Rust",
+    "description": ""
+  },
+  {
+    "repo": "ahmadawais/terminui",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Super fast double buffered toolkit for building terminal UIs."
   }
 ]
