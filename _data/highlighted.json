@@ -1,8 +1,8 @@
 {
-  "repo": "izulin/thinmatmul",
+  "repo": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
   "branch": "main",
-  "language": "Lean",
-  "description": "Repo for the paper on thin matrix multiplication.",
-  "stars": 563,
-  "forks": 4
+  "language": "C++",
+  "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+  "stars": 2603,
+  "forks": 416
 }

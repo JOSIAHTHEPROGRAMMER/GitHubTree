@@ -1,146 +1,146 @@
 [
   {
-    "repo": "pyca/cryptography",
+    "repo": "RyensX/OpenCodex",
     "branch": "main",
-    "language": "Python",
-    "description": "cryptography is a package designed to expose cryptographic primitives and recipes to Python developers."
-  },
-  {
-    "repo": "SIDHU11/soundpad-desktop-setup",
-    "branch": "main",
-    "language": "HTML",
-    "description": "SoundPad 2026: Standalone Desktop Audio Routing and Playback Software"
-  },
-  {
-    "repo": "avelino/awesome-go",
-    "branch": "main",
-    "language": "Go",
-    "description": "A curated list of awesome Go frameworks, libraries and software"
-  },
-  {
-    "repo": "knowsuchagency/mcp2cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any MCP server or OpenAPI spec into a CLI — at runtime, with zero codegen"
-  },
-  {
-    "repo": "opencmit/alphora",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Production-Ready Framework for Building Composable AI Agents"
-  },
-  {
-    "repo": "ToolSeRF/Sepehr-GRE-FORWARDER",
-    "branch": "main",
-    "language": "Shell",
-    "description": "اسکریپت سپهر برای راه‌اندازی و مدیریت سریع  و آسان تونل GRE و پورت فورارد که میتوان بین یک یا چند سرور از آن استفاده کرد، یا جان فدای میهن، سپهر عزیز (سپهر کجایی بابا؟)"
-  },
-  {
-    "repo": "alchaincyf/codex-orange-book",
-    "branch": "main",
-    "language": "HTML",
-    "description": "OpenAI Codex: The Complete Guide · 橙皮书系列 · GPT-5.5 时代的 AI 编程实战手册"
-  },
-  {
-    "repo": "tendermint/tendermint",
-    "branch": "main",
-    "language": "Go",
-    "description": "⟁ Tendermint Core (BFT Consensus) in Go"
-  },
-  {
-    "repo": "reduxjs/redux",
-    "branch": "master",
     "language": "TypeScript",
-    "description": "A JS library for predictable global state management"
+    "description": "OpenCodex是一个轻量级Codex运行环境，可以让你的任意设备通过Web使用你的电脑上的Codex。/ OpenCodex is a lightweight Codex runtime environment that allows any of your devices to use the Codex on your computer via the Web."
   },
   {
-    "repo": "jarodise/XQuery",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "tomascupr/sandstorm",
+    "repo": "joshawome/chainreason",
     "branch": "main",
     "language": "Python",
-    "description": "One API call. Full Claude agent. Completely sandboxed."
+    "description": "A benchmark for evaluating LLM reasoning on Ethereum and DeFi tasks"
   },
   {
-    "repo": "ResearAI/AutoFigure-Edit",
+    "repo": "hassenbrahim/ZkMempool",
     "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "harrymunro/nelson",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A Claude Code skill for coordinating agent work based on a Royal Navy themed framework. It provides structured sailing orders, battle plans, action stations, and a captain's log to manage complex tasks; from single-session work through to parallel subagent squadrons."
-  },
-  {
-    "repo": "vsouza/awesome-ios",
-    "branch": "master",
-    "language": "Swift",
-    "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects"
-  },
-  {
-    "repo": "Danm72/home-assistant-automation-suggestions",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Home Assistant integration that analyzes your manual actions and suggests automations to create"
-  },
-  {
-    "repo": "tompftampffern/polyseed-monero",
-    "branch": "main",
-    "language": "C",
-    "description": "Polyseed Monero"
-  },
-  {
-    "repo": "poteto/hiring-without-whiteboards",
-    "branch": "master",
     "language": "JavaScript",
-    "description": "⭐️  Companies that don't have a broken hiring process"
+    "description": "A simple ZkMempool system for consensus mechanism."
   },
   {
-    "repo": "trumpet-noek/sora2-free-watermark-remover",
+    "repo": "klawsh/klaw.sh",
     "branch": "main",
-    "language": "Python",
-    "description": "sora2 free watermark remover"
+    "language": "Go",
+    "description": "kubectl for AI Agents"
   },
   {
-    "repo": "Castor6/tactus",
+    "repo": "xvhuan/xiaoi",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "小爱音箱语音通知工具：提供 CLI/TUI/MCP/Webhook 一键播报与控制音量，支持 PM2 常驻部署，支持docker部署。"
+  },
+  {
+    "repo": "liandu2024/AnGe-ClashBoard",
+    "branch": "main",
+    "language": "Vue",
+    "description": "AnGe-ClashBoard - zashboard 完整体"
+  },
+  {
+    "repo": "TermiX-official/cryptoclaw",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The first browser AI Agent extension to support Agent Skills, enabling AI to perform complex tasks through an expandable skill system. 🌟 Star if you like it! | 首个支持 Agent Skills 的浏览器 AI Agent 扩展，让 AI 通过可扩展技能系统执行复杂任务 🌟 如果喜欢请点个 Star！"
-  },
-  {
-    "repo": "BquantFinance/licitaciones-espana",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "pedrohcgs/claude-code-my-workflow",
+    "repo": "EvolutionAPI/evolution-go",
+    "branch": "main",
+    "language": "Go",
+    "description": "Evolution API / Evolution Go is an open-source WhatsApp integration API"
+  },
+  {
+    "repo": "thinkpixelIab/polymarket-ai-trading",
     "branch": "main",
     "language": "HTML",
-    "description": "A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols."
+    "description": "Polymarket prediction markets AI trading paper trading OpenAI GPT CLOB Kelly mean reversion SQLite Node Express Docker Render Vercel dashboard algorithmic trading quant research forecasting crypto"
   },
   {
-    "repo": "sbilly/awesome-security",
-    "branch": "master",
-    "language": "Other",
-    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
+    "repo": "rulyone/Simple-ReAct-Agent",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "m1heng/clawdbot-feishu",
+    "repo": "OpenMOSS/MOVA",
+    "branch": "main",
+    "language": "Python",
+    "description": "MOVA: Towards Scalable and Synchronized Video–Audio Generation"
+  },
+  {
+    "repo": "aibuildai/AI-Build-AI",
+    "branch": "main",
+    "language": "Python",
+    "description": "AIBuildAI – An AI agent that automatically builds AI models (#1 on OpenAI MLE-Bench)"
+  },
+  {
+    "repo": "lightbearco/tupper",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Open-source sandboxes for AI agents — run untrusted, AI-generated code safely on your own machine."
+  },
+  {
+    "repo": "andy78787878/lsfg-fpsgithub",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Lossless Scaling for Windows high-performance upscaling and frame generation software for PC gaming"
+  },
+  {
+    "repo": "iammaimai/claude-code-fixed",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "dair-ai/ML-Papers-Explained",
-    "branch": "gh-pages",
-    "language": "Other",
-    "description": "Explanation to key concepts in ML"
+    "repo": "ytnrvdf/wha-spell-simulator",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A fan-made browser-based Witch Hat Atelier spell simulator."
+  },
+  {
+    "repo": "OpenNSWM-Lab/FAROS",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "Jane-xiaoer/x-fetcher",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "agents-io/PokeClaw",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "PokeClaw (PocketClaw) — first on-device AI that controls your Android phone. Gemma 4, no cloud, no API key. Poke is short for Pocket."
+  },
+  {
+    "repo": "joker-alahram/DBD-AutoGrind-Trainer-2026",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "garinasset/leak-check",
+    "branch": "main",
+    "language": "Python",
+    "description": "个人信息 “泄漏” 检测接口"
+  },
+  {
+    "repo": "codetrybe/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+  },
+  {
+    "repo": "Infatoshi/x-cli",
+    "branch": "main",
+    "language": "Python",
+    "description": "CLI for X/Twitter API v2 -- post, search, like, bookmark from your terminal"
+  },
+  {
+    "repo": "meodai/heerich",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Tiny engine for 3D voxel scenes rendered to SVG — boolean ops, oblique/perspective cameras, zero dependencies. Inspired by the geometric cardboard sculptures of Erwin Heerich."
   }
 ]
