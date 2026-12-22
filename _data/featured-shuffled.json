@@ -1,146 +1,146 @@
 [
   {
-    "repo": "RyensX/OpenCodex",
+    "repo": "skydoves/android-skills-mcp",
     "branch": "main",
     "language": "TypeScript",
-    "description": "OpenCodex是一个轻量级Codex运行环境，可以让你的任意设备通过Web使用你的电脑上的Codex。/ OpenCodex is a lightweight Codex runtime environment that allows any of your devices to use the Codex on your computer via the Web."
+    "description": "An MCP server and CLI packager for official Android skills."
   },
   {
-    "repo": "joshawome/chainreason",
+    "repo": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
     "branch": "main",
-    "language": "Python",
-    "description": "A benchmark for evaluating LLM reasoning on Ethereum and DeFi tasks"
+    "language": "Rust",
+    "description": "Spitfire Audio BBC Symphony Orchestra Pro; orchestral sample library for Windows music production; full symphonic sections, articulations and mic positions, multi-mic mixing presets. Composers and film scoring teams."
   },
   {
-    "repo": "hassenbrahim/ZkMempool",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A simple ZkMempool system for consensus mechanism."
+    "repo": "himomohi/AirTranslate",
+    "branch": "master",
+    "language": "Swift",
+    "description": "AirTranslate macOS app"
   },
   {
-    "repo": "klawsh/klaw.sh",
-    "branch": "main",
-    "language": "Go",
-    "description": "kubectl for AI Agents"
-  },
-  {
-    "repo": "xvhuan/xiaoi",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "小爱音箱语音通知工具：提供 CLI/TUI/MCP/Webhook 一键播报与控制音量，支持 PM2 常驻部署，支持docker部署。"
-  },
-  {
-    "repo": "liandu2024/AnGe-ClashBoard",
-    "branch": "main",
-    "language": "Vue",
-    "description": "AnGe-ClashBoard - zashboard 完整体"
-  },
-  {
-    "repo": "TermiX-official/cryptoclaw",
+    "repo": "suyancc/openai-plus-vxt",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "一个基于 WXT 的浏览器插件，用于辅助 ChatGPT 注册、Checkout 链接提取、随机地址资料生成，以及 OpenAI/PayPal 支付页资料自动填写。"
   },
   {
-    "repo": "EvolutionAPI/evolution-go",
-    "branch": "main",
-    "language": "Go",
-    "description": "Evolution API / Evolution Go is an open-source WhatsApp integration API"
-  },
-  {
-    "repo": "thinkpixelIab/polymarket-ai-trading",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Polymarket prediction markets AI trading paper trading OpenAI GPT CLOB Kelly mean reversion SQLite Node Express Docker Render Vercel dashboard algorithmic trading quant research forecasting crypto"
-  },
-  {
-    "repo": "rulyone/Simple-ReAct-Agent",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "OpenMOSS/MOVA",
-    "branch": "main",
-    "language": "Python",
-    "description": "MOVA: Towards Scalable and Synchronized Video–Audio Generation"
-  },
-  {
-    "repo": "aibuildai/AI-Build-AI",
-    "branch": "main",
-    "language": "Python",
-    "description": "AIBuildAI – An AI agent that automatically builds AI models (#1 on OpenAI MLE-Bench)"
-  },
-  {
-    "repo": "lightbearco/tupper",
+    "repo": "Alchemz/solana-pumpfun-token-bundler",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Open-source sandboxes for AI agents — run untrusted, AI-generated code safely on your own machine."
+    "description": "solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler"
   },
   {
-    "repo": "andy78787878/lsfg-fpsgithub",
+    "repo": "DeepSeek-TUI/DeepSeek-TUI",
     "branch": "main",
-    "language": "HTML",
-    "description": "Lossless Scaling for Windows high-performance upscaling and frame generation software for PC gaming"
+    "language": "Rust",
+    "description": "Install DeepSeek TUI - Coding agent for DeepSeek models that runs in your terminal."
   },
   {
-    "repo": "iammaimai/claude-code-fixed",
-    "branch": "main",
+    "repo": "ponponon/claude_code_src",
+    "branch": "master",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "ytnrvdf/wha-spell-simulator",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A fan-made browser-based Witch Hat Atelier spell simulator."
-  },
-  {
-    "repo": "OpenNSWM-Lab/FAROS",
+    "repo": "andraiming/speech-tokenizer-arena",
     "branch": "main",
     "language": "Python",
+    "description": "A side-by-side benchmarking playground for discrete speech tokenizers (EnCodec, HuBERT-units, SpeechTokenizer, etc.)."
+  },
+  {
+    "repo": "metauto-ai/NeuralComputer",
+    "branch": "main",
+    "language": "Python",
+    "description": "🖥 Neural Computers' Data Engine"
+  },
+  {
+    "repo": "thananon/9arm-skills",
+    "branch": "main",
+    "language": "Shell",
     "description": ""
   },
   {
-    "repo": "Jane-xiaoer/x-fetcher",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "agents-io/PokeClaw",
+    "repo": "cherepavel/VPN-Detector",
     "branch": "main",
     "language": "Kotlin",
-    "description": "PokeClaw (PocketClaw) — first on-device AI that controls your Android phone. Gemma 4, no cloud, no API key. Poke is short for Pocket."
+    "description": "Android app for detecting VPN usage and network tunneling signals."
   },
   {
-    "repo": "joker-alahram/DBD-AutoGrind-Trainer-2026",
+    "repo": "sterlingcrispin/nothing-ever-happens",
     "branch": "main",
     "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+    "description": ""
   },
   {
-    "repo": "garinasset/leak-check",
+    "repo": "sander110419/lightroom-cc-on-linux",
+    "branch": "main",
+    "language": "C",
+    "description": "Reproducible recipe for running Adobe Lightroom CC on Linux via Wine 11.8 staging. Researched and verified end-to-end by Claude Opus 4.7."
+  },
+  {
+    "repo": "ywnd1144/Gopay_plus_automatic",
     "branch": "main",
     "language": "Python",
-    "description": "个人信息 “泄漏” 检测接口"
+    "description": ""
   },
   {
-    "repo": "codetrybe/polymarket-trading-bot",
+    "repo": "PackAshReside79/TG-WS-Proxy-v1.7.1",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "SteveTheKiller/KillerPDF",
+    "branch": "master",
+    "language": "C#",
+    "description": "Portable PDF editor for Windows. GPLv3. No installer, no account, no subscription, no telemetry."
+  },
+  {
+    "repo": "PentHertz/LUKSbox",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Store sensitive files in the cloud, or on shared media without trusting the host. LUKSbox is a Rust-based encrypted-container tool with passphrase, FIDO2 (YubiKey, Titan, Nitrokey, Windows Hello), TPM 2.0, and hybrid post-quantum (ML-KEM-768 / 1024) keyslots. Mounts as a real drive on Linux, macOS, and Windows."
+  },
+  {
+    "repo": "0xGF/boneyard",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+    "description": "Auto generated skeleton loading framework"
   },
   {
-    "repo": "Infatoshi/x-cli",
+    "repo": "OpenYSMDev/OpenYSM",
     "branch": "main",
-    "language": "Python",
-    "description": "CLI for X/Twitter API v2 -- post, search, like, bookmark from your terminal"
+    "language": "Java",
+    "description": "A mod that modifies the vanilla player model"
   },
   {
-    "repo": "meodai/heerich",
+    "repo": "Saideens-Libraries/All-In-One-Runtime-Installer-V2",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Tiny engine for 3D voxel scenes rendered to SVG — boolean ops, oblique/perspective cameras, zero dependencies. Inspired by the geometric cardboard sculptures of Erwin Heerich."
+    "language": "Batchfile",
+    "description": "This installer uses official Microsoft runtime packages and automates the installation process in one click."
+  },
+  {
+    "repo": "go-resty/resty",
+    "branch": "master",
+    "language": "Go",
+    "description": "Simple HTTP, REST, and SSE client library for Go"
+  },
+  {
+    "repo": "graphql-rust/juniper",
+    "branch": "master",
+    "language": "Rust",
+    "description": "GraphQL server library for Rust"
+  },
+  {
+    "repo": "sanzoI-tech/polymarket-kalshi-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, kalshi, prediction-markets, arbitrage, typescript, clob"
+  },
+  {
+    "repo": "Joefix2010/Jenny-Mod-Minecraft-ALL-Versions",
+    "branch": "main",
+    "language": "C++",
+    "description": "Jenny Mod Minecraft ALL Versions — complete collection of Jenny Mod for every Minecraft version from 1.8 to 1.21.5. Add a fully customizable interactive companion character with animations, outfits, and multiplayer support."
   }
 ]
