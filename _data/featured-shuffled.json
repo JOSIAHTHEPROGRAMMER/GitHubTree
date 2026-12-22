@@ -1,146 +1,146 @@
 [
   {
-    "repo": "skydoves/android-skills-mcp",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An MCP server and CLI packager for official Android skills."
-  },
-  {
-    "repo": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+    "repo": "Rajaniraiyn/jzon-rs",
     "branch": "main",
     "language": "Rust",
-    "description": "Spitfire Audio BBC Symphony Orchestra Pro; orchestral sample library for Windows music production; full symphonic sections, articulations and mic positions, multi-mic mixing presets. Composers and film scoring teams."
+    "description": "Zero-copy JSON serialization with compile-time generated typed parsers"
   },
   {
-    "repo": "himomohi/AirTranslate",
-    "branch": "master",
-    "language": "Swift",
-    "description": "AirTranslate macOS app"
-  },
-  {
-    "repo": "suyancc/openai-plus-vxt",
+    "repo": "foyzulkarim/claude-lens",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "一个基于 WXT 的浏览器插件，用于辅助 ChatGPT 注册、Checkout 链接提取、随机地址资料生成，以及 OpenAI/PayPal 支付页资料自动填写。"
-  },
-  {
-    "repo": "Alchemz/solana-pumpfun-token-bundler",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler pumpfun bundler solana bundler token bundler"
-  },
-  {
-    "repo": "DeepSeek-TUI/DeepSeek-TUI",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Install DeepSeek TUI - Coding agent for DeepSeek models that runs in your terminal."
-  },
-  {
-    "repo": "ponponon/claude_code_src",
-    "branch": "master",
-    "language": "TypeScript",
+    "language": "HTML",
     "description": ""
   },
   {
-    "repo": "andraiming/speech-tokenizer-arena",
+    "repo": "arkadyteam/tracktion-hyperion",
     "branch": "main",
-    "language": "Python",
-    "description": "A side-by-side benchmarking playground for discrete speech tokenizers (EnCodec, HuBERT-units, SpeechTokenizer, etc.)."
+    "language": "Rust",
+    "description": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing."
   },
   {
-    "repo": "metauto-ai/NeuralComputer",
+    "repo": "Paparusi/legal-ai-agent",
     "branch": "main",
     "language": "Python",
-    "description": "🖥 Neural Computers' Data Engine"
+    "description": ""
   },
   {
-    "repo": "thananon/9arm-skills",
+    "repo": "LemoLev/tg-ws-proxy-ANDROID",
+    "branch": "main",
+    "language": "Python",
+    "description": "Flowseal/tg-ws-proxy на андроид (да и не только)"
+  },
+  {
+    "repo": "Anemll/flash-moe",
+    "branch": "m5-nax",
+    "language": "Objective-C",
+    "description": ""
+  },
+  {
+    "repo": "YuJunZhiXue/qwen2API",
+    "branch": "main",
+    "language": "Python",
+    "description": "A project converting the Qwen web page to an API."
+  },
+  {
+    "repo": "tvytlx/ai-agent-deep-dive",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI Agent 源码深度研究报告"
+  },
+  {
+    "repo": "ghostwright/phantom",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK."
+  },
+  {
+    "repo": "cnlimiter/codex-manager-v3",
+    "branch": "master",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "huggingface/hf-agents",
     "branch": "main",
     "language": "Shell",
-    "description": ""
+    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
   },
   {
-    "repo": "cherepavel/VPN-Detector",
+    "repo": "mduongvandinh/llm-wiki",
     "branch": "main",
-    "language": "Kotlin",
-    "description": "Android app for detecting VPN usage and network tunneling signals."
+    "language": "HTML",
+    "description": "Hệ thống knowledge base cá nhân hoàn toàn tự động, vận hành bởi LLM. Dựa trên pattern LLM Wiki của Andrej Karpathy."
   },
   {
-    "repo": "sterlingcrispin/nothing-ever-happens",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "sander110419/lightroom-cc-on-linux",
-    "branch": "main",
-    "language": "C",
-    "description": "Reproducible recipe for running Adobe Lightroom CC on Linux via Wine 11.8 staging. Researched and verified end-to-end by Claude Opus 4.7."
-  },
-  {
-    "repo": "ywnd1144/Gopay_plus_automatic",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "PackAshReside79/TG-WS-Proxy-v1.7.1",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "SteveTheKiller/KillerPDF",
-    "branch": "master",
-    "language": "C#",
-    "description": "Portable PDF editor for Windows. GPLv3. No installer, no account, no subscription, no telemetry."
-  },
-  {
-    "repo": "PentHertz/LUKSbox",
+    "repo": "obdev/littlesnitch-linux",
     "branch": "main",
     "language": "Rust",
-    "description": "Store sensitive files in the cloud, or on shared media without trusting the host. LUKSbox is a Rust-based encrypted-container tool with passphrase, FIDO2 (YubiKey, Titan, Nitrokey, Windows Hello), TPM 2.0, and hybrid post-quantum (ML-KEM-768 / 1024) keyslots. Mounts as a real drive on Linux, macOS, and Windows."
+    "description": "Open Source components of Little Snitch for Linux"
   },
   {
-    "repo": "0xGF/boneyard",
+    "repo": "galpha-ai/trading-intent",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Auto generated skeleton loading framework"
-  },
-  {
-    "repo": "OpenYSMDev/OpenYSM",
-    "branch": "main",
-    "language": "Java",
-    "description": "A mod that modifies the vanilla player model"
-  },
-  {
-    "repo": "Saideens-Libraries/All-In-One-Runtime-Installer-V2",
-    "branch": "main",
-    "language": "Batchfile",
-    "description": "This installer uses official Microsoft runtime packages and automates the installation process in one click."
-  },
-  {
-    "repo": "go-resty/resty",
-    "branch": "master",
-    "language": "Go",
-    "description": "Simple HTTP, REST, and SSE client library for Go"
-  },
-  {
-    "repo": "graphql-rust/juniper",
-    "branch": "master",
     "language": "Rust",
-    "description": "GraphQL server library for Rust"
+    "description": ""
   },
   {
-    "repo": "sanzoI-tech/polymarket-kalshi-arbitrage-bot",
+    "repo": "cporter202/agentic-ai-apis",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers. Stop wasting weeks building infrastructure. Plug these in and ship your agent today."
+  },
+  {
+    "repo": "Zfinix/another",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A desktop app for mirroring and controlling Android devices over USB. Built with Tauri, React, and Rust."
+  },
+  {
+    "repo": "infraform/polymarket-copy-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, polymarket trading bot, polymarket bot, polymarket kalshi trading bot, kalshi, prediction-markets, arbitrage, typescript, clob"
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
   },
   {
-    "repo": "Joefix2010/Jenny-Mod-Minecraft-ALL-Versions",
+    "repo": "qiaoshouqing/drive-escape",
+    "branch": "main",
+    "language": "HTML",
+    "description": "周末自驾逃离计划 - 交互式驾车时间地图"
+  },
+  {
+    "repo": "danveloper/flash-moe",
+    "branch": "main",
+    "language": "Objective-C",
+    "description": "Running a big model on a small laptop"
+  },
+  {
+    "repo": "neroundimasamp64/Stabilized-Internet-Connection",
     "branch": "main",
     "language": "C++",
-    "description": "Jenny Mod Minecraft ALL Versions — complete collection of Jenny Mod for every Minecraft version from 1.8 to 1.21.5. Add a fully customizable interactive companion character with animations, outfits, and multiplayer support."
+    "description": "Full Version Accelerator with Lifetime Integration & High-Speed Unlocking."
+  },
+  {
+    "repo": "xoai/sage-wiki",
+    "branch": "main",
+    "language": "Go",
+    "description": "An LLM-compiled personal knowledge base.  Drop in your papers, articles, and notes. sage-wiki compiles them into a structured, interlinked wiki — with concepts extracted, cross-references discovered, and everything searchable."
+  },
+  {
+    "repo": "Ahmad-progr/claude-leaked-files",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Mirrored snapshot of Claude Code's source (exposed 2026-03-31) preserved for educational purposes, defensive security research, and software supply-chain analysis."
+  },
+  {
+    "repo": "griffinmartin/opencode-claude-auth",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OpenCode plugin that uses your existing Claude Code credentials — no separate login needed"
+  },
+  {
+    "repo": "ayush-that/jiang-clips",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
   }
 ]
