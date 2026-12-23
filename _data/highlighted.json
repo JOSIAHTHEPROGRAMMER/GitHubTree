@@ -1,8 +1,8 @@
 {
-  "repo": "yaojingang/AIChat",
-  "branch": "main",
+  "repo": "vharness/veriDSH",
+  "branch": "veriDSH",
   "language": "TypeScript",
-  "description": "AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验",
-  "stars": 244,
-  "forks": 53
+  "description": "Formally Verified DeepSeek Harness",
+  "stars": 246,
+  "forks": 1
 }

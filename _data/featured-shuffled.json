@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Rajaniraiyn/jzon-rs",
+    "repo": "dodo-reach/hermes-desktop",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A native Mac workspace for Hermes: real SSH, real terminal, real session data."
+  },
+  {
+    "repo": "sandersxiang/vectorworks-landmark-2026",
     "branch": "main",
     "language": "Rust",
-    "description": "Zero-copy JSON serialization with compile-time generated typed parsers"
+    "description": "Vectorworks Landmark 2026 for Windows 10/11. Drafts landscape plans, grading and planting designs with BIM tools, then produces 3D models and construction documents for site projects."
   },
   {
-    "repo": "foyzulkarim/claude-lens",
-    "branch": "main",
-    "language": "HTML",
-    "description": ""
-  },
-  {
-    "repo": "arkadyteam/tracktion-hyperion",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing."
-  },
-  {
-    "repo": "Paparusi/legal-ai-agent",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "LemoLev/tg-ws-proxy-ANDROID",
-    "branch": "main",
-    "language": "Python",
-    "description": "Flowseal/tg-ws-proxy на андроид (да и не только)"
-  },
-  {
-    "repo": "Anemll/flash-moe",
-    "branch": "m5-nax",
-    "language": "Objective-C",
-    "description": ""
-  },
-  {
-    "repo": "YuJunZhiXue/qwen2API",
-    "branch": "main",
-    "language": "Python",
-    "description": "A project converting the Qwen web page to an API."
-  },
-  {
-    "repo": "tvytlx/ai-agent-deep-dive",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI Agent 源码深度研究报告"
-  },
-  {
-    "repo": "ghostwright/phantom",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK."
-  },
-  {
-    "repo": "cnlimiter/codex-manager-v3",
+    "repo": "TheAlgorithms/Rust",
     "branch": "master",
+    "language": "Rust",
+    "description": "All Algorithms implemented in Rust"
+  },
+  {
+    "repo": "dbt-labs/dbt-core",
+    "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications."
   },
   {
-    "repo": "huggingface/hf-agents",
-    "branch": "main",
+    "repo": "zsh-users/zsh-syntax-highlighting",
+    "branch": "master",
     "language": "Shell",
-    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
+    "description": "Fish shell like syntax highlighting for Zsh."
   },
   {
-    "repo": "mduongvandinh/llm-wiki",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Hệ thống knowledge base cá nhân hoàn toàn tự động, vận hành bởi LLM. Dựa trên pattern LLM Wiki của Andrej Karpathy."
-  },
-  {
-    "repo": "obdev/littlesnitch-linux",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Open Source components of Little Snitch for Linux"
-  },
-  {
-    "repo": "galpha-ai/trading-intent",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "cporter202/agentic-ai-apis",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers. Stop wasting weeks building infrastructure. Plug these in and ship your agent today."
-  },
-  {
-    "repo": "Zfinix/another",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A desktop app for mirroring and controlling Android devices over USB. Built with Tauri, React, and Rust."
-  },
-  {
-    "repo": "infraform/polymarket-copy-trading-bot",
+    "repo": "yova03/kui-lang",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
+    "description": "KUI academic Markdown compiler with native PDF rendering."
   },
   {
-    "repo": "qiaoshouqing/drive-escape",
+    "repo": "pypa/packaging",
     "branch": "main",
-    "language": "HTML",
-    "description": "周末自驾逃离计划 - 交互式驾车时间地图"
+    "language": "Python",
+    "description": "Core utilities for Python packages"
   },
   {
-    "repo": "danveloper/flash-moe",
-    "branch": "main",
-    "language": "Objective-C",
-    "description": "Running a big model on a small laptop"
-  },
-  {
-    "repo": "neroundimasamp64/Stabilized-Internet-Connection",
+    "repo": "facebook/folly",
     "branch": "main",
     "language": "C++",
-    "description": "Full Version Accelerator with Lifetime Integration & High-Speed Unlocking."
+    "description": "An open-source C++ library developed and used at Facebook."
   },
   {
-    "repo": "xoai/sage-wiki",
+    "repo": "chroma-core/chroma",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Open-source search and retrieval database for AI applications."
+  },
+  {
+    "repo": "actionbook/ascent-research",
+    "branch": "main",
+    "language": "Rust",
+    "description": "research cli for agent"
+  },
+  {
+    "repo": "standardnotes/app",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help."
+  },
+  {
+    "repo": "deepseek-ai/DeepSeek-VL",
+    "branch": "main",
+    "language": "Python",
+    "description": "DeepSeek-VL: Towards Real-World Vision-Language Understanding"
+  },
+  {
+    "repo": "oven-sh/bun",
+    "branch": "main",
+    "language": "Zig",
+    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
+  },
+  {
+    "repo": "zolotukhin/zinc",
+    "branch": "main",
+    "language": "Zig",
+    "description": "Zig INferenCe Engine — LLM inference for AMD RDNA3/RDNA4 GPUs via Vulkan"
+  },
+  {
+    "repo": "zeromicro/go-zero",
+    "branch": "master",
+    "language": "Go",
+    "description": "A cloud-native Go microservices framework with cli tool for productivity."
+  },
+  {
+    "repo": "pallets/flask",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Python micro framework for building web applications."
+  },
+  {
+    "repo": "freeCodeCamp/freeCodeCamp",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+  },
+  {
+    "repo": "veyliss/ai-localbase",
     "branch": "main",
     "language": "Go",
-    "description": "An LLM-compiled personal knowledge base.  Drop in your papers, articles, and notes. sage-wiki compiles them into a structured, interlinked wiki — with concepts extracted, cross-references discovered, and everything searchable."
+    "description": "一个本地优先的AI知识库系统（RAG），用于把本地文档接入辅导搜索与大模型对话流程。"
   },
   {
-    "repo": "Ahmad-progr/claude-leaked-files",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Mirrored snapshot of Claude Code's source (exposed 2026-03-31) preserved for educational purposes, defensive security research, and software supply-chain analysis."
+    "repo": "goldbergyoni/nodebestpractices",
+    "branch": "master",
+    "language": "Dockerfile",
+    "description": ":white_check_mark:  The Node.js best practices list (July 2024)"
   },
   {
-    "repo": "griffinmartin/opencode-claude-auth",
+    "repo": "Vanquishervohonor25/Zapret-4.0",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenCode plugin that uses your existing Claude Code credentials — no separate login needed"
+    "language": "Python",
+    "description": "Обход блокировок YouTube, Discord, Telegram и других сервисов на уровне сети - без VPN, без сторонних серверов, без потери скорости."
   },
   {
-    "repo": "ayush-that/jiang-clips",
+    "repo": "sii-research/tau-0-wm",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Automated pipeline that converts long-form YouTube videos into viral-ready vertical clips"
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "jwasham/coding-interview-university",
+    "branch": "main",
+    "language": "Other",
+    "description": "A complete computer science study plan to become a software engineer."
+  },
+  {
+    "repo": "barrosyan/PINNeAPPle",
+    "branch": "main",
+    "language": "Python",
+    "description": "Pinneaple is an open-source Physics AI toolkit for Physics-Informed Neural Networks (PINNs), scientific ML, geometry processing, solvers, and reproducible training pipelines."
+  },
+  {
+    "repo": "vavallee/bindery",
+    "branch": "main",
+    "language": "Go",
+    "description": "Automated book download manager for Usenet. Monitor authors, search indexers, download via SABnzbd, and organize your library. The modern replacement for Readarr."
   }
 ]
