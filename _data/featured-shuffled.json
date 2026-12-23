@@ -1,146 +1,146 @@
 [
   {
-    "repo": "dodo-reach/hermes-desktop",
+    "repo": "Awaker-OTE/readingspace-mn",
     "branch": "main",
-    "language": "Swift",
-    "description": "A native Mac workspace for Hermes: real SSH, real terminal, real session data."
+    "language": "JavaScript",
+    "description": "Reading Space MN — a reading workflow plugin for MarginNote 4."
   },
   {
-    "repo": "sandersxiang/vectorworks-landmark-2026",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Vectorworks Landmark 2026 for Windows 10/11. Drafts landscape plans, grading and planting designs with BIM tools, then produces 3D models and construction documents for site projects."
-  },
-  {
-    "repo": "TheAlgorithms/Rust",
-    "branch": "master",
-    "language": "Rust",
-    "description": "All Algorithms implemented in Rust"
-  },
-  {
-    "repo": "dbt-labs/dbt-core",
+    "repo": "manuelschipper/nah",
     "branch": "main",
     "language": "Python",
-    "description": "dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications."
+    "description": "Context-aware safety guard for Claude Code. A permission system you control."
   },
   {
-    "repo": "zsh-users/zsh-syntax-highlighting",
-    "branch": "master",
-    "language": "Shell",
-    "description": "Fish shell like syntax highlighting for Zsh."
+    "repo": "vigorX777/product-design-system",
+    "branch": "main",
+    "language": "HTML",
+    "description": "面向产品经理的 AI 辅助产品设计工作框架，可 fork 定制的通用产品设计系统"
   },
   {
-    "repo": "yova03/kui-lang",
+    "repo": "dev-protocol/polymarket-kalshi-momentum-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "KUI academic Markdown compiler with native PDF rendering."
+    "description": "Updated version - A sophisticated automated trading bot that mirrors the positions of a target trader on Polymarket. The bot continuously monitors a specified wallet address and replicates their trading positions in real-time with customizable risk management parameters. polymarket trading bot that do polymarket trading like trading bot on polymark"
   },
   {
-    "repo": "pypa/packaging",
+    "repo": "google/ExoPlayer",
+    "branch": "release-v2",
+    "language": "Java",
+    "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
+  },
+  {
+    "repo": "shuyu-labs/BigBanana-AI-Director",
     "branch": "main",
-    "language": "Python",
-    "description": "Core utilities for Python packages"
+    "language": "TypeScript",
+    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
   },
   {
-    "repo": "facebook/folly",
+    "repo": "boto/boto",
+    "branch": "develop",
+    "language": "Python",
+    "description": "For the latest version of boto, see https://github.com/boto/boto3 -- Python interface to Amazon Web Services"
+  },
+  {
+    "repo": "yologdev/yoyo-evolve",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A coding agent that evolves itself. One commit per day."
+  },
+  {
+    "repo": "lencx/ChatGPT",
+    "branch": "main",
+    "language": "Rust",
+    "description": "🔮 ChatGPT Desktop Application (Mac, Windows and Linux)"
+  },
+  {
+    "repo": "ollama/ollama",
+    "branch": "main",
+    "language": "Go",
+    "description": "Get up and running with OpenAI GLM-4.7, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+  },
+  {
+    "repo": "deepmind/mujoco",
     "branch": "main",
     "language": "C++",
-    "description": "An open-source C++ library developed and used at Facebook."
+    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator."
   },
   {
-    "repo": "chroma-core/chroma",
+    "repo": "dypsilon/frontend-dev-bookmarks",
+    "branch": "master",
+    "language": "Other",
+    "description": "Manually curated collection of resources for frontend web developers."
+  },
+  {
+    "repo": "Galaxy-Dawn/claude-scholar",
+    "branch": "main",
+    "language": "TeX",
+    "description": "A comprehensive Claude Code configuration for data science, AI research, and academic writing. Streamline the complete research workflow—from idea to publication."
+  },
+  {
+    "repo": "bytedance/semi-design",
+    "branch": "main",
+    "language": "Other",
+    "description": "A modern, comprehensive, flexible design system and React UI library."
+  },
+  {
+    "repo": "goharbor/community",
+    "branch": "main",
+    "language": "Other",
+    "description": "Harbor community-related material"
+  },
+  {
+    "repo": "scipy/scipy",
+    "branch": "main",
+    "language": "Python",
+    "description": "SciPy library main repository"
+  },
+  {
+    "repo": "libressl/portable",
+    "branch": "master",
+    "language": "C",
+    "description": "LibreSSL Portable itself. This includes the build scaffold and compatibility layer that builds portable LibreSSL from the OpenBSD source code. Pull requests or patches sent to tech@openbsd.org are welcome."
+  },
+  {
+    "repo": "armadasvc/armada",
+    "branch": "master",
+    "language": "Python",
+    "description": "Kubernetes-native framework for bot and scraper orchestration"
+  },
+  {
+    "repo": "susanudgzf/Aave-Claw",
     "branch": "main",
     "language": "Rust",
-    "description": "Open-source search and retrieval database for AI applications."
-  },
-  {
-    "repo": "actionbook/ascent-research",
-    "branch": "main",
-    "language": "Rust",
-    "description": "research cli for agent"
-  },
-  {
-    "repo": "standardnotes/app",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Think fearlessly with end-to-end encrypted notes and files. For issues, visit https://standardnotes.com/forum or https://standardnotes.com/help."
-  },
-  {
-    "repo": "deepseek-ai/DeepSeek-VL",
-    "branch": "main",
-    "language": "Python",
-    "description": "DeepSeek-VL: Towards Real-World Vision-Language Understanding"
-  },
-  {
-    "repo": "oven-sh/bun",
-    "branch": "main",
-    "language": "Zig",
-    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
-  },
-  {
-    "repo": "zolotukhin/zinc",
-    "branch": "main",
-    "language": "Zig",
-    "description": "Zig INferenCe Engine — LLM inference for AMD RDNA3/RDNA4 GPUs via Vulkan"
-  },
-  {
-    "repo": "zeromicro/go-zero",
-    "branch": "master",
-    "language": "Go",
-    "description": "A cloud-native Go microservices framework with cli tool for productivity."
-  },
-  {
-    "repo": "pallets/flask",
-    "branch": "main",
-    "language": "Python",
-    "description": "The Python micro framework for building web applications."
-  },
-  {
-    "repo": "freeCodeCamp/freeCodeCamp",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
-  },
-  {
-    "repo": "veyliss/ai-localbase",
-    "branch": "main",
-    "language": "Go",
-    "description": "一个本地优先的AI知识库系统（RAG），用于把本地文档接入辅导搜索与大模型对话流程。"
-  },
-  {
-    "repo": "goldbergyoni/nodebestpractices",
-    "branch": "master",
-    "language": "Dockerfile",
-    "description": ":white_check_mark:  The Node.js best practices list (July 2024)"
-  },
-  {
-    "repo": "Vanquishervohonor25/Zapret-4.0",
-    "branch": "main",
-    "language": "Python",
-    "description": "Обход блокировок YouTube, Discord, Telegram и других сервисов на уровне сети - без VPN, без сторонних серверов, без потери скорости."
-  },
-  {
-    "repo": "sii-research/tau-0-wm",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "jwasham/coding-interview-university",
-    "branch": "main",
-    "language": "Other",
-    "description": "A complete computer science study plan to become a software engineer."
+    "repo": "AdguardTeam/AdGuardHome",
+    "branch": "master",
+    "language": "Go",
+    "description": "Network-wide ads & trackers blocking DNS server"
   },
   {
-    "repo": "barrosyan/PINNeAPPle",
+    "repo": "BuilderIO/qwik",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Instant-loading web apps, without effort"
+  },
+  {
+    "repo": "graphprotocol/graph-node",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL"
+  },
+  {
+    "repo": "vercel/geist-font",
     "branch": "main",
     "language": "Python",
-    "description": "Pinneaple is an open-source Physics AI toolkit for Physics-Informed Neural Networks (PINNs), scientific ML, geometry processing, solvers, and reproducible training pipelines."
+    "description": "Geist is a typeface developed by Vercel."
   },
   {
-    "repo": "vavallee/bindery",
+    "repo": "wenqingyu/ralphy-openspec",
     "branch": "main",
-    "language": "Go",
-    "description": "Automated book download manager for Usenet. Monitor authors, search indexers, download via SABnzbd, and organize your library. The modern replacement for Readarr."
+    "language": "TypeScript",
+    "description": "Ralph loop + OpenSpec integration for Cursor, OpenCode and ClaudeCode heavy lifting."
   }
 ]
