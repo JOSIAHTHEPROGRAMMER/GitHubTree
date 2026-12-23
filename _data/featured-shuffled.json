@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Awaker-OTE/readingspace-mn",
+    "repo": "sdyckjq-lab/llm-wiki-skill",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Reading Space MN — a reading workflow plugin for MarginNote 4."
+    "language": "Shell",
+    "description": "基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台！"
   },
   {
-    "repo": "manuelschipper/nah",
+    "repo": "Trooped/QuickBars",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "The Official QuickBars for Home Assistant Repository"
+  },
+  {
+    "repo": "zephyr4123/snug",
+    "branch": "main",
+    "language": "Swift",
+    "description": "为 UU远程 打造的 Mac 移动端工作区：独立竖屏、窗口自适应铺满、字号随屏放大、触控遵循 iOS 交互习惯，让 Mac 在手机上拥有原生级的操作体验。A native-grade iPhone workspace for controlling your Mac over UU Remote."
+  },
+  {
+    "repo": "UniRound-Tec/Aurogen",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Aurogen🍊: The Multi-Agent Evolution of OpenClaw."
+  },
+  {
+    "repo": "kamranahmedse/claude-statusline",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Minimal Claude Code statusline setup I personally use"
+  },
+  {
+    "repo": "slackhq/nebula",
+    "branch": "master",
+    "language": "Go",
+    "description": "A scalable overlay networking tool with a focus on performance, simplicity and security"
+  },
+  {
+    "repo": "jazzband/django-debug-toolbar",
     "branch": "main",
     "language": "Python",
-    "description": "Context-aware safety guard for Claude Code. A permission system you control."
+    "description": "A configurable set of panels that display various debug information about the current request/response."
   },
   {
-    "repo": "vigorX777/product-design-system",
+    "repo": "hallucinogen/agent-viewer",
     "branch": "main",
     "language": "HTML",
-    "description": "面向产品经理的 AI 辅助产品设计工作框架，可 fork 定制的通用产品设计系统"
+    "description": "Kanban board for managing Claude Code agents in tmux"
   },
   {
-    "repo": "dev-protocol/polymarket-kalshi-momentum-trading-bot",
+    "repo": "apache/iceberg",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Updated version - A sophisticated automated trading bot that mirrors the positions of a target trader on Polymarket. The bot continuously monitors a specified wallet address and replicates their trading positions in real-time with customizable risk management parameters. polymarket trading bot that do polymarket trading like trading bot on polymark"
-  },
-  {
-    "repo": "google/ExoPlayer",
-    "branch": "release-v2",
     "language": "Java",
-    "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
+    "description": "Apache Iceberg"
   },
   {
-    "repo": "shuyu-labs/BigBanana-AI-Director",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
-  },
-  {
-    "repo": "boto/boto",
-    "branch": "develop",
-    "language": "Python",
-    "description": "For the latest version of boto, see https://github.com/boto/boto3 -- Python interface to Amazon Web Services"
-  },
-  {
-    "repo": "yologdev/yoyo-evolve",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A coding agent that evolves itself. One commit per day."
-  },
-  {
-    "repo": "lencx/ChatGPT",
-    "branch": "main",
-    "language": "Rust",
-    "description": "🔮 ChatGPT Desktop Application (Mac, Windows and Linux)"
-  },
-  {
-    "repo": "ollama/ollama",
-    "branch": "main",
-    "language": "Go",
-    "description": "Get up and running with OpenAI GLM-4.7, DeepSeek, gpt-oss, Qwen, Gemma and other models."
-  },
-  {
-    "repo": "deepmind/mujoco",
-    "branch": "main",
-    "language": "C++",
-    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator."
-  },
-  {
-    "repo": "dypsilon/frontend-dev-bookmarks",
-    "branch": "master",
-    "language": "Other",
-    "description": "Manually curated collection of resources for frontend web developers."
-  },
-  {
-    "repo": "Galaxy-Dawn/claude-scholar",
-    "branch": "main",
-    "language": "TeX",
-    "description": "A comprehensive Claude Code configuration for data science, AI research, and academic writing. Streamline the complete research workflow—from idea to publication."
-  },
-  {
-    "repo": "bytedance/semi-design",
-    "branch": "main",
-    "language": "Other",
-    "description": "A modern, comprehensive, flexible design system and React UI library."
-  },
-  {
-    "repo": "goharbor/community",
-    "branch": "main",
-    "language": "Other",
-    "description": "Harbor community-related material"
-  },
-  {
-    "repo": "scipy/scipy",
-    "branch": "main",
-    "language": "Python",
-    "description": "SciPy library main repository"
-  },
-  {
-    "repo": "libressl/portable",
-    "branch": "master",
-    "language": "C",
-    "description": "LibreSSL Portable itself. This includes the build scaffold and compatibility layer that builds portable LibreSSL from the OpenBSD source code. Pull requests or patches sent to tech@openbsd.org are welcome."
-  },
-  {
-    "repo": "armadasvc/armada",
-    "branch": "master",
-    "language": "Python",
-    "description": "Kubernetes-native framework for bot and scraper orchestration"
-  },
-  {
-    "repo": "susanudgzf/Aave-Claw",
+    "repo": "lux-db/lux",
     "branch": "main",
     "language": "Rust",
     "description": ""
   },
   {
-    "repo": "AdguardTeam/AdGuardHome",
-    "branch": "master",
-    "language": "Go",
-    "description": "Network-wide ads & trackers blocking DNS server"
-  },
-  {
-    "repo": "BuilderIO/qwik",
+    "repo": "Zcy233035/rl-explainer",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Instant-loading web apps, without effort"
+    "language": "Svelte",
+    "description": "rl-explainer"
   },
   {
-    "repo": "graphprotocol/graph-node",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Graph Node indexes data from blockchains such as Ethereum and serves it over GraphQL"
+    "repo": "symfony/symfony",
+    "branch": "7.1",
+    "language": "PHP",
+    "description": "The Symfony PHP framework"
   },
   {
-    "repo": "vercel/geist-font",
+    "repo": "BruceLanLan/bruceblue-ghostty-config",
+    "branch": "main",
+    "language": "Makefile",
+    "description": "我的Ghostty终极配置 - Claude最佳伴侣（零报错版）"
+  },
+  {
+    "repo": "great-expectations/great_expectations",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Always know what to expect from your data."
+  },
+  {
+    "repo": "pretyflaco/meetscribe",
     "branch": "main",
     "language": "Python",
-    "description": "Geist is a typeface developed by Vercel."
+    "description": "Fully local meeting transcription with speaker diarization, AI summaries, and PDF output"
   },
   {
-    "repo": "wenqingyu/ralphy-openspec",
+    "repo": "bbylw/clawdbot-cn",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Ralph loop + OpenSpec integration for Cursor, OpenCode and ClaudeCode heavy lifting."
+    "language": "HTML",
+    "description": "Clawdbot 是一个运行在您自己设备上的个人 AI 助手"
+  },
+  {
+    "repo": "CocoaPods/CocoaPods",
+    "branch": "master",
+    "language": "Ruby",
+    "description": "The Cocoa Dependency Manager."
+  },
+  {
+    "repo": "wsargent/docker-cheat-sheet",
+    "branch": "master",
+    "language": "Other",
+    "description": "Docker Cheat Sheet"
+  },
+  {
+    "repo": "JudyaiLab/ai-night-shift",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Multi-agent autonomous framework — let your AI work while you sleep 🌙"
+  },
+  {
+    "repo": "PrefectHQ/prefect",
+    "branch": "main",
+    "language": "Python",
+    "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python."
+  },
+  {
+    "repo": "leonardomso/33-js-concepts",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "📜 33 JavaScript concepts every developer should know."
+  },
+  {
+    "repo": "marilyn4120shaz3/KiteAI",
+    "branch": "main",
+    "language": "Python",
+    "description": "Automated multi-account farming tool for Kite AI decentralized payment network with faucet claims, token staking, DEX swaps, daily quiz completion, cross-chain bridging, proxy rotation, and configurable task scheduling"
+  },
+  {
+    "repo": "dazzyddos/ClickOnceBlobber",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "mimurchison/claude-chief-of-staff",
+    "branch": "main",
+    "language": "Shell",
+    "description": "AI Chief of Staff — Your personal AI operating system built on Claude Code"
   }
 ]

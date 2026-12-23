@@ -1,8 +1,8 @@
 {
-  "repo": "GloriousEggroll/openbnet",
+  "repo": "Destroyerterbarn/PClabs",
   "branch": "main",
-  "language": "Rust",
-  "description": "Open source battle.net client for Linux. Not affiliated with Blizzard Ent.",
-  "stars": 241,
-  "forks": 15
+  "language": "Perl",
+  "description": "A featured project on GitHubTree.",
+  "stars": 168,
+  "forks": 0
 }
