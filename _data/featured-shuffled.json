@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Saxenamadhav72/asana-desktop-advanced",
+    "repo": "atomsprout/vphone-windows",
     "branch": "main",
-    "language": "Rust",
-    "description": "Asana Desktop Advanced for Windows 10/11. Organizes team projects, assigns tasks and tracks deadlines across boards and timelines, giving you a dedicated desktop workspace for planning work and monitoring progress without a browser tab."
+    "language": "PowerShell",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
   },
   {
-    "repo": "frank890417/taiwan-md",
-    "branch": "main",
-    "language": "Astro",
-    "description": "🇹🇼 讓全世界完整認識台灣 | An open-source, AI-friendly knowledge base about Taiwan"
-  },
-  {
-    "repo": "great-expectations/great_expectations",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Always know what to expect from your data."
-  },
-  {
-    "repo": "ReactiveX/RxAndroid",
-    "branch": "3.x",
-    "language": "Java",
-    "description": "RxJava bindings for Android"
-  },
-  {
-    "repo": "ZeroZ-lab/cc-design",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "High-fidelity HTML design and prototype guidance skill for AI agents"
-  },
-  {
-    "repo": "grpc-ecosystem/grpc-gateway",
-    "branch": "master",
-    "language": "Go",
-    "description": "gRPC to JSON proxy generator following the gRPC HTTP spec"
-  },
-  {
-    "repo": "KeploreAI-Lab/MindAct",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI Agent + Specific Knowledge = A true Autonomous AI"
-  },
-  {
-    "repo": "Textualize/rich",
-    "branch": "master",
-    "language": "Python",
-    "description": "Rich is a Python library for rich text and beautiful formatting in the terminal."
-  },
-  {
-    "repo": "metallb/metallb",
-    "branch": "main",
-    "language": "Go",
-    "description": "A network load-balancer implementation for Kubernetes using standard routing protocols"
-  },
-  {
-    "repo": "thebriangao/pebble",
-    "branch": "main",
-    "language": "Swift",
-    "description": "The open-source alternative to Minecraft: Java Edition, a complete block-survival game in ~45,000 lines of Swift + Metal. Zero dependencies, fully deterministic, singleplayer for now. Not affiliated with Mojang or Microsoft. We lowkey need y'all to submit bug reports cuz there are so many 😭"
-  },
-  {
-    "repo": "CleverCloud/mdr",
-    "branch": "main",
-    "language": "Rust",
-    "description": "a very light rust based markdown reader with support of mermaid (web, native, TUI). vibe coded"
-  },
-  {
-    "repo": "celery/kombu",
-    "branch": "main",
-    "language": "Python",
-    "description": "Messaging library for Python."
-  },
-  {
-    "repo": "apache/camel",
-    "branch": "main",
-    "language": "Java",
-    "description": "Apache Camel is an open source integration framework that empowers you to quickly and easily integrate various systems consuming or producing data."
-  },
-  {
-    "repo": "elder-plinius/GLOSSOPETRAE",
+    "repo": "userland-run/nano",
     "branch": "main",
     "language": "JavaScript",
-    "description": "LINGUISTIC ENGINE FOR AI"
+    "description": "nano — Run real Node.js and other statically linked Linux binaries directly in the browser via a tiny RISC-V user-mode Linux interpreter compiled to WebAssembly. No containers. No servers. Pure client-side execution."
   },
   {
-    "repo": "openfaas/faas",
+    "repo": "NyxTides/SimpleAuthFlow",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A streamlined Chrome extension for the ChatGPT OAuth flow"
+  },
+  {
+    "repo": "fastai/fastbook",
     "branch": "master",
-    "language": "Go",
-    "description": "OpenFaaS - Serverless Functions Made Simple"
+    "language": "Jupyter Notebook",
+    "description": "The fastai book, published as Jupyter Notebooks"
   },
   {
-    "repo": "GordenSun/GordenSuperPPTSkills",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI PPT赛道终结者，史上最最最强 PPT Skill！！！  使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件。"
-  },
-  {
-    "repo": "terausss/polymarket-copy-trading-bot",
-    "branch": "main",
-    "language": "Python",
-    "description": "polymarket bot polymarket bot polymarket bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot polymarket trading bot polymarket copy trading bot"
-  },
-  {
-    "repo": "prometheus/client_python",
-    "branch": "master",
-    "language": "Python",
-    "description": "Prometheus instrumentation library for Python applications"
-  },
-  {
-    "repo": "uqogihujomuwhiff/sora2-watermark-cleaner-pro",
-    "branch": "main",
-    "language": "Python",
-    "description": "sora2 watermark cleaner pro"
-  },
-  {
-    "repo": "phlx0/drift",
-    "branch": "main",
-    "language": "Go",
-    "description": "Terminal screensaver that activates when you're idle — constellations, rain, particles & braille   waves. Press any key to resume."
-  },
-  {
-    "repo": "jd-opensource/JoyAI-Echo",
-    "branch": "main",
-    "language": "Python",
-    "description": "JoyAI-Echo: Pushing the Frontier of Long Audio-Visual Generation"
-  },
-  {
-    "repo": "zai-org/GLM-OCR",
-    "branch": "main",
-    "language": "Python",
-    "description": "GLM-OCR: Accurate ×  Fast × Comprehensive"
-  },
-  {
-    "repo": "arinltte/latte",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Just Download Anything."
-  },
-  {
-    "repo": "junaid-mahmood/nlsh",
+    "repo": "rit3zh/expo-motion-tabs",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Turn natural language to terminal commands"
+    "description": "⚡️ Smooth motion tabs for Expo Router"
+  },
+  {
+    "repo": "deltabarbershopofficial-cloud/DBD-AutoGrind-Trainer-2026-Mega",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Mega edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "apache/maven",
+    "branch": "master",
+    "language": "Java",
+    "description": "Apache Maven core"
+  },
+  {
+    "repo": "hoaibaone/OP-Auto-Clicker",
+    "branch": "main",
+    "language": "C#",
+    "description": "OP Auto Clicker download automatic mouse clicker automation utility gaming Roblox Minecraft Cookie Clicker fast clicking intervals hotkeys macro mouse button record playback free open source portable PC mobile script trigger settings single double triple."
+  },
+  {
+    "repo": "danielmiessler/fabric",
+    "branch": "main",
+    "language": "Go",
+    "description": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere."
+  },
+  {
+    "repo": "ferdinandobons/brand-docs",
+    "branch": "main",
+    "language": "Python",
+    "description": "BrandDocs is a set of agent skills that learn your existing Word, PowerPoint and Excel templates and generate new on-brand documents from them. Unlike generic AI document generators, it preserves brand, structure, styles and formulas by construction. Built for Claude Code, Codex and compatible AI agents."
+  },
+  {
+    "repo": "OpenSquilla/opensquilla",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density"
+  },
+  {
+    "repo": "docker/awesome-compose",
+    "branch": "master",
+    "language": "HTML",
+    "description": "Awesome Docker Compose samples"
+  },
+  {
+    "repo": "paramiko/paramiko",
+    "branch": "main",
+    "language": "Python",
+    "description": "The leading native Python SSHv2 protocol library."
+  },
+  {
+    "repo": "ComposioHQ/secure-openclaw",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "A personal 24x7 AI assistant like OpenClaw that runs on your messaging platforms. Send a message on WhatsApp, Telegram, Signal, or iMessage and get responses from Claude with full tool access, persistent memory, scheduled reminders, and integrations with 500+ apps."
+  },
+  {
+    "repo": "ziplab/TriSplat",
+    "branch": "main",
+    "language": "Python",
+    "description": "TriSplat: Simulation-Ready Feed-Forward 3D Scene Reconstruction"
+  },
+  {
+    "repo": "FerroxLabs/wayland",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Wayland - The AI Agent That Perceives. Reasons. Acts. Evolves."
+  },
+  {
+    "repo": "appwrite/appwrite",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Appwrite® - complete cloud infrastructure for your web, mobile and AI apps. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime and more"
+  },
+  {
+    "repo": "qiayue/Twitter-Trend-Radar",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Twitter Trend Radar"
+  },
+  {
+    "repo": "levy-street/world-of-claudecraft",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "makerdao/dss",
+    "branch": "master",
+    "language": "Solidity",
+    "description": "Dai Stablecoin System"
+  },
+  {
+    "repo": "signalapp/Signal-Desktop",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A private messenger for Windows, macOS, and Linux."
+  },
+  {
+    "repo": "win4r/codebase-memory-mcp-pro",
+    "branch": "main",
+    "language": "C",
+    "description": "Community fork of DeusData/codebase-memory-mcp (MIT) — incremental-reindex CALLS-edge fix + 9 integrated upstream PRs. Pure-C code knowledge-graph MCP server."
+  },
+  {
+    "repo": "XFaltixX/DBD-AutoGrind-Trainer-2026-Extreme",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Extreme edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "odinsalazar964150/Gemini-Pro-Desktop-2026",
+    "branch": "main",
+    "language": "C#",
+    "description": "A free, locally runnable desktop application powered by Gemini Pro for enhanced productivity."
   }
 ]
