@@ -1,146 +1,146 @@
 [
   {
-    "repo": "sdyckjq-lab/llm-wiki-skill",
-    "branch": "main",
-    "language": "Shell",
-    "description": "基于 Karpathy llm-wiki 方法论的个人知识库构建 Skill，支持多平台！"
-  },
-  {
-    "repo": "Trooped/QuickBars",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "The Official QuickBars for Home Assistant Repository"
-  },
-  {
-    "repo": "zephyr4123/snug",
-    "branch": "main",
-    "language": "Swift",
-    "description": "为 UU远程 打造的 Mac 移动端工作区：独立竖屏、窗口自适应铺满、字号随屏放大、触控遵循 iOS 交互习惯，让 Mac 在手机上拥有原生级的操作体验。A native-grade iPhone workspace for controlling your Mac over UU Remote."
-  },
-  {
-    "repo": "UniRound-Tec/Aurogen",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Aurogen🍊: The Multi-Agent Evolution of OpenClaw."
-  },
-  {
-    "repo": "kamranahmedse/claude-statusline",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Minimal Claude Code statusline setup I personally use"
-  },
-  {
-    "repo": "slackhq/nebula",
-    "branch": "master",
-    "language": "Go",
-    "description": "A scalable overlay networking tool with a focus on performance, simplicity and security"
-  },
-  {
-    "repo": "jazzband/django-debug-toolbar",
-    "branch": "main",
-    "language": "Python",
-    "description": "A configurable set of panels that display various debug information about the current request/response."
-  },
-  {
-    "repo": "hallucinogen/agent-viewer",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Kanban board for managing Claude Code agents in tmux"
-  },
-  {
-    "repo": "apache/iceberg",
-    "branch": "main",
-    "language": "Java",
-    "description": "Apache Iceberg"
-  },
-  {
-    "repo": "lux-db/lux",
+    "repo": "Codjua59/vmix-hd",
     "branch": "main",
     "language": "Rust",
-    "description": ""
+    "description": "Vmix HD is a live production and streaming suite for Windows, built for multi-camera switching with real-time video mixing and built-in recording."
   },
   {
-    "repo": "Zcy233035/rl-explainer",
-    "branch": "main",
-    "language": "Svelte",
-    "description": "rl-explainer"
-  },
-  {
-    "repo": "symfony/symfony",
-    "branch": "7.1",
-    "language": "PHP",
-    "description": "The Symfony PHP framework"
-  },
-  {
-    "repo": "BruceLanLan/bruceblue-ghostty-config",
-    "branch": "main",
-    "language": "Makefile",
-    "description": "我的Ghostty终极配置 - Claude最佳伴侣（零报错版）"
-  },
-  {
-    "repo": "great-expectations/great_expectations",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Always know what to expect from your data."
-  },
-  {
-    "repo": "pretyflaco/meetscribe",
-    "branch": "main",
-    "language": "Python",
-    "description": "Fully local meeting transcription with speaker diarization, AI summaries, and PDF output"
-  },
-  {
-    "repo": "bbylw/clawdbot-cn",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Clawdbot 是一个运行在您自己设备上的个人 AI 助手"
-  },
-  {
-    "repo": "CocoaPods/CocoaPods",
+    "repo": "SteveTheKiller/KillerPDF",
     "branch": "master",
-    "language": "Ruby",
-    "description": "The Cocoa Dependency Manager."
+    "language": "C#",
+    "description": "Portable PDF editor for Windows. GPLv3. No installer, no account, no subscription, no telemetry."
   },
   {
-    "repo": "wsargent/docker-cheat-sheet",
-    "branch": "master",
-    "language": "Other",
-    "description": "Docker Cheat Sheet"
-  },
-  {
-    "repo": "JudyaiLab/ai-night-shift",
+    "repo": "behzadea12/Paqet-Tunnel-Manager",
     "branch": "main",
     "language": "Shell",
-    "description": "Multi-agent autonomous framework — let your AI work while you sleep 🌙"
+    "description": "Management script for paqet: raw socket KCP-based tunnel for firewall/DPI bypass. Supports kharej server and Iran client configurations."
   },
   {
-    "repo": "PrefectHQ/prefect",
+    "repo": "diepvantien/Tiktok-Pro-Tools",
     "branch": "main",
-    "language": "Python",
-    "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python."
-  },
-  {
-    "repo": "leonardomso/33-js-concepts",
-    "branch": "master",
     "language": "JavaScript",
-    "description": "📜 33 JavaScript concepts every developer should know."
-  },
-  {
-    "repo": "marilyn4120shaz3/KiteAI",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automated multi-account farming tool for Kite AI decentralized payment network with faucet claims, token staking, DEX swaps, daily quiz completion, cross-chain bridging, proxy rotation, and configurable task scheduling"
-  },
-  {
-    "repo": "dazzyddos/ClickOnceBlobber",
-    "branch": "main",
-    "language": "Python",
     "description": ""
   },
   {
-    "repo": "mimurchison/claude-chief-of-staff",
+    "repo": "Railly/agentfiles",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Discover, organize, and edit AI coding agent skills across Claude Code, Cursor, Codex, Windsurf, and more, from inside Obsidian."
+  },
+  {
+    "repo": "firebase/firebase-android-sdk",
+    "branch": "master",
+    "language": "Java",
+    "description": "Firebase Android SDK"
+  },
+  {
+    "repo": "microsoft/LlamaSharp",
+    "branch": "main",
+    "language": "Other",
+    "description": ".NET library for Llama model inference."
+  },
+  {
+    "repo": "derailed/k9s",
+    "branch": "master",
+    "language": "Go",
+    "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!"
+  },
+  {
+    "repo": "WaveStoryCourtyard/DiscordFix",
+    "branch": "main",
+    "language": "Batchfile",
+    "description": "РАБОЧИЙ ДИСКОРД ФИКС (29.05.2026)"
+  },
+  {
+    "repo": "JUk1-GH/gpt-promo-scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "ChatGPT Team(Business) 促销码自动扫描工具 — 批量发现/验证/价格收集，支持 17 国 34 个码，最高折扣 71% | ChatGPT Business promo code scanner — batch discovery, validation, price collection, 34 codes across 17 countries, up to 71% off"
+  },
+  {
+    "repo": "tor-browsers/tor-browser",
+    "branch": "main",
+    "language": "C#",
+    "description": "tor browser download official onion dark web privacy security anonymous vpn unblock windows 11 android apk latest version 2026 free setup guide fix"
+  },
+  {
+    "repo": "Kianmhz/GooseRelayVPN",
+    "branch": "main",
+    "language": "Go",
+    "description": "Socks5 VPN that tunnels raw TCP through Google Apps Script to your VPS exit server (AES‑256‑GCM, domain‑fronted)."
+  },
+  {
+    "repo": "johnbean393/KeyType",
+    "branch": "main",
+    "language": "Swift",
+    "description": "An open-source Cotypist with macOS system wide AI autocomplete"
+  },
+  {
+    "repo": "obsproject/obs-studio",
+    "branch": "master",
+    "language": "C",
+    "description": "OBS Studio - Free and open source software for live streaming and screen recording"
+  },
+  {
+    "repo": "zhu1090093659/spec_driven_develop",
     "branch": "main",
     "language": "Shell",
-    "description": "AI Chief of Staff — Your personal AI operating system built on Claude Code"
+    "description": "Cross-platform AI agent skill for spec-driven development: analyze codebases, decompose large  transformations, and track long-running work."
+  },
+  {
+    "repo": "Rohim616/DBD-AutoGrind-Trainer-2026-Max",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Max edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "DenisSergeevitch/pole-chudes-2",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Поле Чудес 2 (1993) — faithful TypeScript browser port of the DOS classic. Zero binaries: sprites are editable WebP, every asset rebuilds the original byte-for-byte."
+  },
+  {
+    "repo": "pytorch/xla",
+    "branch": "master",
+    "language": "C++",
+    "description": "Enabling PyTorch on XLA Devices (e.g. Google TPU)"
+  },
+  {
+    "repo": "rstagit/rstaspoof",
+    "branch": "main",
+    "language": "Go",
+    "description": "ابزار دور زدن DPI با جعل SNI — پشتیبانی از Termux/Android/Linux"
+  },
+  {
+    "repo": "facebook/docusaurus",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Easy to maintain open source documentation websites."
+  },
+  {
+    "repo": "vuejs/vue",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core"
+  },
+  {
+    "repo": "ParthJadhav/ios-marketing-capture",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Automate Multi-Locale asset creation for your iOS app."
+  },
+  {
+    "repo": "yaojingang/yao-open-prompts",
+    "branch": "main",
+    "language": "Python",
+    "description": "Yao Open Prompts：中文 AI 提示词库，覆盖工作、学习、内容、营销和生活场景"
+  },
+  {
+    "repo": "jaegertracing/jaeger",
+    "branch": "main",
+    "language": "Go",
+    "description": "CNCF Jaeger, a Distributed Tracing Platform"
   }
 ]
