@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Tencent-Hunyuan/Hy-MT2",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "hoangnd24/docker-android-emulator-cluster",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Android Container with noVNC & Video Recording 2026"
-  },
-  {
-    "repo": "Spielewoy/autoprompt-skill",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks."
-  },
-  {
-    "repo": "ResistanceTo/MiniWatts",
+    "repo": "typeorm/typeorm",
     "branch": "master",
-    "language": "Swift",
-    "description": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake."
-  },
-  {
-    "repo": "NanmiCoder/dsh-agent-teams",
-    "branch": "main",
     "language": "TypeScript",
-    "description": "AgentTeams plugin for DeepSeek Harness"
+    "description": "ORM for TypeScript and JavaScript. Supports MySQL, PostgreSQL, MariaDB, SQLite, MS SQL Server, Oracle, SAP Hana, WebSQL databases. Works in NodeJS, Browser, Ionic, Cordova and Electron platforms."
   },
   {
-    "repo": "matheusmongarde/zapflow",
+    "repo": "IRNova/NovaRadar",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
+    "language": "Go",
+    "description": "Nova Radar is a desktop IP scanner built with Go + React. It scans Cloudflare IP ranges from multiple selectable sources, performs real two-phase verification (TCP + TLS handshake), and outputs working IPs sorted by latency. Built by Nova Proxy Group."
   },
   {
-    "repo": "Speedstu/CUDA-for-AMD-Windows",
+    "repo": "LichAmnesia/lich-skills",
     "branch": "main",
-    "language": "PowerShell",
-    "description": "Run CUDA-targeted Windows applications on AMD GPUs with ZLUDA + ROCm/HIP."
-  },
-  {
-    "repo": "bkingfilm/lapian-notes",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "拉片笔记:把电影变成 AI 辅助的拉片笔记 - 本地抽帧/剧情泳道时间轴/结构树/情绪曲线/段落深拆"
-  },
-  {
-    "repo": "Ariescar/anyCreature",
-    "branch": "main",
-    "language": "JavaScript",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "vishalGitthub/cli-llm-mesh",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Top 5 AI Models CLI Chat 2026 – Minimal & Fast"
-  },
-  {
-    "repo": "JokiTsien/App_Store_Play_Store_Review_Bot",
+    "repo": "lightorigins/LightNav-0",
     "branch": "main",
     "language": "Python",
-    "description": "Auto-post reviews and ratings for apps on Google Play and Apple App Store. Boost app rankings and credibility."
+    "description": ""
   },
   {
-    "repo": "Ahtasham-ul-haq/Hades_II_Trainer_X",
+    "repo": "knowsuchagency/mcp2cli",
     "branch": "main",
     "language": "Python",
-    "description": "God mode, unlimited resources, and one-hit kill for Hades II. Take zero damage, infinite health and mana, one-shot all enemies. Escape the Underworld effortlessly."
+    "description": "Turn any MCP server or OpenAPI spec into a CLI — at runtime, with zero codegen"
   },
   {
-    "repo": "inspatio/querysplat",
+    "repo": "lorryjovens-hub/claude-code-rust",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🚀 Rust 全量重构的 Claude Code - 性能提升 2.5x，体积减少 97% | High-performance Rust implementation of Claude Code with 2.5x faster startup and 97% smaller binary"
+  },
+  {
+    "repo": "armadasvc/armada",
+    "branch": "master",
+    "language": "Python",
+    "description": "Kubernetes-native framework for bot and scraper orchestration"
+  },
+  {
+    "repo": "lqs/retrotick",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "💾 Run classic Windows & DOS executables in the browser — an x86 emulator + Win32/Win16/DOS API layer built from scratch in TypeScript"
+  },
+  {
+    "repo": "nexu-io/open-design",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🎨 Local-first open replica of Anthropic's Claude Design. ⚡ 19 Skills · ✨ 71 brand-grade Design Systems · 🖼️ sandboxed preview · 📦 HTML/PDF/PPTX export. 🤖 Runs on Claude Code / Codex / Cursor / Gemini CLI / OpenCode / Qwen."
+  },
+  {
+    "repo": "webpack-contrib/css-loader",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "CSS Loader"
+  },
+  {
+    "repo": "SahilH4ck4you/iOS-SSL-pinning-bypass-without-jalibreak",
+    "branch": "main",
+    "language": "Shell",
+    "description": "SSL pinning bypass setup for iOS (No Jailbreak) using OpenVPN + iptables traffic redirection to proxy (Burp Suite / mitmproxy)"
+  },
+  {
+    "repo": "tgies/klattsch",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "primitive parallel-formant speech synth in the browser"
+  },
+  {
+    "repo": "zubair-trabzada/ai-legal-claude",
     "branch": "main",
     "language": "Python",
-    "description": "repo for QuerySplat"
+    "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community"
   },
   {
-    "repo": "zunmax/osnm-z",
+    "repo": "RocketChat/Rocket.Chat",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "The Secure CommsOS™ for mission-critical operations"
+  },
+  {
+    "repo": "crafter-station/petdex",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Public gallery of animated Codex pets"
+  },
+  {
+    "repo": "h5bp/html5-boilerplate",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites."
+  },
+  {
+    "repo": "unclebob/swarm-forge",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A simple tool for coordinating several AI agents."
+  },
+  {
+    "repo": "spool-lab/spool",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The missing search engine for your own data."
+  },
+  {
+    "repo": "WecomTeam/wecom-cli",
     "branch": "main",
     "language": "Rust",
-    "description": "OpenSea NFT Minter by Zun : a single as well as multi-wallet Rust CLI for minting NFTs on Opensea"
+    "description": "企业微信开放平台命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信"
   },
   {
-    "repo": "kajisho5/ffmpeg-skill",
+    "repo": "LimHyungTae/Awesome-PhD-CV",
+    "branch": "main",
+    "language": "TeX",
+    "description": "Curated academic CV templates and guidelines for PhD students, researchers, and faculty job applicants."
+  },
+  {
+    "repo": "scipy/scipy",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "SciPy library main repository"
   },
   {
-    "repo": "amywork777/lipflow",
-    "branch": "main",
-    "language": "Python",
-    "description": "Wispr Flow for your lips: hold a key, silently mouth words, and they're typed at your cursor. Runs locally on your Mac."
-  },
-  {
-    "repo": "HUANGCHIHHUNGLeo/claude-real-video",
-    "branch": "master",
-    "language": "Python",
-    "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
-  },
-  {
-    "repo": "bryllim/workout-guide",
+    "repo": "Lissy93/awesome-privacy",
     "branch": "main",
     "language": "Astro",
-    "description": "302 open exercise illustrations and a framework-neutral npm package by Bryl Lim"
+    "description": "🦄  A curated list of privacy & security-focused software and services"
   },
   {
-    "repo": "larashero3-dotcom/lieflat-less-ai-tone",
-    "branch": "main",
-    "language": "Python",
-    "description": "一个基于 283 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 2.83-million-character corpus study"
-  },
-  {
-    "repo": "leonickson1/Swiftlet",
+    "repo": "edwardsanchez/MotionEyes",
     "branch": "main",
     "language": "Swift",
     "description": ""
   },
   {
-    "repo": "AuvroIslam/Nongor",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "Offline crisis companion for Bangladesh floods. Signed phone-to-phone SOS, flood-avoiding shelter routing, first aid and emergency translation for six languages Google Translate doesn't carry — no internet, no server, no account. Gemma 4 runs on the handset."
-  },
-  {
-    "repo": "SrSCK/Virtual_Machine_Manager",
-    "branch": "main",
-    "language": "Python",
-    "description": "Run and manage virtual machines with ease. Supports VMware, VirtualBox, and Hyper-V. Create, start, and stop VMs."
-  },
-  {
-    "repo": "arikchakma/gpu-time",
-    "branch": "main",
-    "language": "Python",
-    "description": "A small neural model for parsing date & time"
-  },
-  {
-    "repo": "aayushgames19-hash/claude-gateway-manager",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Best Tenbin AI Proxy for Anthropic Opus 4.8 & Sonnet 4.6 API Access 2026"
+    "repo": "CyC2018/CS-Notes",
+    "branch": "master",
+    "language": "Other",
+    "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
   }
 ]
