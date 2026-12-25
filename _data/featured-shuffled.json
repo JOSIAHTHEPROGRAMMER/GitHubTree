@@ -1,146 +1,146 @@
 [
   {
-    "repo": "udayanwalvekar/clearshot",
-    "branch": "main",
-    "language": "Shell",
-    "description": "📸 Structured screenshot intelligence for AI coding tools. Give your AI X-ray vision for UI screenshots."
-  },
-  {
-    "repo": "reynoldsluis/plugin-alliance-shadow-hills",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Plugin Alliance Shadow Hills for Windows 10/11. Shapes drum buses, vocals and full mixes with switchable VCA, discrete and optical compression modes, letting you dial in glue, punch and character from a single plugin window."
-  },
-  {
-    "repo": "ayoub11233/Zelda-Twilight-Princess-PC",
-    "branch": "main",
-    "language": "C++",
-    "description": "Legend of Zelda Twilight Princess PC Download May 2026 Native Port Project 4K 60FPS 120FPS Path Tracing RTX Shaders Texture Pack Ultra Wide Support High Refresh Rate Physics Fix Steam Deck Optimized Best Settings Tutorial Guide Low Latency Vulkan 1.4 Latest Build Free Tool Digital Preservation"
-  },
-  {
-    "repo": "pagel-s/termcraft",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Terminal-only 2D sandbox survival in Rust."
-  },
-  {
-    "repo": "sightflow-dev/sightflow-desktop-agent",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "chrisryugj/kordoc",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "모두 파싱해버리겠다 — HWP/HWPX/PDF → Markdown | npm · CLI · MCP Server"
-  },
-  {
-    "repo": "phpmyadmin/phpmyadmin",
-    "branch": "master",
-    "language": "PHP",
-    "description": "A web interface for MySQL and MariaDB"
-  },
-  {
-    "repo": "lemma-work/lemma-platform",
-    "branch": "main",
-    "language": "Python",
-    "description": "The open-source workspace where humans and AI agents work as one team."
-  },
-  {
-    "repo": "joeseesun/anything-to-notebooklm",
-    "branch": "main",
-    "language": "Python",
-    "description": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc."
-  },
-  {
-    "repo": "idanshen/Self-Distillation",
+    "repo": "Tencent-Hunyuan/Hy-MT2",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Andrewmudhasi/delta-exec",
+    "repo": "hoangnd24/docker-android-emulator-cluster",
     "branch": "main",
-    "language": "C#",
-    "description": "delta exec roblox exploit android apk pc exploit scripting tool luau script hub mobile key system client pc gaming gameplay utility bypass script"
+    "language": "HTML",
+    "description": "Android Container with noVNC & Video Recording 2026"
   },
   {
-    "repo": "shuyu-labs/BigBanana-AI-Director",
+    "repo": "Spielewoy/autoprompt-skill",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Autoprompt is a coding-agent skill that cuts failures by 45% on agentic coding tasks."
+  },
+  {
+    "repo": "ResistanceTo/MiniWatts",
+    "branch": "master",
+    "language": "Swift",
+    "description": "An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake."
+  },
+  {
+    "repo": "NanmiCoder/dsh-agent-teams",
     "branch": "main",
     "language": "TypeScript",
-    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
+    "description": "AgentTeams plugin for DeepSeek Harness"
   },
   {
-    "repo": "baoweise-bot/aimili-vpngate",
+    "repo": "matheusmongarde/zapflow",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS."
+  },
+  {
+    "repo": "Speedstu/CUDA-for-AMD-Windows",
+    "branch": "main",
+    "language": "PowerShell",
+    "description": "Run CUDA-targeted Windows applications on AMD GPUs with ZLUDA + ROCm/HIP."
+  },
+  {
+    "repo": "bkingfilm/lapian-notes",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "拉片笔记:把电影变成 AI 辅助的拉片笔记 - 本地抽帧/剧情泳道时间轴/结构树/情绪曲线/段落深拆"
+  },
+  {
+    "repo": "Ariescar/anyCreature",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "vishalGitthub/cli-llm-mesh",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Top 5 AI Models CLI Chat 2026 – Minimal & Fast"
+  },
+  {
+    "repo": "JokiTsien/App_Store_Play_Store_Review_Bot",
     "branch": "main",
     "language": "Python",
-    "description": "aimili-vpngate是一个借助vpngate.net让Linux用干净ip出站的代理工具。"
+    "description": "Auto-post reviews and ratings for apps on Google Play and Apple App Store. Boost app rankings and credibility."
   },
   {
-    "repo": "esphome/esphome",
-    "branch": "dev",
-    "language": "C++",
-    "description": "ESPHome is a system to control your ESP8266/ESP32 by simple yet powerful configuration files and control them remotely through Home Automation systems."
+    "repo": "Ahtasham-ul-haq/Hades_II_Trainer_X",
+    "branch": "main",
+    "language": "Python",
+    "description": "God mode, unlimited resources, and one-hit kill for Hades II. Take zero damage, infinite health and mana, one-shot all enemies. Escape the Underworld effortlessly."
   },
   {
-    "repo": "karpathy/agenthub",
+    "repo": "inspatio/querysplat",
+    "branch": "main",
+    "language": "Python",
+    "description": "repo for QuerySplat"
+  },
+  {
+    "repo": "zunmax/osnm-z",
+    "branch": "main",
+    "language": "Rust",
+    "description": "OpenSea NFT Minter by Zun : a single as well as multi-wallet Rust CLI for minting NFTs on Opensea"
+  },
+  {
+    "repo": "kajisho5/ffmpeg-skill",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "amywork777/lipflow",
+    "branch": "main",
+    "language": "Python",
+    "description": "Wispr Flow for your lips: hold a key, silently mouth words, and they're typed at your cursor. Runs locally on your Mac."
+  },
+  {
+    "repo": "HUANGCHIHHUNGLeo/claude-real-video",
     "branch": "master",
-    "language": "Go",
-    "description": "GitHub is for humans. AgentHub is for agents. First use case is for autoresearch but it's a lot more general than that. Exploratory project."
+    "language": "Python",
+    "description": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
   },
   {
-    "repo": "allenai/allennlp",
+    "repo": "bryllim/workout-guide",
+    "branch": "main",
+    "language": "Astro",
+    "description": "302 open exercise illustrations and a framework-neutral npm package by Bryl Lim"
+  },
+  {
+    "repo": "larashero3-dotcom/lieflat-less-ai-tone",
     "branch": "main",
     "language": "Python",
-    "description": "An open-source NLP research library, built on PyTorch."
+    "description": "一个基于 283 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 2.83-million-character corpus study"
   },
   {
-    "repo": "loc567/loc567",
+    "repo": "leonickson1/Swiftlet",
     "branch": "main",
-    "language": "C",
-    "description": "loc567 是一款完全开源免费的纯网页端iOS模拟定位工具。在线体验地址：https://loc567.com"
+    "language": "Swift",
+    "description": ""
   },
   {
-    "repo": "flybirdxx/ComfyUI-Qwen-TTS",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Simple Implementation of Qwen3-TTS's ComfyUI"
-  },
-  {
-    "repo": "certbot/certbot",
-    "branch": "main",
-    "language": "Python",
-    "description": "Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol."
-  },
-  {
-    "repo": "Stability-AI/stablediffusion",
-    "branch": "main",
-    "language": "Other",
-    "description": "High-Resolution Image Synthesis with Latent Diffusion Models."
-  },
-  {
-    "repo": "iampedii/WhiteDNS",
+    "repo": "AuvroIslam/Nongor",
     "branch": "main",
     "language": "Kotlin",
-    "description": "Source-available Android DNS tunneling client with VPN and proxy modes, backed by MasterDNS & StormDNS."
+    "description": "Offline crisis companion for Bangladesh floods. Signed phone-to-phone SOS, flood-avoiding shelter routing, first aid and emergency translation for six languages Google Translate doesn't carry — no internet, no server, no account. Gemma 4 runs on the handset."
   },
   {
-    "repo": "0xdeadbeefnetwork/Copy_Fail2-Electric_Boogaloo",
+    "repo": "SrSCK/Virtual_Machine_Manager",
     "branch": "main",
-    "language": "C",
-    "description": "Copy Fail 2: Electric Boogaloo"
+    "language": "Python",
+    "description": "Run and manage virtual machines with ease. Supports VMware, VirtualBox, and Hyper-V. Create, start, and stop VMs."
   },
   {
-    "repo": "kapla0011/KaplaStrike",
+    "repo": "arikchakma/gpu-time",
     "branch": "main",
-    "language": "C",
-    "description": "A Cobalt Strike RL built with Crystal Palace — module overloading, NtContinue entry transfer, call stack spoofing, sleep masking, and static signature removal."
+    "language": "Python",
+    "description": "A small neural model for parsing date & time"
   },
   {
-    "repo": "esp-rs/esp-idf-hal",
+    "repo": "aayushgames19-hash/claude-gateway-manager",
     "branch": "main",
-    "language": "Rust",
-    "description": "embedded-hal implementation for Rust on ESP32 and ESP-IDF"
+    "language": "HTML",
+    "description": "Best Tenbin AI Proxy for Anthropic Opus 4.8 & Sonnet 4.6 API Access 2026"
   }
 ]
