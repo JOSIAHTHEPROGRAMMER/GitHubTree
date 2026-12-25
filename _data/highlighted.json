@@ -1,8 +1,8 @@
 {
-  "repo": "Roboparty/INTACT-Zero",
+  "repo": "Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e",
   "branch": "main",
-  "language": "HTML",
-  "description": "A featured project on GitHubTree.",
-  "stars": 357,
-  "forks": 21
+  "language": "Rust",
+  "description": "Plugin Alliance Brainworx bx Console SSL 4000 E; analog console channel strip emulation for Windows desktop; EQ bands, dynamics section, bus compression. Mix engineers.",
+  "stars": 250,
+  "forks": 0
 }
