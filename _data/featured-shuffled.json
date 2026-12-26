@@ -1,146 +1,146 @@
 [
   {
-    "repo": "Tencent/cherry-markdown",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "✨ A Markdown Editor"
-  },
-  {
-    "repo": "damejan80/tokentab",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
-  },
-  {
-    "repo": "getsentry/sentry",
-    "branch": "master",
-    "language": "Python",
-    "description": "Developer-first error tracking and performance monitoring"
-  },
-  {
-    "repo": "tensorflow/datasets",
-    "branch": "master",
-    "language": "Python",
-    "description": "TFDS is a collection of datasets ready to use with TensorFlow, Jax, ..."
-  },
-  {
-    "repo": "psf/requests-html",
-    "branch": "master",
-    "language": "Python",
-    "description": "Pythonic HTML Parsing for Humans™"
-  },
-  {
-    "repo": "google/ExoPlayer",
-    "branch": "release-v2",
-    "language": "Java",
-    "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
-  },
-  {
-    "repo": "facebookresearch/detectron2",
-    "branch": "main",
-    "language": "Python",
-    "description": "Detectron2 is a platform for object detection, segmentation and other visual recognition tasks."
-  },
-  {
-    "repo": "khoj-ai/khoj",
-    "branch": "main",
-    "language": "Python",
-    "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free."
-  },
-  {
-    "repo": "SAGAR-TAMANG/friday-tony-stark-demo",
-    "branch": "main",
-    "language": "Python",
-    "description": "Demo of tools of capabilities of Tony Stark."
-  },
-  {
-    "repo": "BuilderIO/qwik",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Instant-loading web apps, without effort"
-  },
-  {
-    "repo": "PinchToDebug/EverythingQuickSearch",
-    "branch": "master",
-    "language": "C#",
-    "description": ""
-  },
-  {
-    "repo": "alebcay/awesome-shell",
-    "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php."
-  },
-  {
-    "repo": "MuhammadHanzalaIqbal/Hades-II-Trainer-Ultra",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
-  },
-  {
-    "repo": "zkSync-Community-Hub/zksync-developers",
-    "branch": "main",
-    "language": "Other",
-    "description": "Discussions and Support for the ZKsync Developer Community."
-  },
-  {
-    "repo": "google/guava",
-    "branch": "master",
-    "language": "Java",
-    "description": "Google core libraries for Java"
-  },
-  {
-    "repo": "duoan/TorchCode",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "🔥 LeetCode for PyTorch — practice implementing softmax, attention, GPT-2 and more from scratch with instant auto-grading. Jupyter-based, self-hosted or try online."
-  },
-  {
-    "repo": "numpy/numpy",
-    "branch": "main",
-    "language": "Python",
-    "description": "The fundamental package for scientific computing with Python."
-  },
-  {
-    "repo": "apollographql/graphql-subscriptions",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ":newspaper: A small module that implements GraphQL subscriptions for Node.js"
-  },
-  {
-    "repo": "surrealdb/surrealdb",
+    "repo": "tobi/disktree",
     "branch": "main",
     "language": "Rust",
-    "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web"
+    "description": "A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI."
   },
   {
-    "repo": "jdevalk/specification.website",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
+    "repo": "scrapy/scrapy",
+    "branch": "master",
+    "language": "Python",
+    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python."
   },
   {
-    "repo": "amircloner/g2ray",
+    "repo": "tanviet12/chat-quality-agent",
     "branch": "main",
-    "language": "Dockerfile",
+    "language": "Go",
     "description": ""
   },
   {
-    "repo": "kubernetes/kompose",
+    "repo": "gorhill/uBlock",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean."
+  },
+  {
+    "repo": "gravitational/teleport",
     "branch": "master",
     "language": "Go",
-    "description": "Convert Compose to Kubernetes"
+    "description": "The easiest, and most secure way to access and protect all of your infrastructure."
   },
   {
-    "repo": "ClawBio/ClawBio",
+    "repo": "mgks/GitHubTree",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+  },
+  {
+    "repo": "techjarves/USB-Uncensored-LLM",
+    "branch": "main",
+    "language": "Shell",
+    "description": "The ultimate zero-install, portable local AI environment. Run high-quality, uncensored LLMs (Gemma, Qwen, NemoMix) directly from any USB drive or SSD. Fully air-gapped, cross-platform (Win/Mac/Linux), and privacy-first with persistent chat history."
+  },
+  {
+    "repo": "scosman/cursed_browser",
+    "branch": "main",
+    "language": "Swift",
+    "description": "A web browser with no rendering engine — the VLM reads the HTML and hallucinates the page."
+  },
+  {
+    "repo": "vuetifyjs/vuetify",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "🐉 Vue Component Framework"
+  },
+  {
+    "repo": "google/trax",
+    "branch": "master",
+    "language": "Python",
+    "description": "Trax — Deep Learning with Clear Code and Speed"
+  },
+  {
+    "repo": "tmchow/illo-skill",
     "branch": "main",
     "language": "Python",
-    "description": "🦖 ClawBio — The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Built on OpenClaw."
+    "description": "illo — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. Ten bundled looks, custom characters, OpenRouter-powered."
   },
   {
-    "repo": "traderwillhu/market_dashboard",
+    "repo": "beijingcao/binance-deribit-btc",
+    "branch": "main",
+    "language": "Python",
+    "description": "Binance and Deribit BTC cross-exchange arbitrage bot with Redis state recovery, Telegram alerts, and a Flask monitoring dashboard."
+  },
+  {
+    "repo": "LaurieWired/tailslayer",
+    "branch": "main",
+    "language": "C++",
+    "description": "Library for reducing tail latency in RAM reads"
+  },
+  {
+    "repo": "microsoft/cascadia-code",
+    "branch": "main",
+    "language": "Python",
+    "description": "This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal."
+  },
+  {
+    "repo": "thillygooth/questboard",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A gamified family chore tracker built with React, FastAPI, and Docker. Family members claim daily and weekly chores to earn points, then redeem them for real-world rewards. Features per-player profiles, age-appropriate chore filtering, auto daily/weekly resets, and a shared backend for real-time sync across devices."
+  },
+  {
+    "repo": "prettier/prettier",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Prettier is an opinionated code formatter."
+  },
+  {
+    "repo": "matrix-org/synapse",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Synapse: Matrix homeserver written in Python/Twisted."
+  },
+  {
+    "repo": "HiDream-ai/HiDream-O1-Image",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "Callous-0923/agent-study",
     "branch": "main",
     "language": "HTML",
-    "description": ""
+    "description": "28章AI Agent全栈课程：从ReAct循环到Claude Code逆向、MCP/A2A协议、RAG、DSPy、生产可观测性——全部为可运行Python文件，面试导向。"
+  },
+  {
+    "repo": "virattt/ai-hedge-fund",
+    "branch": "main",
+    "language": "Python",
+    "description": "An AI Hedge Fund Team"
+  },
+  {
+    "repo": "storybookjs/storybook",
+    "branch": "next",
+    "language": "TypeScript",
+    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation"
+  },
+  {
+    "repo": "confluentinc/ksql",
+    "branch": "master",
+    "language": "Java",
+    "description": "The database purpose-built for stream processing applications."
+  },
+  {
+    "repo": "rust-embedded/discovery",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Discover the world of microcontrollers through Rust!"
+  },
+  {
+    "repo": "mitjafelicijan/xdgctl",
+    "branch": "master",
+    "language": "C",
+    "description": "TUI for managing XDG default applications"
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "repo": "darkonline92/waves-kramer-master-tape",
+  "repo": "erkamyaman/blood-native",
   "branch": "main",
-  "language": "Rust",
-  "description": "Waves Kramer Master Tape; tape saturation and analog emulation plugin for the Windows desktop; authentic reel-to-reel character, adjustable tape speed and bias, and realistic harmonic distortion.",
-  "stars": 343,
-  "forks": 0
+  "language": "TypeScript",
+  "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
+  "stars": 358,
+  "forks": 43
 }
