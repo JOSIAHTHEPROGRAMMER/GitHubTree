@@ -1,146 +1,146 @@
 [
   {
-    "repo": "antonlopezeng2093z4/ai-ide-system-utilities-windsurf-pro-jetbrains-2026-portab",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "AI IDE & System Utilities Windsurf Pro & JetBrains 2026.1 Local network-daemon Helper: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
-  },
-  {
-    "repo": "facebook/hermes",
+    "repo": "Tencent/cherry-markdown",
     "branch": "main",
     "language": "JavaScript",
-    "description": "A JavaScript engine optimized for running React Native."
+    "description": "✨ A Markdown Editor"
   },
   {
-    "repo": "raheemxghumman/DBD-AutoGrind-Trainer-2026-Plus",
+    "repo": "damejan80/tokentab",
     "branch": "main",
     "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Plus edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+    "description": "A CLI that reads Claude Code, Codex, and Gemini CLI session logs and works out how much they cost, by model, project, and day."
   },
   {
-    "repo": "timescale/timescaledb",
-    "branch": "main",
-    "language": "C",
-    "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension"
+    "repo": "getsentry/sentry",
+    "branch": "master",
+    "language": "Python",
+    "description": "Developer-first error tracking and performance monitoring"
   },
   {
-    "repo": "EmGi96/TrailPrint3D",
+    "repo": "tensorflow/datasets",
+    "branch": "master",
+    "language": "Python",
+    "description": "TFDS is a collection of datasets ready to use with TensorFlow, Jax, ..."
+  },
+  {
+    "repo": "psf/requests-html",
+    "branch": "master",
+    "language": "Python",
+    "description": "Pythonic HTML Parsing for Humans™"
+  },
+  {
+    "repo": "google/ExoPlayer",
+    "branch": "release-v2",
+    "language": "Java",
+    "description": "This project is deprecated and stale. The latest ExoPlayer code is available in https://github.com/androidx/media"
+  },
+  {
+    "repo": "facebookresearch/detectron2",
     "branch": "main",
     "language": "Python",
+    "description": "Detectron2 is a platform for object detection, segmentation and other visual recognition tasks."
+  },
+  {
+    "repo": "khoj-ai/khoj",
+    "branch": "main",
+    "language": "Python",
+    "description": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free."
+  },
+  {
+    "repo": "SAGAR-TAMANG/friday-tony-stark-demo",
+    "branch": "main",
+    "language": "Python",
+    "description": "Demo of tools of capabilities of Tony Stark."
+  },
+  {
+    "repo": "BuilderIO/qwik",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Instant-loading web apps, without effort"
+  },
+  {
+    "repo": "PinchToDebug/EverythingQuickSearch",
+    "branch": "master",
+    "language": "C#",
     "description": ""
   },
   {
-    "repo": "fasheartheater1853/kmspico-lol-2026",
-    "branch": "main",
-    "language": "C++",
-    "description": "A powerful Windows-native (.exe) management utility for Microsoft KMS (Key Management Service) orchestration. Designed for enterprise volume license validation, GVLK deployment, and automated asset maintenance."
-  },
-  {
-    "repo": "microsoft/autogen",
-    "branch": "main",
-    "language": "Python",
-    "description": "A programming framework for agentic AI"
-  },
-  {
-    "repo": "longnghiemduc6-art/ob12api",
+    "repo": "alebcay/awesome-shell",
     "branch": "master",
-    "language": "Python",
-    "description": ""
+    "language": "Other",
+    "description": "A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php."
   },
   {
-    "repo": "ForecastForge/binance-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "binance trading bot · binance bot · binance AI trading bot · binance automated trading bot · binance auto trading bot · binance crypto trading bot · binance futures trading bot · binance spot trading bot · binance grid trading bot · binance bot strategy"
-  },
-  {
-    "repo": "metallb/metallb",
-    "branch": "main",
-    "language": "Go",
-    "description": "A network load-balancer implementation for Kubernetes using standard routing protocols"
-  },
-  {
-    "repo": "GalaxyGeneralRobotics/Humanoid-GPT",
+    "repo": "MuhammadHanzalaIqbal/Hades-II-Trainer-Ultra",
     "branch": "main",
     "language": "Python",
-    "description": "[CVPR 2026] Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking"
+    "description": "Hades II Trainer 2026 – the most powerful cheat collection. Get unlimited everything, one-hit kills, no cooldowns and more."
   },
   {
-    "repo": "ryanmcdermott/clean-code-javascript",
+    "repo": "zkSync-Community-Hub/zksync-developers",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Clean Code concepts adapted for JavaScript"
+    "language": "Other",
+    "description": "Discussions and Support for the ZKsync Developer Community."
   },
   {
-    "repo": "lifo-sh/lifo",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A browser-native operating system. Unix/Linux reimagined where the browser IS the kernel and Web APIs ARE syscalls. 60+ commands, bash-like shell, virtual filesystem, and IndexedDB persistence."
-  },
-  {
-    "repo": "prometheus/node_exporter",
+    "repo": "google/guava",
     "branch": "master",
-    "language": "Go",
-    "description": "Exporter for machine metrics"
+    "language": "Java",
+    "description": "Google core libraries for Java"
   },
   {
-    "repo": "google-research/bert",
-    "branch": "master",
-    "language": "Python",
-    "description": "TensorFlow code and pre-trained models for BERT"
-  },
-  {
-    "repo": "google-research/google-research",
+    "repo": "duoan/TorchCode",
     "branch": "master",
     "language": "Jupyter Notebook",
-    "description": "Google Research"
+    "description": "🔥 LeetCode for PyTorch — practice implementing softmax, attention, GPT-2 and more from scratch with instant auto-grading. Jupyter-based, self-hosted or try online."
   },
   {
-    "repo": "gakiyukr/Codex_team_auto",
+    "repo": "numpy/numpy",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "The fundamental package for scientific computing with Python."
   },
   {
-    "repo": "bitman09/Rust-Politics-Sports-Polymarket-Trading-Bot",
+    "repo": "apollographql/graphql-subscriptions",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ":newspaper: A small module that implements GraphQL subscriptions for Node.js"
+  },
+  {
+    "repo": "surrealdb/surrealdb",
     "branch": "main",
     "language": "Rust",
-    "description": "A Rust bot for Polymarket that trades sports and politics (binary) markets by slug using a trailing stop strategy only."
+    "description": "A scalable, distributed, collaborative, document-graph database, for the realtime web"
   },
   {
-    "repo": "aligfellow/xyzrender",
-    "branch": "main",
-    "language": "Python",
-    "description": "Publication-quality molecular graphics from the command line."
-  },
-  {
-    "repo": "AUTOMATIC1111/stable-diffusion-webui",
-    "branch": "master",
-    "language": "Python",
-    "description": "Stable Diffusion web UI"
-  },
-  {
-    "repo": "disintegr8te/teams-policy-export",
-    "branch": "main",
-    "language": "PowerShell",
-    "description": "PowerShell tool to export Microsoft Teams policies and generate stakeholder decision workbooks"
-  },
-  {
-    "repo": "PaddlePaddle/PaddleNLP",
-    "branch": "develop",
-    "language": "Python",
-    "description": "Easy-to-use and powerful LLM and SLM library with awesome model zoo."
-  },
-  {
-    "repo": "jeantimex/threejs-water",
-    "branch": "main",
-    "language": "GLSL",
-    "description": "A real-time water simulation with Three.js, featuring raytraced reflections, refractions, caustics, and interactive objects."
-  },
-  {
-    "repo": "vueuse/vueuse",
+    "repo": "jdevalk/specification.website",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Collection of essential Vue Composition Utilities for Vue 3"
+    "description": "Website specification — HTML, accessibility, security, SEO, agent-readiness. Platform-agnostic, sourced, MIT."
+  },
+  {
+    "repo": "amircloner/g2ray",
+    "branch": "main",
+    "language": "Dockerfile",
+    "description": ""
+  },
+  {
+    "repo": "kubernetes/kompose",
+    "branch": "master",
+    "language": "Go",
+    "description": "Convert Compose to Kubernetes"
+  },
+  {
+    "repo": "ClawBio/ClawBio",
+    "branch": "main",
+    "language": "Python",
+    "description": "🦖 ClawBio — The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Built on OpenClaw."
+  },
+  {
+    "repo": "traderwillhu/market_dashboard",
+    "branch": "main",
+    "language": "HTML",
+    "description": ""
   }
 ]

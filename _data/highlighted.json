@@ -1,8 +1,8 @@
 {
-  "repo": "birdstar48/izotope-music-production-suite-7",
+  "repo": "darkonline92/waves-kramer-master-tape",
   "branch": "main",
   "language": "Rust",
-  "description": "iZotope Music Production Suite 7 is a collection of audio plugins that handles mixing, mastering, and repair work inside your digital audio workstation.",
-  "stars": 295,
+  "description": "Waves Kramer Master Tape; tape saturation and analog emulation plugin for the Windows desktop; authentic reel-to-reel character, adjustable tape speed and bias, and realistic harmonic distortion.",
+  "stars": 343,
   "forks": 0
 }
