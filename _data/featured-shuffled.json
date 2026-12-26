@@ -1,146 +1,146 @@
 [
   {
-    "repo": "typeorm/typeorm",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "ORM for TypeScript and JavaScript. Supports MySQL, PostgreSQL, MariaDB, SQLite, MS SQL Server, Oracle, SAP Hana, WebSQL databases. Works in NodeJS, Browser, Ionic, Cordova and Electron platforms."
+    "repo": "antonlopezeng2093z4/ai-ide-system-utilities-windsurf-pro-jetbrains-2026-portab",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "AI IDE & System Utilities Windsurf Pro & JetBrains 2026.1 Local network-daemon Helper: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release."
   },
   {
-    "repo": "IRNova/NovaRadar",
+    "repo": "facebook/hermes",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A JavaScript engine optimized for running React Native."
+  },
+  {
+    "repo": "raheemxghumman/DBD-AutoGrind-Trainer-2026-Plus",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Plus edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "timescale/timescaledb",
+    "branch": "main",
+    "language": "C",
+    "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension"
+  },
+  {
+    "repo": "EmGi96/TrailPrint3D",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "fasheartheater1853/kmspico-lol-2026",
+    "branch": "main",
+    "language": "C++",
+    "description": "A powerful Windows-native (.exe) management utility for Microsoft KMS (Key Management Service) orchestration. Designed for enterprise volume license validation, GVLK deployment, and automated asset maintenance."
+  },
+  {
+    "repo": "microsoft/autogen",
+    "branch": "main",
+    "language": "Python",
+    "description": "A programming framework for agentic AI"
+  },
+  {
+    "repo": "longnghiemduc6-art/ob12api",
+    "branch": "master",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "ForecastForge/binance-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "binance trading bot · binance bot · binance AI trading bot · binance automated trading bot · binance auto trading bot · binance crypto trading bot · binance futures trading bot · binance spot trading bot · binance grid trading bot · binance bot strategy"
+  },
+  {
+    "repo": "metallb/metallb",
     "branch": "main",
     "language": "Go",
-    "description": "Nova Radar is a desktop IP scanner built with Go + React. It scans Cloudflare IP ranges from multiple selectable sources, performs real two-phase verification (TCP + TLS handshake), and outputs working IPs sorted by latency. Built by Nova Proxy Group."
+    "description": "A network load-balancer implementation for Kubernetes using standard routing protocols"
   },
   {
-    "repo": "LichAmnesia/lich-skills",
+    "repo": "GalaxyGeneralRobotics/Humanoid-GPT",
+    "branch": "main",
+    "language": "Python",
+    "description": "[CVPR 2026] Humanoid-GPT: Scaling Data and Structure for Zero-Shot Motion Tracking"
+  },
+  {
+    "repo": "ryanmcdermott/clean-code-javascript",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Clean Code concepts adapted for JavaScript"
+  },
+  {
+    "repo": "lifo-sh/lifo",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A browser-native operating system. Unix/Linux reimagined where the browser IS the kernel and Web APIs ARE syscalls. 60+ commands, bash-like shell, virtual filesystem, and IndexedDB persistence."
+  },
+  {
+    "repo": "prometheus/node_exporter",
+    "branch": "master",
+    "language": "Go",
+    "description": "Exporter for machine metrics"
+  },
+  {
+    "repo": "google-research/bert",
+    "branch": "master",
+    "language": "Python",
+    "description": "TensorFlow code and pre-trained models for BERT"
+  },
+  {
+    "repo": "google-research/google-research",
+    "branch": "master",
+    "language": "Jupyter Notebook",
+    "description": "Google Research"
+  },
+  {
+    "repo": "gakiyukr/Codex_team_auto",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "lightorigins/LightNav-0",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "knowsuchagency/mcp2cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "Turn any MCP server or OpenAPI spec into a CLI — at runtime, with zero codegen"
-  },
-  {
-    "repo": "lorryjovens-hub/claude-code-rust",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "🚀 Rust 全量重构的 Claude Code - 性能提升 2.5x，体积减少 97% | High-performance Rust implementation of Claude Code with 2.5x faster startup and 97% smaller binary"
-  },
-  {
-    "repo": "armadasvc/armada",
-    "branch": "master",
-    "language": "Python",
-    "description": "Kubernetes-native framework for bot and scraper orchestration"
-  },
-  {
-    "repo": "lqs/retrotick",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "💾 Run classic Windows & DOS executables in the browser — an x86 emulator + Win32/Win16/DOS API layer built from scratch in TypeScript"
-  },
-  {
-    "repo": "nexu-io/open-design",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🎨 Local-first open replica of Anthropic's Claude Design. ⚡ 19 Skills · ✨ 71 brand-grade Design Systems · 🖼️ sandboxed preview · 📦 HTML/PDF/PPTX export. 🤖 Runs on Claude Code / Codex / Cursor / Gemini CLI / OpenCode / Qwen."
-  },
-  {
-    "repo": "webpack-contrib/css-loader",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "CSS Loader"
-  },
-  {
-    "repo": "SahilH4ck4you/iOS-SSL-pinning-bypass-without-jalibreak",
-    "branch": "main",
-    "language": "Shell",
-    "description": "SSL pinning bypass setup for iOS (No Jailbreak) using OpenVPN + iptables traffic redirection to proxy (Burp Suite / mitmproxy)"
-  },
-  {
-    "repo": "tgies/klattsch",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "primitive parallel-formant speech synth in the browser"
-  },
-  {
-    "repo": "zubair-trabzada/ai-legal-claude",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community"
-  },
-  {
-    "repo": "RocketChat/Rocket.Chat",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "The Secure CommsOS™ for mission-critical operations"
-  },
-  {
-    "repo": "crafter-station/petdex",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Public gallery of animated Codex pets"
-  },
-  {
-    "repo": "h5bp/html5-boilerplate",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites."
-  },
-  {
-    "repo": "unclebob/swarm-forge",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A simple tool for coordinating several AI agents."
-  },
-  {
-    "repo": "spool-lab/spool",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The missing search engine for your own data."
-  },
-  {
-    "repo": "WecomTeam/wecom-cli",
+    "repo": "bitman09/Rust-Politics-Sports-Polymarket-Trading-Bot",
     "branch": "main",
     "language": "Rust",
-    "description": "企业微信开放平台命令行工具 — 让人类和 AI Agent 都能在终端中操作企业微信"
+    "description": "A Rust bot for Polymarket that trades sports and politics (binary) markets by slug using a trailing stop strategy only."
   },
   {
-    "repo": "LimHyungTae/Awesome-PhD-CV",
-    "branch": "main",
-    "language": "TeX",
-    "description": "Curated academic CV templates and guidelines for PhD students, researchers, and faculty job applicants."
-  },
-  {
-    "repo": "scipy/scipy",
+    "repo": "aligfellow/xyzrender",
     "branch": "main",
     "language": "Python",
-    "description": "SciPy library main repository"
+    "description": "Publication-quality molecular graphics from the command line."
   },
   {
-    "repo": "Lissy93/awesome-privacy",
-    "branch": "main",
-    "language": "Astro",
-    "description": "🦄  A curated list of privacy & security-focused software and services"
-  },
-  {
-    "repo": "edwardsanchez/MotionEyes",
-    "branch": "main",
-    "language": "Swift",
-    "description": ""
-  },
-  {
-    "repo": "CyC2018/CS-Notes",
+    "repo": "AUTOMATIC1111/stable-diffusion-webui",
     "branch": "master",
-    "language": "Other",
-    "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计"
+    "language": "Python",
+    "description": "Stable Diffusion web UI"
+  },
+  {
+    "repo": "disintegr8te/teams-policy-export",
+    "branch": "main",
+    "language": "PowerShell",
+    "description": "PowerShell tool to export Microsoft Teams policies and generate stakeholder decision workbooks"
+  },
+  {
+    "repo": "PaddlePaddle/PaddleNLP",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Easy-to-use and powerful LLM and SLM library with awesome model zoo."
+  },
+  {
+    "repo": "jeantimex/threejs-water",
+    "branch": "main",
+    "language": "GLSL",
+    "description": "A real-time water simulation with Three.js, featuring raytraced reflections, refractions, caustics, and interactive objects."
+  },
+  {
+    "repo": "vueuse/vueuse",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Collection of essential Vue Composition Utilities for Vue 3"
   }
 ]
