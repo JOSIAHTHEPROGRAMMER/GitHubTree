@@ -1,146 +1,146 @@
 [
   {
-    "repo": "MichMich/MagicMirror",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant."
+    "repo": "janitoff0/ninjatrader-bot",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Ninjatrader Bot 2026: a friendly, community-driven trading companion packed with powerful features"
   },
   {
-    "repo": "htooayelwinict/Agentic-AI-Book",
+    "repo": "supermalparit/Towns",
+    "branch": "main",
+    "language": "Java",
+    "description": "Repository for the Towns game"
+  },
+  {
+    "repo": "huggingface/hf-agents",
+    "branch": "main",
+    "language": "Shell",
+    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
+  },
+  {
+    "repo": "kaima2022/ABCard",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Albert-Weasker/niubi_guard",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Open-source GitHub repository abuse detection and response system."
+    "repo": "Matticusnicholas/KupkaProd-Cinema-Pipeline",
+    "branch": "master",
+    "language": "Python",
+    "description": "Autonomous AI movie studio — turn a text prompt into a fully produced video. 100% local, no cloud, no API keys."
   },
   {
-    "repo": "adafruit/circuitpython",
+    "repo": "holysheep123/holysheep-cli",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "🐑 One command to configure all AI coding tools — Claude Code, Codex, Gemini CLI, Cursor, Aider & more"
+  },
+  {
+    "repo": "omnimind-ai/OmniInfer",
+    "branch": "main",
+    "language": "C++",
+    "description": "Cross-platform LLM inference framework for efficient edge deployment"
+  },
+  {
+    "repo": "FugerQingliu/SlayTheSpire2AutoDrawing",
+    "branch": "main",
+    "language": "HTML",
+    "description": "可以用来在杀戮尖塔2里面自动绘画的小工具！"
+  },
+  {
+    "repo": "warpdot-dev/composio",
+    "branch": "next",
+    "language": "TypeScript",
+    "description": "typescript python sdk ai-agents anthropic openapi langchain openai-agents llamaindex mastra vercel-ai mcp oauth saas llm integrations agent-tools automation cloudflare google-gemini tooling rag multi-provider developer-sdk composable-actions webhook-triggers"
+  },
+  {
+    "repo": "poseljacob/agentic-video-editor",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI-powered video editor that turns raw footage and a creative brief into a polished ad using an ensemble of AI agents (Google Gemini + FFmpeg)"
+  },
+  {
+    "repo": "Ademking/MD-This-Page",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Convert any web page to clean, readable Markdown with just one click."
+  },
+  {
+    "repo": "LYL1015/JarvisX-Cowork",
+    "branch": "main",
+    "language": "Python",
+    "description": "JarvisX-Cowork: Your First Personal AI Creative Assistant for Everyone!"
+  },
+  {
+    "repo": "FrankDavis236869/spyder-osint",
+    "branch": "main",
+    "language": "Python",
+    "description": "Spyder OSINT GUI — Graphical open-source intelligence research tool for phone number lookup, IP geolocation, social media reconnaissance, email validation, domain WHOIS, username search, with multi-module architecture and Tkinter-based interface for digital forensics"
+  },
+  {
+    "repo": "mikeyobrien/rho",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "An AI agent that stays running, remembers across sessions, and checks in on its own. macOS, Linux, Android. Built on Pi."
+  },
+  {
+    "repo": "areofyl/fetch",
     "branch": "main",
     "language": "C",
-    "description": "CircuitPython - a Python implementation for teaching coding with microcontrollers"
+    "description": "An animated 3D fetch tool for your terminal. Takes your distro's ASCII logo, turns it into a spinning 3D object, and displays system info alongside it."
   },
   {
-    "repo": "langgenius/dify",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Production-ready platform for agentic workflow development."
-  },
-  {
-    "repo": "ankitects/anki",
-    "branch": "main",
+    "repo": "dev-protocol/polymarket-trading-bot-new",
+    "branch": "master",
     "language": "Rust",
-    "description": "Anki is a smart spaced repetition flashcard program"
+    "description": "Polymarket trading bot,Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot,Polymarket trading bot,Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket tradin"
   },
   {
-    "repo": "launchbadge/sqlx",
-    "branch": "main",
-    "language": "Rust",
-    "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite."
+    "repo": "libuv/libuv",
+    "branch": "v1.x",
+    "language": "C",
+    "description": "Cross-platform asynchronous I/O"
   },
   {
-    "repo": "AppleOnFire/JennyMod-All-Versions",
+    "repo": "jobrunr/JavaClaw",
     "branch": "main",
     "language": "Java",
-    "description": "jenny mod minecraft pe mc video download pc java curseforge forge fabric  girlfriend addon pocket edition download .jar mediafire link realistic animations render pass bed interaction companion skin texture bedrock edition mcpack free portable zip apk mobile character custom dialogue chat adult content"
+    "description": "JavaClaw, a Java version of OpenClaw built on Spring Boot, Spring AI and JobRunr"
   },
   {
-    "repo": "GordenSun/LearningCell",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "细胞3D模型展示"
-  },
-  {
-    "repo": "leon-ai/leon",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "🧠 Leon is your open-source personal assistant."
-  },
-  {
-    "repo": "Boob025/peace-equalizer-APO",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "peace best  audio equalizer apo app pc windows 11 spotify  download audio sound booster bass boost headphones gaming preset config profile realtek parametric eq gui"
-  },
-  {
-    "repo": "FireRedTeam/FireRed-OCR",
+    "repo": "OpenMOSS/MOSS-Audio",
     "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "MOSS-Audio is an open-source foundation model for unified audio understanding, enabling speech, sound, music, captioning, QA, and reasoning in real-world scenarios."
   },
   {
-    "repo": "modaic-ai/gepa-viz",
+    "repo": "vignesh07/babyshark",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Interactive live visualizer for gepa runs"
-  },
-  {
-    "repo": "Rivflyyy/HappyTorch",
-    "branch": "main",
-    "language": "Jupyter Notebook",
-    "description": "A PyTorch coding practice platform — covering LLM, Diffusion, PEFT, and more  A friendly environment to help you deeply understand deep learning components through hands-on practice.  Like LeetCode, but for tensors. Self-hosted. Supports both Jupyter and Web interfaces."
-  },
-  {
-    "repo": "vercel-labs/webreel",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Record scripted browser demos as video"
-  },
-  {
-    "repo": "simonlin1212/TradingAgents-astock",
-    "branch": "main",
-    "language": "Python",
-    "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。"
-  },
-  {
-    "repo": "agentara/skills",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Original and practical skills for AI builders."
-  },
-  {
-    "repo": "PredictiveFlow-Labs/polymarket-btc-5min-15min-up-down-arbitrage-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
-  },
-  {
-    "repo": "ByteByteGoHq/system-design-101",
-    "branch": "main",
-    "language": "Other",
-    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
-  },
-  {
-    "repo": "datawhalechina/Agent-Learning-Hub",
-    "branch": "main",
-    "language": "HTML",
-    "description": "AI Agent 学习路线与资料库收集"
-  },
-  {
-    "repo": "confluentinc/kafka-rest",
-    "branch": "master",
-    "language": "Java",
-    "description": "Confluent REST Proxy for Kafka"
-  },
-  {
-    "repo": "DioxusLabs/dioxus",
-    "branch": "master",
     "language": "Rust",
-    "description": "Fullstack app framework for web, desktop, and mobile."
+    "description": "Flows-first PCAP TUI (case files, gorgeous UX). Do do do do."
   },
   {
-    "repo": "Katbrink/polymarket-weather-trading-bot",
+    "repo": "timwuhaotian/the-pair",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot"
+    "description": "The Pair - Automated pair programming — grab a coffee while two AI agents cross-check each other's work"
   },
   {
-    "repo": "tamagui/tamagui",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler."
+    "repo": "yzhao062/anywhere-agents",
+    "branch": "main",
+    "language": "Python",
+    "description": "One config to rule all your AI agents: portable (every project, every session), effective (curated writing, routing, skills), and safer (destructive-command guard)."
+  },
+  {
+    "repo": "cporter202/openclaw-api-list",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "This GitHub repo is a list of APIs you can plug into your OpenClaw bot to make it run like a powerhouse!"
+  },
+  {
+    "repo": "0x5uo2hen/codex_register",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenAI / ChatGPT 全自动注册机 & Token 提取器"
   }
 ]
