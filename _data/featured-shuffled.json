@@ -1,146 +1,146 @@
 [
   {
-    "repo": "janitoff0/ninjatrader-bot",
+    "repo": "hashicorp/consul",
     "branch": "main",
-    "language": "HTML",
-    "description": "Ninjatrader Bot 2026: a friendly, community-driven trading companion packed with powerful features"
+    "language": "Go",
+    "description": "Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure."
   },
   {
-    "repo": "supermalparit/Towns",
-    "branch": "main",
-    "language": "Java",
-    "description": "Repository for the Towns game"
+    "repo": "milvus-io/milvus",
+    "branch": "master",
+    "language": "Go",
+    "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"
   },
   {
-    "repo": "huggingface/hf-agents",
-    "branch": "main",
-    "language": "Shell",
-    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
+    "repo": "pulumi/pulumi",
+    "branch": "master",
+    "language": "Go",
+    "description": "Pulumi - Infrastructure as Code in any programming language 🚀"
   },
   {
-    "repo": "kaima2022/ABCard",
+    "repo": "esp-rs/esp-idf-hal",
     "branch": "main",
+    "language": "Rust",
+    "description": "embedded-hal implementation for Rust on ESP32 and ESP-IDF"
+  },
+  {
+    "repo": "Uniswap/v3-core",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🦄 🦄 🦄 Core smart contracts of Uniswap v3"
+  },
+  {
+    "repo": "github/hub",
+    "branch": "master",
+    "language": "Go",
+    "description": "A command-line tool that makes git easier to use with GitHub."
+  },
+  {
+    "repo": "babel/babel-loader",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "📦 Babel loader for webpack"
+  },
+  {
+    "repo": "chadhurley25075-png/pd-bridge",
+    "branch": "main",
+    "language": "Python",
+    "description": "Heterogeneous prefill/decode for DeepSeek-V4-Flash: CUDA prefill (DGX Spark, vLLM) -> Metal decode (Mac Studio, oMLX) over plain 10GbE"
+  },
+  {
+    "repo": "Tencent-Hunyuan/HY-Embodied",
+    "branch": "master",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Matticusnicholas/KupkaProd-Cinema-Pipeline",
+    "repo": "zeromicro/go-zero",
     "branch": "master",
+    "language": "Go",
+    "description": "A cloud-native Go microservices framework with cli tool for productivity."
+  },
+  {
+    "repo": "langchain-ai/langchainjs",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🦜🔗 Build context-aware reasoning applications"
+  },
+  {
+    "repo": "BurntSushi/xsv",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A fast CSV command line toolkit written in Rust."
+  },
+  {
+    "repo": "hvardhan878/ghostwork",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Your personal AI worker. Watches your screen, learns your workflows, automates the repetitive parts. Built on Screenpipe. All local, no cloud, no setup. It gets better every day without you doing anything differently."
+  },
+  {
+    "repo": "lukeed/comptime",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A Zig-inspired build-time evaluation primitive, exposed as Vite and Rolldown plugins"
+  },
+  {
+    "repo": "iebb/mithka",
+    "branch": "master",
+    "language": "Dart",
+    "description": ""
+  },
+  {
+    "repo": "Textualize/textual",
+    "branch": "main",
     "language": "Python",
-    "description": "Autonomous AI movie studio — turn a text prompt into a fully produced video. 100% local, no cloud, no API keys."
+    "description": "The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser."
   },
   {
-    "repo": "holysheep123/holysheep-cli",
+    "repo": "boto/boto3",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Boto3, an AWS SDK for Python"
+  },
+  {
+    "repo": "tamagui/tamagui",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler."
+  },
+  {
+    "repo": "TryHarder-L/NiniMenu",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "🐑 One command to configure all AI coding tools — Claude Code, Codex, Gemini CLI, Cursor, Aider & more"
+    "language": "Go",
+    "description": "一款温馨的情侣家庭每日菜单推荐与食谱管理应用，告别今天吃什么的纠结。"
   },
   {
-    "repo": "omnimind-ai/OmniInfer",
+    "repo": "kubevirt/kubevirt",
     "branch": "main",
-    "language": "C++",
-    "description": "Cross-platform LLM inference framework for efficient edge deployment"
+    "language": "Go",
+    "description": "Kubernetes Virtualization API and runtime in order to define and manage virtual machines."
   },
   {
-    "repo": "FugerQingliu/SlayTheSpire2AutoDrawing",
+    "repo": "pedrohcgs/claude-code-my-workflow",
     "branch": "main",
     "language": "HTML",
-    "description": "可以用来在杀戮尖塔2里面自动绘画的小工具！"
+    "description": "A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols."
   },
   {
-    "repo": "warpdot-dev/composio",
-    "branch": "next",
-    "language": "TypeScript",
-    "description": "typescript python sdk ai-agents anthropic openapi langchain openai-agents llamaindex mastra vercel-ai mcp oauth saas llm integrations agent-tools automation cloudflare google-gemini tooling rag multi-provider developer-sdk composable-actions webhook-triggers"
-  },
-  {
-    "repo": "poseljacob/agentic-video-editor",
+    "repo": "buaochatuqa/open-source-games",
     "branch": "main",
     "language": "Python",
-    "description": "AI-powered video editor that turns raw footage and a creative brief into a polished ad using an ensemble of AI agents (Google Gemini + FFmpeg)"
+    "description": "A list of open source games."
   },
   {
-    "repo": "Ademking/MD-This-Page",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Convert any web page to clean, readable Markdown with just one click."
-  },
-  {
-    "repo": "LYL1015/JarvisX-Cowork",
+    "repo": "THUDM/CogVLM",
     "branch": "main",
     "language": "Python",
-    "description": "JarvisX-Cowork: Your First Personal AI Creative Assistant for Everyone!"
+    "description": "a state-of-the-art-level open visual language model | 多模态预训练模型"
   },
   {
-    "repo": "FrankDavis236869/spyder-osint",
-    "branch": "main",
-    "language": "Python",
-    "description": "Spyder OSINT GUI — Graphical open-source intelligence research tool for phone number lookup, IP geolocation, social media reconnaissance, email validation, domain WHOIS, username search, with multi-module architecture and Tkinter-based interface for digital forensics"
-  },
-  {
-    "repo": "mikeyobrien/rho",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An AI agent that stays running, remembers across sessions, and checks in on its own. macOS, Linux, Android. Built on Pi."
-  },
-  {
-    "repo": "areofyl/fetch",
-    "branch": "main",
-    "language": "C",
-    "description": "An animated 3D fetch tool for your terminal. Takes your distro's ASCII logo, turns it into a spinning 3D object, and displays system info alongside it."
-  },
-  {
-    "repo": "dev-protocol/polymarket-trading-bot-new",
+    "repo": "sbilly/awesome-security",
     "branch": "master",
-    "language": "Rust",
-    "description": "Polymarket trading bot,Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot,Polymarket trading bot,Polymarket trading bot, Polymarket trading bot, Polymarket trading bot, Polymarket tradin"
-  },
-  {
-    "repo": "libuv/libuv",
-    "branch": "v1.x",
-    "language": "C",
-    "description": "Cross-platform asynchronous I/O"
-  },
-  {
-    "repo": "jobrunr/JavaClaw",
-    "branch": "main",
-    "language": "Java",
-    "description": "JavaClaw, a Java version of OpenClaw built on Spring Boot, Spring AI and JobRunr"
-  },
-  {
-    "repo": "OpenMOSS/MOSS-Audio",
-    "branch": "main",
-    "language": "Python",
-    "description": "MOSS-Audio is an open-source foundation model for unified audio understanding, enabling speech, sound, music, captioning, QA, and reasoning in real-world scenarios."
-  },
-  {
-    "repo": "vignesh07/babyshark",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Flows-first PCAP TUI (case files, gorgeous UX). Do do do do."
-  },
-  {
-    "repo": "timwuhaotian/the-pair",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The Pair - Automated pair programming — grab a coffee while two AI agents cross-check each other's work"
-  },
-  {
-    "repo": "yzhao062/anywhere-agents",
-    "branch": "main",
-    "language": "Python",
-    "description": "One config to rule all your AI agents: portable (every project, every session), effective (curated writing, routing, skills), and safer (destructive-command guard)."
-  },
-  {
-    "repo": "cporter202/openclaw-api-list",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "This GitHub repo is a list of APIs you can plug into your OpenClaw bot to make it run like a powerhouse!"
-  },
-  {
-    "repo": "0x5uo2hen/codex_register",
-    "branch": "main",
-    "language": "Python",
-    "description": "OpenAI / ChatGPT 全自动注册机 & Token 提取器"
+    "language": "Other",
+    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
   }
 ]

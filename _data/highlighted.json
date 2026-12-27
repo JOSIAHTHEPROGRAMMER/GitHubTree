@@ -1,8 +1,8 @@
 {
-  "repo": "Patho60/tabby-coder",
+  "repo": "cesarpinto1997/fabfilter-timeless-3",
   "branch": "main",
   "language": "Rust",
-  "description": "Tabby Coder is an AI pair programming tool that reads your repo and writes code changes directly into your editor.",
-  "stars": 432,
+  "description": "Modulates delay and filter effects with 16 tap delay lines and a dual filter engine in the Windows audio plugin FabFilter Timeless 3.",
+  "stars": 438,
   "forks": 0
 }
