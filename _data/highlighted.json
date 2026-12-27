@@ -1,8 +1,8 @@
 {
-  "repo": "erkamyaman/blood-native",
+  "repo": "kilickrishna/ik-multimedia-modo-bass-2",
   "branch": "main",
-  "language": "TypeScript",
-  "description": "Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.",
-  "stars": 358,
-  "forks": 43
+  "language": "Rust",
+  "description": "IK Multimedia Modo Bass 2 delivers physical-modeling electric bass for Windows users, with selectable bass models, string and pickup controls, and a built-in amp and effects chain.",
+  "stars": 427,
+  "forks": 0
 }

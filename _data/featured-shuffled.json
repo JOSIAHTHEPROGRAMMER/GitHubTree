@@ -1,146 +1,146 @@
 [
   {
-    "repo": "tobi/disktree",
+    "repo": "MichMich/MagicMirror",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant."
+  },
+  {
+    "repo": "htooayelwinict/Agentic-AI-Book",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "Albert-Weasker/niubi_guard",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Open-source GitHub repository abuse detection and response system."
+  },
+  {
+    "repo": "adafruit/circuitpython",
+    "branch": "main",
+    "language": "C",
+    "description": "CircuitPython - a Python implementation for teaching coding with microcontrollers"
+  },
+  {
+    "repo": "langgenius/dify",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Production-ready platform for agentic workflow development."
+  },
+  {
+    "repo": "ankitects/anki",
     "branch": "main",
     "language": "Rust",
-    "description": "A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI."
+    "description": "Anki is a smart spaced repetition flashcard program"
   },
   {
-    "repo": "scrapy/scrapy",
-    "branch": "master",
-    "language": "Python",
-    "description": "Scrapy, a fast high-level web crawling & scraping framework for Python."
-  },
-  {
-    "repo": "tanviet12/chat-quality-agent",
+    "repo": "launchbadge/sqlx",
     "branch": "main",
-    "language": "Go",
-    "description": ""
+    "language": "Rust",
+    "description": "🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and SQLite."
   },
   {
-    "repo": "gorhill/uBlock",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean."
-  },
-  {
-    "repo": "gravitational/teleport",
-    "branch": "master",
-    "language": "Go",
-    "description": "The easiest, and most secure way to access and protect all of your infrastructure."
-  },
-  {
-    "repo": "mgks/GitHubTree",
+    "repo": "AppleOnFire/JennyMod-All-Versions",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Visualise any GitHub repository folder structure. Available as a web app, CLI tool, and node.js library."
+    "language": "Java",
+    "description": "jenny mod minecraft pe mc video download pc java curseforge forge fabric  girlfriend addon pocket edition download .jar mediafire link realistic animations render pass bed interaction companion skin texture bedrock edition mcpack free portable zip apk mobile character custom dialogue chat adult content"
   },
   {
-    "repo": "techjarves/USB-Uncensored-LLM",
+    "repo": "GordenSun/LearningCell",
     "branch": "main",
-    "language": "Shell",
-    "description": "The ultimate zero-install, portable local AI environment. Run high-quality, uncensored LLMs (Gemma, Qwen, NemoMix) directly from any USB drive or SSD. Fully air-gapped, cross-platform (Win/Mac/Linux), and privacy-first with persistent chat history."
-  },
-  {
-    "repo": "scosman/cursed_browser",
-    "branch": "main",
-    "language": "Swift",
-    "description": "A web browser with no rendering engine — the VLM reads the HTML and hallucinates the page."
-  },
-  {
-    "repo": "vuetifyjs/vuetify",
-    "branch": "master",
     "language": "TypeScript",
-    "description": "🐉 Vue Component Framework"
+    "description": "细胞3D模型展示"
   },
   {
-    "repo": "google/trax",
-    "branch": "master",
-    "language": "Python",
-    "description": "Trax — Deep Learning with Clear Code and Speed"
-  },
-  {
-    "repo": "tmchow/illo-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "illo — an AI agent skill that turns ideas and articles into original print-style editorial illustrations, starring a recurring mascot. Ten bundled looks, custom characters, OpenRouter-powered."
-  },
-  {
-    "repo": "beijingcao/binance-deribit-btc",
-    "branch": "main",
-    "language": "Python",
-    "description": "Binance and Deribit BTC cross-exchange arbitrage bot with Redis state recovery, Telegram alerts, and a Flask monitoring dashboard."
-  },
-  {
-    "repo": "LaurieWired/tailslayer",
-    "branch": "main",
-    "language": "C++",
-    "description": "Library for reducing tail latency in RAM reads"
-  },
-  {
-    "repo": "microsoft/cascadia-code",
-    "branch": "main",
-    "language": "Python",
-    "description": "This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal."
-  },
-  {
-    "repo": "thillygooth/questboard",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A gamified family chore tracker built with React, FastAPI, and Docker. Family members claim daily and weekly chores to earn points, then redeem them for real-world rewards. Features per-player profiles, age-appropriate chore filtering, auto daily/weekly resets, and a shared backend for real-time sync across devices."
-  },
-  {
-    "repo": "prettier/prettier",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Prettier is an opinionated code formatter."
-  },
-  {
-    "repo": "matrix-org/synapse",
+    "repo": "leon-ai/leon",
     "branch": "develop",
-    "language": "Python",
-    "description": "Synapse: Matrix homeserver written in Python/Twisted."
+    "language": "TypeScript",
+    "description": "🧠 Leon is your open-source personal assistant."
   },
   {
-    "repo": "HiDream-ai/HiDream-O1-Image",
+    "repo": "Boob025/peace-equalizer-APO",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "peace best  audio equalizer apo app pc windows 11 spotify  download audio sound booster bass boost headphones gaming preset config profile realtek parametric eq gui"
+  },
+  {
+    "repo": "FireRedTeam/FireRed-OCR",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "Callous-0923/agent-study",
+    "repo": "modaic-ai/gepa-viz",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Interactive live visualizer for gepa runs"
+  },
+  {
+    "repo": "Rivflyyy/HappyTorch",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "A PyTorch coding practice platform — covering LLM, Diffusion, PEFT, and more  A friendly environment to help you deeply understand deep learning components through hands-on practice.  Like LeetCode, but for tensors. Self-hosted. Supports both Jupyter and Web interfaces."
+  },
+  {
+    "repo": "vercel-labs/webreel",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Record scripted browser demos as video"
+  },
+  {
+    "repo": "simonlin1212/TradingAgents-astock",
+    "branch": "main",
+    "language": "Python",
+    "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。"
+  },
+  {
+    "repo": "agentara/skills",
     "branch": "main",
     "language": "HTML",
-    "description": "28章AI Agent全栈课程：从ReAct循环到Claude Code逆向、MCP/A2A协议、RAG、DSPy、生产可观测性——全部为可运行Python文件，面试导向。"
+    "description": "Original and practical skills for AI builders."
   },
   {
-    "repo": "virattt/ai-hedge-fund",
+    "repo": "PredictiveFlow-Labs/polymarket-btc-5min-15min-up-down-arbitrage-bot",
     "branch": "main",
-    "language": "Python",
-    "description": "An AI Hedge Fund Team"
-  },
-  {
-    "repo": "storybookjs/storybook",
-    "branch": "next",
     "language": "TypeScript",
-    "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation"
+    "description": "polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
   },
   {
-    "repo": "confluentinc/ksql",
+    "repo": "ByteByteGoHq/system-design-101",
+    "branch": "main",
+    "language": "Other",
+    "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews."
+  },
+  {
+    "repo": "datawhalechina/Agent-Learning-Hub",
+    "branch": "main",
+    "language": "HTML",
+    "description": "AI Agent 学习路线与资料库收集"
+  },
+  {
+    "repo": "confluentinc/kafka-rest",
     "branch": "master",
     "language": "Java",
-    "description": "The database purpose-built for stream processing applications."
+    "description": "Confluent REST Proxy for Kafka"
   },
   {
-    "repo": "rust-embedded/discovery",
+    "repo": "DioxusLabs/dioxus",
     "branch": "master",
     "language": "Rust",
-    "description": "Discover the world of microcontrollers through Rust!"
+    "description": "Fullstack app framework for web, desktop, and mobile."
   },
   {
-    "repo": "mitjafelicijan/xdgctl",
+    "repo": "Katbrink/polymarket-weather-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot polymarket weather bot polymarket weather trading bot weather bot"
+  },
+  {
+    "repo": "tamagui/tamagui",
     "branch": "master",
-    "language": "C",
-    "description": "TUI for managing XDG default applications"
+    "language": "TypeScript",
+    "description": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler."
   }
 ]
