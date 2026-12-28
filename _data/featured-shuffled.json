@@ -1,146 +1,146 @@
 [
   {
-    "repo": "agentic-commerce-lab/pawl",
+    "repo": "NVlabs/cutile-rs",
     "branch": "main",
-    "language": "Python",
-    "description": "Registry-as-ground-truth verification & autonomous research framework for agent-driven development."
+    "language": "Rust",
+    "description": "cuTile Rust provides a safe, tile-based kernel programming DSL for the Rust programming language. It features a safe host-side API for passing tensors to asynchronously executed kernel functions."
   },
   {
-    "repo": "ExpondoEgirl/felca-reporter",
+    "repo": "murasamelabo/how-ad-works",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Extensão Chrome/Edge que automatiza denúncias de conteúdo inadequado para menores no YouTube, conforme a Lei nº 15.211/2025 (Lei Felca / ECA Digital)"
+    "description": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント"
   },
   {
-    "repo": "1bananachicken/MaaNTE",
+    "repo": "vuciv/artblock",
     "branch": "main",
-    "language": "Python",
-    "description": "MAA异环小助手，由MAAFramework强力驱动！QQ交流群：1103323319"
+    "language": "JavaScript",
+    "description": "Every ad on the internet, replaced with fine art from public museum and NASA collections."
   },
   {
-    "repo": "milla-jovovich/mempalace",
-    "branch": "main",
-    "language": "Python",
-    "description": "The highest-scoring AI memory system ever benchmarked. And it's free."
+    "repo": "kdeldycke/awesome-falsehood",
+    "branch": "master",
+    "language": "Other",
+    "description": "😱 Falsehoods Programmers Believe in"
   },
   {
-    "repo": "alejandrobalderas/claude-code-from-source",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Architecture, patterns & internals of Anthropic's AI coding agent — reverse-engineered from source maps"
-  },
-  {
-    "repo": "MagicCube/helixent",
+    "repo": "supermemoryai/openclaw-supermemory",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Helixent is a small library for building ReAct-style agent loops based on the Bun stack."
+    "description": "Supermemory allows Clawdbot / Molt bot to have PERFECT memory and recall for their own personal agent."
   },
   {
-    "repo": "math-ai-org/mathcode",
+    "repo": "evanphi7/lighthouse-router",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Off-chain DEX route discovery on Solana — pool decoders, multi-hop quoting, and arbitrage cycle detection"
+  },
+  {
+    "repo": "zju3dv/Scal3R",
     "branch": "main",
     "language": "Python",
-    "description": "MathCode: A Frontier Mathematical Coding Agent"
+    "description": "[CVPR 2026 (Highlight)] Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction"
   },
   {
-    "repo": "juntoku9/claude_immigration_attorney",
+    "repo": "cnitlrt/AutoTeam",
+    "branch": "dev",
+    "language": "Python",
+    "description": "ChatGPT Team 账号自动轮转管理 - Codex 额度监控、自动换号、CPA 认证同步"
+  },
+  {
+    "repo": "mtdvio/every-programmer-should-know",
+    "branch": "master",
+    "language": "Other",
+    "description": "A collection of (mostly) technical things every software developer should know about"
+  },
+  {
+    "repo": "JaredStewart/coderlm",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Tree-sitter-powered code indexing server that gives LLM agents precise, on-demand access to symbols, implementations, callers, tests, and grep across multi-language projects - so they explore codebases through targeted queries instead of loading everything into context."
+  },
+  {
+    "repo": "Yu9191/sub-store-workers",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Sub-Store 后端 Cloudflare Workers/Pages 移植版"
+  },
+  {
+    "repo": "memovai/mimiclaw",
+    "branch": "main",
+    "language": "C",
+    "description": "MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS.😗Local-first memory. Shareable. Portable. Privacy-first."
+  },
+  {
+    "repo": "iCHAIT/awesome-macOS",
+    "branch": "master",
+    "language": "Other",
+    "description": " A curated list of awesome applications, softwares, tools and shiny things for macOS."
+  },
+  {
+    "repo": "sorrycc/awesome-javascript",
+    "branch": "master",
+    "language": "Other",
+    "description": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things."
+  },
+  {
+    "repo": "tashfeenahmed/freellmapi",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "OpenAI-compatible proxy that aggregates free-tier keys from ~14 AI providers with automatic failover. For personal experimentation only."
+  },
+  {
+    "repo": "Fenng/Tech-Doc-Style-Chinese",
+    "branch": "main",
+    "language": "Python",
+    "description": "Yet another reusable writing skill for Chinese technical documentation and product copy."
+  },
+  {
+    "repo": "antirez/qwen-asr",
+    "branch": "main",
+    "language": "C",
+    "description": "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models"
+  },
+  {
+    "repo": "boostorg/boost",
+    "branch": "master",
+    "language": "HTML",
+    "description": "Super-project for modularized Boost"
+  },
+  {
+    "repo": "LeCoupa/awesome-cheatsheets",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file."
+  },
+  {
+    "repo": "Nareshkkkk/Lossless-Scaling-LSFG",
+    "branch": "main",
+    "language": "C++",
+    "description": "Download Lossless Scaling — Windows tool for upscaling and frame generation with LSFG and integer scaling. Helps achieve sharper visuals and smoother gameplay in games and applications."
+  },
+  {
+    "repo": "CITGuru/openduck",
+    "branch": "main",
+    "language": "C++",
+    "description": "Distributed DuckDB - dual execution and differential storage"
+  },
+  {
+    "repo": "AlphaBrainGroup/AlphaBrain",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Comprehensive Toolkit for Embodied AI Models"
+  },
+  {
+    "repo": "agarrharr/awesome-cli-apps",
     "branch": "main",
     "language": "Shell",
-    "description": "Claude code environment for laywers"
+    "description": "🖥 📊 🕹 🛠 A curated list of command line apps"
   },
   {
-    "repo": "patoles/agent-flow",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Real-time visualization of Claude Code agent orchestration — see your agents think, branch, and coordinate as they work."
-  },
-  {
-    "repo": "shobhit99/claude-watch",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Control your claude code from your apple watch"
-  },
-  {
-    "repo": "OpenMOSS/MOSS-TTS-Nano",
-    "branch": "main",
-    "language": "Python",
-    "description": "MOSS-TTS-Nano is an open-source multilingual tiny speech generation model from MOSI.AI and the OpenMOSS team. With only 0.1B parameters, it is designed for realtime speech generation, can run directly on CPU without a GPU, and keeps the deployment stack simple enough for local demos, web serving, and lightweight product integration."
-  },
-  {
-    "repo": "JackChen-me/open-multi-agent",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Production-grade multi-agent orchestration framework. Model-agnostic, supports team collaboration, task scheduling, and inter-agent communication."
-  },
-  {
-    "repo": "zhu1090093659/spec_driven_develop",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Cross-platform AI agent skill for spec-driven development: analyze codebases, decompose large  transformations, and track long-running work."
-  },
-  {
-    "repo": "Zfinix/another",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A desktop app for mirroring and controlling Android devices over USB. Built with Tauri, React, and Rust."
-  },
-  {
-    "repo": "aiming-lab/AutoHarness",
-    "branch": "main",
-    "language": "Python",
-    "description": "AutoHarness: Automated Harness Engineering for AI Agents"
-  },
-  {
-    "repo": "fjh1997/Linux.do-Accelerator",
-    "branch": "main",
-    "language": "Rust",
-    "description": "一个原生 Rust 的 linux.do 专属加速器，基于本地 ECH/DoH 处理，支持 CLI + 桌面 GUI。 Native Rust accelerator for linux.do with local ECH/DoH-assisted access, CLI + desktop GUI."
-  },
-  {
-    "repo": "m0at/rvllm",
-    "branch": "main",
-    "language": "Rust",
-    "description": "rvLLM: High-performance LLM inference in Rust. Drop-in vLLM replacement."
-  },
-  {
-    "repo": "professor-lee/StoneBadge",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Add a Rotating Stone in your README file."
-  },
-  {
-    "repo": "Pika-Labs/Pika-Skills",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "freestylefly/wechat-cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CLI tool to query your local WeChat data — chat history, contacts, sessions, favorites, and more. Designed for LLM integration."
-  },
-  {
-    "repo": "Zahid275/Clair_Obscur__Expedition_33_Trainer",
-    "branch": "main",
-    "language": "Python",
-    "description": "Unlimited health, mana, and resources for Clair Obscur: Expedition 33. God mode, infinite items, and max experience. Dominate the turn-based battles."
-  },
-  {
-    "repo": "dev-shamsali/Evade_-_Auto-Dodge___ESP",
-    "branch": "main",
-    "language": "Python",
-    "description": "Auto-dodge and ESP for Evade, the 3D nextbots survival game with 8.7 billion visits[reference:24]. Automatically dodge nextbots, see them through walls, and survive every round."
-  },
-  {
-    "repo": "do-md/domd",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "VoidSignals/Polymarket-trading-bot",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot,"
+    "repo": "tiimgreen/github-cheat-sheet",
+    "branch": "master",
+    "language": "Other",
+    "description": "A list of cool features of Git and GitHub."
   }
 ]
