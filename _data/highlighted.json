@@ -1,8 +1,8 @@
 {
-  "repo": "cesarpinto1997/fabfilter-timeless-3",
+  "repo": "ignacioworks70/waves-renaissance-compressor",
   "branch": "main",
   "language": "Rust",
-  "description": "Modulates delay and filter effects with 16 tap delay lines and a dual filter engine in the Windows audio plugin FabFilter Timeless 3.",
-  "stars": 438,
+  "description": "Waves Renaissance Compressor; dynamics compressor plugin for native Windows; adaptive threshold, manual release curve, low-band split. Mix and mastering engineers.",
+  "stars": 448,
   "forks": 0
 }

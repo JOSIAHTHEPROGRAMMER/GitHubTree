@@ -1,146 +1,146 @@
 [
   {
-    "repo": "hashicorp/consul",
+    "repo": "agentic-commerce-lab/pawl",
     "branch": "main",
-    "language": "Go",
-    "description": "Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure."
+    "language": "Python",
+    "description": "Registry-as-ground-truth verification & autonomous research framework for agent-driven development."
   },
   {
-    "repo": "milvus-io/milvus",
-    "branch": "master",
-    "language": "Go",
-    "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search"
-  },
-  {
-    "repo": "pulumi/pulumi",
-    "branch": "master",
-    "language": "Go",
-    "description": "Pulumi - Infrastructure as Code in any programming language 🚀"
-  },
-  {
-    "repo": "esp-rs/esp-idf-hal",
-    "branch": "main",
-    "language": "Rust",
-    "description": "embedded-hal implementation for Rust on ESP32 and ESP-IDF"
-  },
-  {
-    "repo": "Uniswap/v3-core",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "🦄 🦄 🦄 Core smart contracts of Uniswap v3"
-  },
-  {
-    "repo": "github/hub",
-    "branch": "master",
-    "language": "Go",
-    "description": "A command-line tool that makes git easier to use with GitHub."
-  },
-  {
-    "repo": "babel/babel-loader",
+    "repo": "ExpondoEgirl/felca-reporter",
     "branch": "main",
     "language": "JavaScript",
-    "description": "📦 Babel loader for webpack"
+    "description": "Extensão Chrome/Edge que automatiza denúncias de conteúdo inadequado para menores no YouTube, conforme a Lei nº 15.211/2025 (Lei Felca / ECA Digital)"
   },
   {
-    "repo": "chadhurley25075-png/pd-bridge",
+    "repo": "1bananachicken/MaaNTE",
     "branch": "main",
     "language": "Python",
-    "description": "Heterogeneous prefill/decode for DeepSeek-V4-Flash: CUDA prefill (DGX Spark, vLLM) -> Metal decode (Mac Studio, oMLX) over plain 10GbE"
+    "description": "MAA异环小助手，由MAAFramework强力驱动！QQ交流群：1103323319"
   },
   {
-    "repo": "Tencent-Hunyuan/HY-Embodied",
-    "branch": "master",
+    "repo": "milla-jovovich/mempalace",
+    "branch": "main",
     "language": "Python",
-    "description": ""
+    "description": "The highest-scoring AI memory system ever benchmarked. And it's free."
   },
   {
-    "repo": "zeromicro/go-zero",
-    "branch": "master",
-    "language": "Go",
-    "description": "A cloud-native Go microservices framework with cli tool for productivity."
-  },
-  {
-    "repo": "langchain-ai/langchainjs",
+    "repo": "alejandrobalderas/claude-code-from-source",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🦜🔗 Build context-aware reasoning applications"
+    "description": "Architecture, patterns & internals of Anthropic's AI coding agent — reverse-engineered from source maps"
   },
   {
-    "repo": "BurntSushi/xsv",
-    "branch": "master",
+    "repo": "MagicCube/helixent",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Helixent is a small library for building ReAct-style agent loops based on the Bun stack."
+  },
+  {
+    "repo": "math-ai-org/mathcode",
+    "branch": "main",
+    "language": "Python",
+    "description": "MathCode: A Frontier Mathematical Coding Agent"
+  },
+  {
+    "repo": "juntoku9/claude_immigration_attorney",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Claude code environment for laywers"
+  },
+  {
+    "repo": "patoles/agent-flow",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Real-time visualization of Claude Code agent orchestration — see your agents think, branch, and coordinate as they work."
+  },
+  {
+    "repo": "shobhit99/claude-watch",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Control your claude code from your apple watch"
+  },
+  {
+    "repo": "OpenMOSS/MOSS-TTS-Nano",
+    "branch": "main",
+    "language": "Python",
+    "description": "MOSS-TTS-Nano is an open-source multilingual tiny speech generation model from MOSI.AI and the OpenMOSS team. With only 0.1B parameters, it is designed for realtime speech generation, can run directly on CPU without a GPU, and keeps the deployment stack simple enough for local demos, web serving, and lightweight product integration."
+  },
+  {
+    "repo": "JackChen-me/open-multi-agent",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Production-grade multi-agent orchestration framework. Model-agnostic, supports team collaboration, task scheduling, and inter-agent communication."
+  },
+  {
+    "repo": "zhu1090093659/spec_driven_develop",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Cross-platform AI agent skill for spec-driven development: analyze codebases, decompose large  transformations, and track long-running work."
+  },
+  {
+    "repo": "Zfinix/another",
+    "branch": "main",
     "language": "Rust",
-    "description": "A fast CSV command line toolkit written in Rust."
+    "description": "A desktop app for mirroring and controlling Android devices over USB. Built with Tauri, React, and Rust."
   },
   {
-    "repo": "hvardhan878/ghostwork",
+    "repo": "aiming-lab/AutoHarness",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Your personal AI worker. Watches your screen, learns your workflows, automates the repetitive parts. Built on Screenpipe. All local, no cloud, no setup. It gets better every day without you doing anything differently."
+    "language": "Python",
+    "description": "AutoHarness: Automated Harness Engineering for AI Agents"
   },
   {
-    "repo": "lukeed/comptime",
+    "repo": "fjh1997/Linux.do-Accelerator",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "A Zig-inspired build-time evaluation primitive, exposed as Vite and Rolldown plugins"
+    "language": "Rust",
+    "description": "一个原生 Rust 的 linux.do 专属加速器，基于本地 ECH/DoH 处理，支持 CLI + 桌面 GUI。 Native Rust accelerator for linux.do with local ECH/DoH-assisted access, CLI + desktop GUI."
   },
   {
-    "repo": "iebb/mithka",
-    "branch": "master",
-    "language": "Dart",
+    "repo": "m0at/rvllm",
+    "branch": "main",
+    "language": "Rust",
+    "description": "rvLLM: High-performance LLM inference in Rust. Drop-in vLLM replacement."
+  },
+  {
+    "repo": "professor-lee/StoneBadge",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Add a Rotating Stone in your README file."
+  },
+  {
+    "repo": "Pika-Labs/Pika-Skills",
+    "branch": "main",
+    "language": "Python",
     "description": ""
   },
   {
-    "repo": "Textualize/textual",
+    "repo": "freestylefly/wechat-cli",
     "branch": "main",
     "language": "Python",
-    "description": "The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser."
+    "description": "A CLI tool to query your local WeChat data — chat history, contacts, sessions, favorites, and more. Designed for LLM integration."
   },
   {
-    "repo": "boto/boto3",
-    "branch": "develop",
+    "repo": "Zahid275/Clair_Obscur__Expedition_33_Trainer",
+    "branch": "main",
     "language": "Python",
-    "description": "Boto3, an AWS SDK for Python"
+    "description": "Unlimited health, mana, and resources for Clair Obscur: Expedition 33. God mode, infinite items, and max experience. Dominate the turn-based battles."
   },
   {
-    "repo": "tamagui/tamagui",
-    "branch": "master",
+    "repo": "dev-shamsali/Evade_-_Auto-Dodge___ESP",
+    "branch": "main",
+    "language": "Python",
+    "description": "Auto-dodge and ESP for Evade, the 3D nextbots survival game with 8.7 billion visits[reference:24]. Automatically dodge nextbots, see them through walls, and survive every round."
+  },
+  {
+    "repo": "do-md/domd",
+    "branch": "main",
     "language": "TypeScript",
-    "description": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler."
+    "description": ""
   },
   {
-    "repo": "TryHarder-L/NiniMenu",
+    "repo": "VoidSignals/Polymarket-trading-bot",
     "branch": "main",
-    "language": "Go",
-    "description": "一款温馨的情侣家庭每日菜单推荐与食谱管理应用，告别今天吃什么的纠结。"
-  },
-  {
-    "repo": "kubevirt/kubevirt",
-    "branch": "main",
-    "language": "Go",
-    "description": "Kubernetes Virtualization API and runtime in order to define and manage virtual machines."
-  },
-  {
-    "repo": "pedrohcgs/claude-code-my-workflow",
-    "branch": "main",
-    "language": "HTML",
-    "description": "A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols."
-  },
-  {
-    "repo": "buaochatuqa/open-source-games",
-    "branch": "main",
-    "language": "Python",
-    "description": "A list of open source games."
-  },
-  {
-    "repo": "THUDM/CogVLM",
-    "branch": "main",
-    "language": "Python",
-    "description": "a state-of-the-art-level open visual language model | 多模态预训练模型"
-  },
-  {
-    "repo": "sbilly/awesome-security",
-    "branch": "master",
-    "language": "Other",
-    "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security."
+    "language": "JavaScript",
+    "description": "polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot, polymarket trading bot,"
   }
 ]
