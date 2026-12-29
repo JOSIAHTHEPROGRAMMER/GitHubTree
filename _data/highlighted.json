@@ -1,8 +1,8 @@
 {
-  "repo": "racetteisaac67-boop/gta-6-density",
+  "repo": "kolbicz/Cyanide-terminus",
   "branch": "main",
-  "language": "HTML",
-  "description": "GTA 6 Density Mod adjusts open-world density so Vice City feels alive with 300+ vehicles",
-  "stars": 285,
-  "forks": 0
+  "language": "Objective-C",
+  "description": "Private Cyanide 2.0 / Terminus iOS 27 development",
+  "stars": 411,
+  "forks": 93
 }

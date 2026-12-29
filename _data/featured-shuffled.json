@@ -1,146 +1,146 @@
 [
   {
-    "repo": "mediastormDev/dream-to-video-skill",
+    "repo": "tensorflow/tensorflow",
+    "branch": "master",
+    "language": "C++",
+    "description": "An Open Source Machine Learning Framework for Everyone"
+  },
+  {
+    "repo": "rednote-hilab/dots.tts",
     "branch": "main",
     "language": "Python",
-    "description": "AI agent skill that transforms dream descriptions into cinematic videos — auto-generates prompts, submits to Jimeng via browser automation, and downloads finished videos with post-processing effects."
-  },
-  {
-    "repo": "realchendahuang/sub-store-cloudflare",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "一个部署在 Cloudflare Workers 上的订阅聚合与规则配置工具。它把订阅源、节点处理、组合订阅和分流规则模板放在云端，客户端只需要订阅最终生成的链接。"
-  },
-  {
-    "repo": "Zicore/swash",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Swash: a real-time ocean, surf and sand simulation in the browser (three.js, WebGPU)"
-  },
-  {
-    "repo": "TriangleMagistrate/DeepSeek-Claw",
-    "branch": "main",
-    "language": "Shell",
     "description": ""
   },
   {
-    "repo": "HzWeta/Delta-For-Roblox-PC-Edition",
-    "branch": "main",
-    "language": "C++",
-    "description": "Delta For Roblox PC Edition delivers a smooth and optimized Roblox experience on Windows. Enjoy better performance, higher FPS, widescreen support, and enhanced stability while playing your favorite Roblox games on desktop."
+    "repo": "HezaoHezao/poirot",
+    "branch": "master",
+    "language": "Python",
+    "description": "Poirot is a deep research agent kernel built for those who care about how agents are architected."
   },
   {
-    "repo": "vikingmute/better-wechatpay",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "现代化的微信支付 Node.js SDK - ESM、TypeScript、全支付方式支持"
-  },
-  {
-    "repo": "SmartOrder-Systems/polymarket-copy-trading-bot",
+    "repo": "techjarves/Local-AI-Image-Generator",
     "branch": "main",
     "language": "JavaScript",
-    "description": "polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,"
+    "description": "A fully self-contained, offline AI image generation studio for Windows. Runs Stable Diffusion (Safetensors/GGUF) locally with zero manual setup. Auto-configures CUDA for Nvidia GPUs and Vulkan for AMD/Intel Arc cards. Zero system-wide dependencies required."
   },
   {
-    "repo": "Snaplii-Inc/agent-to-merchant-payments",
+    "repo": "Allanlv5324F/Lossless-Scaling-Github",
     "branch": "main",
-    "language": "Python",
-    "description": "Payments are broken for AI agents.  Snaplii unlocks real-world commerce with a safe, tokenized payment layer — powered by 500+ merchant gift cards — and is the only one that actually saves you money (up to 10% per transaction), on top of any existing deals or promotions."
+    "language": "C#",
+    "description": "lossless scaling steam github lsfg frame generation"
   },
   {
-    "repo": "ryan26craf/Hbar-Wallet-Desktop",
-    "branch": "main",
-    "language": "C++",
-    "description": "A secure, open-source desktop wallet for Hedera HBAR cryptocurrency built with C++ and Qt6."
-  },
-  {
-    "repo": "theonlyhennygod/zeroclaw",
-    "branch": "main",
-    "language": "Rust",
-    "description": "claw done right 🦀"
-  },
-  {
-    "repo": "koffuxu/ai-influence-digest",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "ethanjyx/OpenBrand",
+    "repo": "gsd-build/gsd-2",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Extract brand assets (logos, colors, backdrops) from any website; open source alternative to Brand.dev"
+    "description": "A powerful meta-prompting, context engineering and spec-driven development system that enables agents to work for long periods of time autonomously without losing track of the big picture"
   },
   {
-    "repo": "WebAssembly/spec",
+    "repo": "wwe-dog/ppt-image2-editable-rebuild",
     "branch": "main",
-    "language": "WebAssembly",
-    "description": "WebAssembly specification, reference interpreter, and test suite."
+    "language": "Python",
+    "description": "一个基于截图/参考图重建可编辑 PPT 的 Codex skill。先用 image2/imagegen 生成单页视觉参考图，再以局部截图保留复杂插图、图标、地图等视觉资产，同时用 PPT 文本框和形状重建标题、正文、卡片、箭头、标签、结论条等可编辑元素。"
   },
   {
-    "repo": "thcp/stemdeck",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Stemdeck is an AI-powered stem extraction platform for musicians and producers, designed to isolate vocals, drums, bass, piano and guitar  for practice, transcription, remixing, and creative audio workflows through a modern and interactive interface"
-  },
-  {
-    "repo": "Follow-Gabagool22/5min-btc-polymarket-trading-bot",
-    "branch": "main",
-    "language": "Rust",
-    "description": "5min btc polymarket trading bot that is polymarket trading bot that trade in 5 btc market polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
-  },
-  {
-    "repo": "seramo/sni-scanner",
+    "repo": "NikkeTryHard/zerogravity",
     "branch": "main",
     "language": "Shell",
-    "description": "A lightweight Bash tool to scan common CDN ports on a list of IPs and domains."
+    "description": "OpenAI, Anthropic, and Gemini-compatible proxy"
   },
   {
-    "repo": "sdkman/sdkman-cli",
-    "branch": "master",
-    "language": "Gherkin",
-    "description": "The SDKMAN! Command Line Interface"
-  },
-  {
-    "repo": "0xDbgMan/DrvEye",
+    "repo": "cclank/lanshu-awesome-ai-video-kit",
     "branch": "main",
-    "language": "Python",
-    "description": "Static analysis & exploitation-triage toolkit for Windows kernel drivers. Discover IOCTLs, Symbolic Links, and check cert , and Downlaods BYOVD"
+    "language": "HTML",
+    "description": "做企业 AI 视频项目逼出来的工具包 · 411 prompt · 15 模型 · 7 Claude Skill · 14 篇方法论"
   },
   {
-    "repo": "lib/pq",
+    "repo": "jsdom/jsdom",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A JavaScript implementation of various web standards, for use with Node.js"
+  },
+  {
+    "repo": "bitcoin/bitcoin",
     "branch": "master",
+    "language": "C++",
+    "description": "Bitcoin Core integration/staging tree"
+  },
+  {
+    "repo": "eversinc33/MogVMP",
+    "branch": "main",
+    "language": "C++",
+    "description": "Static devirtualizer for VMProtect 3.5. Lifts virtualized code to LLVM using Remill and strips the VM layer through optimization."
+  },
+  {
+    "repo": "MSNightmare/RoguePlanet",
+    "branch": "main",
+    "language": "C++",
+    "description": "RoguePlanet Windows Defender Vulnerability"
+  },
+  {
+    "repo": "helm/helm",
+    "branch": "main",
     "language": "Go",
-    "description": "Go PostgreSQL driver for database/sql"
+    "description": "The Kubernetes Package Manager"
   },
   {
-    "repo": "peteromallet/desloppify",
+    "repo": "IvanSobolev/Neo3dEngine",
     "branch": "main",
+    "language": "C#",
+    "description": "A minimalist CPU-based 3D console engine in C# (.NET 8) built from scratch. Features Raycasting/Raytracing, dynamic lighting & shadows, .obj loader, and custom TCP-based multiplayer with real-time chat. No external graphics APIs."
+  },
+  {
+    "repo": "Xuanwo/xurl",
+    "branch": "main",
+    "language": "Rust",
+    "description": "xURL: Client for AI Agents URLs"
+  },
+  {
+    "repo": "binhanchen25-arch/agent_plus",
+    "branch": "master",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "louisedesadeleer/clipify",
-    "branch": "main",
-    "language": "Python",
-    "description": "Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 with face-tracking, and burn opus-style captions."
-  },
-  {
-    "repo": "TitanFlow-Systems/best-of-algorithmic-trading",
+    "repo": "VtrAha/bybit-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "best-of algorithmic trading quant finance crypto bots frameworks APIs TA indicators libraries Freqtrade Hummingbot OctoBot Jesse Zipline backtrader CCXT Lean StockSharp Python Node Rust Go TypeScript C# Java forex stocks derivatives polymarket prediction-markets courses books YouTube Telegram communities fintech opensource weekly ranked star-score"
+    "description": "Bybit trading bot, perpetual trading bot, Bybit automated futures bot, USDT linear perp cryptocurrency trading bot Bybit V5 crypto bot automated, Bybit trading bot, perpetual trading bot, Bybit automated futures bot, USDT linear perp cryptocurrency trading bot Bybit V5 crypto bot automated,"
   },
   {
-    "repo": "ajavadinezhad/zyrln",
+    "repo": "Unicornronote/Microsoft-Office-Activated",
     "branch": "main",
-    "language": "Go",
-    "description": "Domain-fronting relay that routes traffic through Google infrastructure to bypass DPI-based censorship,  Android VPN    app + desktop proxy"
+    "language": "C++",
+    "description": "📊 Microsoft Office Professional Edition — Complete Productivity & Document Management Suite for Windows (2026)"
   },
   {
-    "repo": "liuwei283/RealWonder",
+    "repo": "remix-run/remix",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Build Better Websites. Create modern, resilient user experiences with web fundamentals."
+  },
+  {
+    "repo": "ClaudioDrews/memory-os",
     "branch": "main",
     "language": "Python",
-    "description": "Real-Time Physical Action-Conditioned Video Generation"
+    "description": "A 7-layer memory operating system for Hermes Agent — persistent memory with Qdrant, structured facts, fabric recall, auto-curated wiki, and surgical context injection. Runs locally, any LLM provider."
+  },
+  {
+    "repo": "ace-trump-tech/DeltaForce-OBS-Locker",
+    "branch": "main",
+    "language": "Python",
+    "description": "三角洲行动OBS锁头插件 – 基于OBS渲染注入的智能锁头辅助，支持QQ音乐/网易云联精准骨骼识别、平滑自瞄、压枪抑制，稳定过检，提升击杀效率。动加载。DeltaForce OBS Lockhead Plugin – Smart aim assist via OBS injection, supports QQ Music/NetEase Cloud integration. Bone recognition, smooth aimbot, recoil control, stable anti-cheat bypass."
+  },
+  {
+    "repo": "dazzyddos/lsawhisper-bof",
+    "branch": "main",
+    "language": "C",
+    "description": "A Beacon Object File (BOF) that talks directly to Windows authentication packages through the LSA untrusted/trusted client interface, without touching LSASS process memory."
+  },
+  {
+    "repo": "iigxdehuli/Network_Speed_Test___Monitor",
+    "branch": "main",
+    "language": "Python",
+    "description": "Monitor internet speed, ping, and packet loss in real-time. Test download/upload, monitor latency, detect packet loss, and save results. Troubleshoot your network."
   }
 ]
