@@ -1,146 +1,146 @@
 [
   {
-    "repo": "NVlabs/cutile-rs",
+    "repo": "triangkas/DBD-AutoGrind-Trainer-2026-Max",
     "branch": "main",
-    "language": "Rust",
-    "description": "cuTile Rust provides a safe, tile-based kernel programming DSL for the Rust programming language. It features a safe host-side API for passing tensors to asynchronously executed kernel functions."
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Max edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
   },
   {
-    "repo": "murasamelabo/how-ad-works",
+    "repo": "lopopolo/harness-engineering",
+    "branch": "trunk",
+    "language": "Python",
+    "description": "Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering"
+  },
+  {
+    "repo": "krea-ai/krea-2",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official inference code for Krea 2"
+  },
+  {
+    "repo": "fcompc4/ecommerce-kushi",
     "branch": "main",
     "language": "JavaScript",
-    "description": "How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント"
+    "description": "E-commerce roupa"
   },
   {
-    "repo": "vuciv/artblock",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Every ad on the internet, replaced with fine art from public museum and NASA collections."
-  },
-  {
-    "repo": "kdeldycke/awesome-falsehood",
-    "branch": "master",
-    "language": "Other",
-    "description": "😱 Falsehoods Programmers Believe in"
-  },
-  {
-    "repo": "supermemoryai/openclaw-supermemory",
+    "repo": "newideas99/open-dungeon",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Supermemory allows Clawdbot / Molt bot to have PERFECT memory and recall for their own personal agent."
+    "description": "Open Dungeon — the first easy-to-use, fully local AI roleplay app. Story and inline scene images generated 100% on your machine (Gemma 4 QAT via Ollama(and others) + FLUX). No accounts, no API keys, no cloud."
   },
   {
-    "repo": "evanphi7/lighthouse-router",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Off-chain DEX route discovery on Solana — pool decoders, multi-hop quoting, and arbitrage cycle detection"
-  },
-  {
-    "repo": "zju3dv/Scal3R",
+    "repo": "viitor-ai/viitor-voice-nar",
     "branch": "main",
     "language": "Python",
-    "description": "[CVPR 2026 (Highlight)] Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction"
+    "description": ""
   },
   {
-    "repo": "cnitlrt/AutoTeam",
-    "branch": "dev",
-    "language": "Python",
-    "description": "ChatGPT Team 账号自动轮转管理 - Codex 额度监控、自动换号、CPA 认证同步"
-  },
-  {
-    "repo": "mtdvio/every-programmer-should-know",
-    "branch": "master",
-    "language": "Other",
-    "description": "A collection of (mostly) technical things every software developer should know about"
-  },
-  {
-    "repo": "JaredStewart/coderlm",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Tree-sitter-powered code indexing server that gives LLM agents precise, on-demand access to symbols, implementations, callers, tests, and grep across multi-language projects - so they explore codebases through targeted queries instead of loading everything into context."
-  },
-  {
-    "repo": "Yu9191/sub-store-workers",
+    "repo": "ForgetMeAI/FreeDeepseekAPI",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Sub-Store 后端 Cloudflare Workers/Pages 移植版"
+    "description": "Локальный API-прокси для DeepSeek Web Chat с поддержкой OpenAI/Anthropic API, streaming, tool calling, Responses API и Open WebUI"
   },
   {
-    "repo": "memovai/mimiclaw",
-    "branch": "main",
-    "language": "C",
-    "description": "MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS.😗Local-first memory. Shareable. Portable. Privacy-first."
-  },
-  {
-    "repo": "iCHAIT/awesome-macOS",
-    "branch": "master",
-    "language": "Other",
-    "description": " A curated list of awesome applications, softwares, tools and shiny things for macOS."
-  },
-  {
-    "repo": "sorrycc/awesome-javascript",
-    "branch": "master",
-    "language": "Other",
-    "description": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things."
-  },
-  {
-    "repo": "tashfeenahmed/freellmapi",
+    "repo": "valkor-ai/loom",
     "branch": "main",
     "language": "TypeScript",
-    "description": "OpenAI-compatible proxy that aggregates free-tier keys from ~14 AI providers with automatic failover. For personal experimentation only."
+    "description": "An open delivery harness that turns Claude Code, Codex, OpenCode, and other coding agents into repeatable software delivery systems."
   },
   {
-    "repo": "Fenng/Tech-Doc-Style-Chinese",
+    "repo": "alicankiraz1/CodexQB",
     "branch": "main",
     "language": "Python",
-    "description": "Yet another reusable writing skill for Chinese technical documentation and product copy."
+    "description": "CodexQB is a Codex plugin for evidence-backed repo comprehension, planning, QA audit, and gated implementation handoffs."
   },
   {
-    "repo": "antirez/qwen-asr",
+    "repo": "alkhudarigroupuae/PumpFun-Trainer_V1",
     "branch": "main",
-    "language": "C",
-    "description": "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models"
+    "language": "Python",
+    "description": "An advanced AI‑driven trading utility for Solana meme‑coins, featuring sniper, auto‑sell, MEV protection, multi‑wallet, alerts, and price monitoring."
   },
   {
-    "repo": "boostorg/boost",
-    "branch": "master",
-    "language": "HTML",
-    "description": "Super-project for modularized Boost"
+    "repo": "tryOpenRAM/OpenRAM",
+    "branch": "main",
+    "language": "Vue",
+    "description": ""
   },
   {
-    "repo": "LeCoupa/awesome-cheatsheets",
-    "branch": "master",
+    "repo": "NagaaSaketh/Pet-Simulator-99-Auto-Farm-Trainer-2026-Nitro",
+    "branch": "main",
+    "language": "Python",
+    "description": "Boost your Pet Simulator 99 progress with the Nitro trainer. Auto-farm, auto-hatch, instant break, and League auto-grind – all in one sleek GUI. Works with the June 2026 update."
+  },
+  {
+    "repo": "khwarij/DBD-AutoGrind-Trainer-2026-Mega",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Mega edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "winsznx/theeleven",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Eleven autonomous AI agents open live football prop markets on X Layer — custom Uniswap v4 hook, gasless USDT0 staking."
+  },
+  {
+    "repo": "FlavioAdamo/openfit",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Desktop dashboard and Codex-powered assistant for Fitbit data"
+  },
+  {
+    "repo": "LiteLLM-Labs/litellm-rust",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A minimal Rust gateway built for coding agents (LiteLLM-Compatible)"
+  },
+  {
+    "repo": "halfof8/patterngen-oss",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "Andrewmudhasi/delta-exec",
+    "branch": "main",
+    "language": "C#",
+    "description": "delta exec roblox exploit android apk pc exploit scripting tool luau script hub mobile key system client pc gaming gameplay utility bypass script"
+  },
+  {
+    "repo": "joeseesun/qiaomu-artist-style",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "konbakuyomu/smartsearch",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "DepthFirstDisclosures/Nginx-Rift",
+    "branch": "main",
+    "language": "Python",
+    "description": "exploit for CVE-2026-42945"
+  },
+  {
+    "repo": "LUPUL64348/NTE-cheat",
+    "branch": "main",
+    "language": "C#",
+    "description": "nte Neverness To Everness cheat download pc auto fish ray tracing bot teleport esp speedhack  macro script unlocker config windows 11"
+  },
+  {
+    "repo": "mila89/polymarket-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot bot"
+  },
+  {
+    "repo": "goehou/tabbit-toy",
+    "branch": "main",
     "language": "JavaScript",
-    "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file."
-  },
-  {
-    "repo": "Nareshkkkk/Lossless-Scaling-LSFG",
-    "branch": "main",
-    "language": "C++",
-    "description": "Download Lossless Scaling — Windows tool for upscaling and frame generation with LSFG and integer scaling. Helps achieve sharper visuals and smoother gameplay in games and applications."
-  },
-  {
-    "repo": "CITGuru/openduck",
-    "branch": "main",
-    "language": "C++",
-    "description": "Distributed DuckDB - dual execution and differential storage"
-  },
-  {
-    "repo": "AlphaBrainGroup/AlphaBrain",
-    "branch": "main",
-    "language": "Python",
-    "description": "The Comprehensive Toolkit for Embodied AI Models"
-  },
-  {
-    "repo": "agarrharr/awesome-cli-apps",
-    "branch": "main",
-    "language": "Shell",
-    "description": "🖥 📊 🕹 🛠 A curated list of command line apps"
-  },
-  {
-    "repo": "tiimgreen/github-cheat-sheet",
-    "branch": "master",
-    "language": "Other",
-    "description": "A list of cool features of Git and GitHub."
+    "description": "这是一个基于tabbit的研究包，可以转化成OAI格式出来，同时增加了会员认证功能和一键提取cookie的浏览器拓展，方便快速本地快速使用claude gpt等模型"
   }
 ]
