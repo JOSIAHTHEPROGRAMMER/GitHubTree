@@ -1,146 +1,146 @@
 [
   {
-    "repo": "triangkas/DBD-AutoGrind-Trainer-2026-Max",
+    "repo": "mediastormDev/dream-to-video-skill",
     "branch": "main",
     "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Max edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+    "description": "AI agent skill that transforms dream descriptions into cinematic videos — auto-generates prompts, submits to Jimeng via browser automation, and downloads finished videos with post-processing effects."
   },
   {
-    "repo": "lopopolo/harness-engineering",
-    "branch": "trunk",
-    "language": "Python",
-    "description": "Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering"
-  },
-  {
-    "repo": "krea-ai/krea-2",
+    "repo": "realchendahuang/sub-store-cloudflare",
     "branch": "main",
-    "language": "Python",
-    "description": "Official inference code for Krea 2"
+    "language": "TypeScript",
+    "description": "一个部署在 Cloudflare Workers 上的订阅聚合与规则配置工具。它把订阅源、节点处理、组合订阅和分流规则模板放在云端，客户端只需要订阅最终生成的链接。"
   },
   {
-    "repo": "fcompc4/ecommerce-kushi",
+    "repo": "Zicore/swash",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Swash: a real-time ocean, surf and sand simulation in the browser (three.js, WebGPU)"
+  },
+  {
+    "repo": "TriangleMagistrate/DeepSeek-Claw",
+    "branch": "main",
+    "language": "Shell",
+    "description": ""
+  },
+  {
+    "repo": "HzWeta/Delta-For-Roblox-PC-Edition",
+    "branch": "main",
+    "language": "C++",
+    "description": "Delta For Roblox PC Edition delivers a smooth and optimized Roblox experience on Windows. Enjoy better performance, higher FPS, widescreen support, and enhanced stability while playing your favorite Roblox games on desktop."
+  },
+  {
+    "repo": "vikingmute/better-wechatpay",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "现代化的微信支付 Node.js SDK - ESM、TypeScript、全支付方式支持"
+  },
+  {
+    "repo": "SmartOrder-Systems/polymarket-copy-trading-bot",
     "branch": "main",
     "language": "JavaScript",
-    "description": "E-commerce roupa"
+    "description": "polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,polymarket trading bot,polymarket copy trading bot,"
   },
   {
-    "repo": "newideas99/open-dungeon",
+    "repo": "Snaplii-Inc/agent-to-merchant-payments",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Open Dungeon — the first easy-to-use, fully local AI roleplay app. Story and inline scene images generated 100% on your machine (Gemma 4 QAT via Ollama(and others) + FLUX). No accounts, no API keys, no cloud."
+    "language": "Python",
+    "description": "Payments are broken for AI agents.  Snaplii unlocks real-world commerce with a safe, tokenized payment layer — powered by 500+ merchant gift cards — and is the only one that actually saves you money (up to 10% per transaction), on top of any existing deals or promotions."
   },
   {
-    "repo": "viitor-ai/viitor-voice-nar",
+    "repo": "ryan26craf/Hbar-Wallet-Desktop",
+    "branch": "main",
+    "language": "C++",
+    "description": "A secure, open-source desktop wallet for Hedera HBAR cryptocurrency built with C++ and Qt6."
+  },
+  {
+    "repo": "theonlyhennygod/zeroclaw",
+    "branch": "main",
+    "language": "Rust",
+    "description": "claw done right 🦀"
+  },
+  {
+    "repo": "koffuxu/ai-influence-digest",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "ForgetMeAI/FreeDeepseekAPI",
+    "repo": "ethanjyx/OpenBrand",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Extract brand assets (logos, colors, backdrops) from any website; open source alternative to Brand.dev"
+  },
+  {
+    "repo": "WebAssembly/spec",
+    "branch": "main",
+    "language": "WebAssembly",
+    "description": "WebAssembly specification, reference interpreter, and test suite."
+  },
+  {
+    "repo": "thcp/stemdeck",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Локальный API-прокси для DeepSeek Web Chat с поддержкой OpenAI/Anthropic API, streaming, tool calling, Responses API и Open WebUI"
+    "description": "Stemdeck is an AI-powered stem extraction platform for musicians and producers, designed to isolate vocals, drums, bass, piano and guitar  for practice, transcription, remixing, and creative audio workflows through a modern and interactive interface"
   },
   {
-    "repo": "valkor-ai/loom",
+    "repo": "Follow-Gabagool22/5min-btc-polymarket-trading-bot",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "An open delivery harness that turns Claude Code, Codex, OpenCode, and other coding agents into repeatable software delivery systems."
+    "language": "Rust",
+    "description": "5min btc polymarket trading bot that is polymarket trading bot that trade in 5 btc market polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot"
   },
   {
-    "repo": "alicankiraz1/CodexQB",
+    "repo": "seramo/sni-scanner",
     "branch": "main",
-    "language": "Python",
-    "description": "CodexQB is a Codex plugin for evidence-backed repo comprehension, planning, QA audit, and gated implementation handoffs."
+    "language": "Shell",
+    "description": "A lightweight Bash tool to scan common CDN ports on a list of IPs and domains."
   },
   {
-    "repo": "alkhudarigroupuae/PumpFun-Trainer_V1",
-    "branch": "main",
-    "language": "Python",
-    "description": "An advanced AI‑driven trading utility for Solana meme‑coins, featuring sniper, auto‑sell, MEV protection, multi‑wallet, alerts, and price monitoring."
+    "repo": "sdkman/sdkman-cli",
+    "branch": "master",
+    "language": "Gherkin",
+    "description": "The SDKMAN! Command Line Interface"
   },
   {
-    "repo": "tryOpenRAM/OpenRAM",
-    "branch": "main",
-    "language": "Vue",
-    "description": ""
-  },
-  {
-    "repo": "NagaaSaketh/Pet-Simulator-99-Auto-Farm-Trainer-2026-Nitro",
+    "repo": "0xDbgMan/DrvEye",
     "branch": "main",
     "language": "Python",
-    "description": "Boost your Pet Simulator 99 progress with the Nitro trainer. Auto-farm, auto-hatch, instant break, and League auto-grind – all in one sleek GUI. Works with the June 2026 update."
+    "description": "Static analysis & exploitation-triage toolkit for Windows kernel drivers. Discover IOCTLs, Symbolic Links, and check cert , and Downlaods BYOVD"
   },
   {
-    "repo": "khwarij/DBD-AutoGrind-Trainer-2026-Mega",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Mega edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+    "repo": "lib/pq",
+    "branch": "master",
+    "language": "Go",
+    "description": "Go PostgreSQL driver for database/sql"
   },
   {
-    "repo": "winsznx/theeleven",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Eleven autonomous AI agents open live football prop markets on X Layer — custom Uniswap v4 hook, gasless USDT0 staking."
-  },
-  {
-    "repo": "FlavioAdamo/openfit",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Desktop dashboard and Codex-powered assistant for Fitbit data"
-  },
-  {
-    "repo": "LiteLLM-Labs/litellm-rust",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A minimal Rust gateway built for coding agents (LiteLLM-Compatible)"
-  },
-  {
-    "repo": "halfof8/patterngen-oss",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "Andrewmudhasi/delta-exec",
-    "branch": "main",
-    "language": "C#",
-    "description": "delta exec roblox exploit android apk pc exploit scripting tool luau script hub mobile key system client pc gaming gameplay utility bypass script"
-  },
-  {
-    "repo": "joeseesun/qiaomu-artist-style",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "konbakuyomu/smartsearch",
+    "repo": "peteromallet/desloppify",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "DepthFirstDisclosures/Nginx-Rift",
+    "repo": "louisedesadeleer/clipify",
     "branch": "main",
     "language": "Python",
-    "description": "exploit for CVE-2026-42945"
+    "description": "Claude Code skill: turn long videos into social-ready clips. Auto-find funny moments, cut, reframe to 9:16 with face-tracking, and burn opus-style captions."
   },
   {
-    "repo": "LUPUL64348/NTE-cheat",
-    "branch": "main",
-    "language": "C#",
-    "description": "nte Neverness To Everness cheat download pc auto fish ray tracing bot teleport esp speedhack  macro script unlocker config windows 11"
-  },
-  {
-    "repo": "mila89/polymarket-trading-bot",
+    "repo": "TitanFlow-Systems/best-of-algorithmic-trading",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot bot"
+    "description": "best-of algorithmic trading quant finance crypto bots frameworks APIs TA indicators libraries Freqtrade Hummingbot OctoBot Jesse Zipline backtrader CCXT Lean StockSharp Python Node Rust Go TypeScript C# Java forex stocks derivatives polymarket prediction-markets courses books YouTube Telegram communities fintech opensource weekly ranked star-score"
   },
   {
-    "repo": "goehou/tabbit-toy",
+    "repo": "ajavadinezhad/zyrln",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "这是一个基于tabbit的研究包，可以转化成OAI格式出来，同时增加了会员认证功能和一键提取cookie的浏览器拓展，方便快速本地快速使用claude gpt等模型"
+    "language": "Go",
+    "description": "Domain-fronting relay that routes traffic through Google infrastructure to bypass DPI-based censorship,  Android VPN    app + desktop proxy"
+  },
+  {
+    "repo": "liuwei283/RealWonder",
+    "branch": "main",
+    "language": "Python",
+    "description": "Real-Time Physical Action-Conditioned Video Generation"
   }
 ]
