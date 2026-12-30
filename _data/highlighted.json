@@ -1,8 +1,8 @@
 {
-  "repo": "kolbicz/Cyanide-terminus",
+  "repo": "kingadan535-ux/grow-a-garden-script",
   "branch": "main",
-  "language": "Objective-C",
-  "description": "Private Cyanide 2.0 / Terminus iOS 27 development",
-  "stars": 411,
-  "forks": 93
+  "language": "HTML",
+  "description": "Automate planting, harvesting, and selling crops with Grow A Garden Script",
+  "stars": 284,
+  "forks": 0
 }
