@@ -1,146 +1,146 @@
 [
   {
-    "repo": "ED-MODESTO/polymarket-copy-trading-bot",
+    "repo": "edgarsimmons73/stable-cascade-stage-c-webui",
+    "branch": "main",
+    "language": "Python",
+    "description": "Stable Cascade: stage c lite.safetensors — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.7.6)."
+  },
+  {
+    "repo": "OpenSquilla/opensquilla",
+    "branch": "main",
+    "language": "Python",
+    "description": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density"
+  },
+  {
+    "repo": "uber-go/zap",
     "branch": "master",
-    "language": "TypeScript",
-    "description": "polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt copy trading bot, polymarekt trading bot, polymarekt trading bot, polymarekt trading bot polymarekt trading"
+    "language": "Go",
+    "description": "Blazing fast, structured, leveled logging in Go."
   },
   {
-    "repo": "HJCheng0602/nanoPD",
-    "branch": "main",
-    "language": "Python",
-    "description": "A from-scratch Prefill/Decode disaggregation inference engine for LLMs"
-  },
-  {
-    "repo": "OpenCV/opencv_contrib",
-    "branch": "4.x",
-    "language": "C++",
-    "description": "Repository for OpenCV's extra modules"
-  },
-  {
-    "repo": "NVIDIA/NeMo",
-    "branch": "main",
-    "language": "Python",
-    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)"
-  },
-  {
-    "repo": "neroundimasamp64/Stabilized-Internet-Connection",
-    "branch": "main",
-    "language": "C++",
-    "description": "Full Version Accelerator with Lifetime Integration & High-Speed Unlocking."
-  },
-  {
-    "repo": "pmndrs/zustand",
+    "repo": "molefrog/skills",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🐻 Bear necessities for state management in React"
+    "description": "❈ Claude skill for generating high-quality PDFs using react-pdf"
   },
   {
-    "repo": "emotion-js/emotion",
+    "repo": "keephq/keep",
+    "branch": "main",
+    "language": "Python",
+    "description": "The open-source AIOps and alert management platform"
+  },
+  {
+    "repo": "stanford-oval/storm",
+    "branch": "main",
+    "language": "Python",
+    "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations."
+  },
+  {
+    "repo": "pedrohcgs/claude-code-my-workflow",
+    "branch": "main",
+    "language": "HTML",
+    "description": "A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols."
+  },
+  {
+    "repo": "tqdm/tqdm",
+    "branch": "master",
+    "language": "Python",
+    "description": ":zap: A Fast, Extensible Progress Bar for Python and CLI"
+  },
+  {
+    "repo": "chalk/chalk",
     "branch": "main",
     "language": "JavaScript",
-    "description": "👩‍🎤 CSS-in-JS library designed for high performance style composition"
+    "description": "🖍 Terminal string styling done right"
   },
   {
-    "repo": "psf/black",
-    "branch": "main",
-    "language": "Python",
-    "description": "The uncompromising Python code formatter"
-  },
-  {
-    "repo": "dev-protocol/Polymarket-Trading-Bot-with-Synth-AI",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot Polymarket Trading Bot"
-  },
-  {
-    "repo": "ultrmgns/claude-private",
+    "repo": "nektos/act",
     "branch": "master",
-    "language": "Python",
-    "description": "Claude Code without any telemetry - the perfect cli to combo with CCR"
+    "language": "Go",
+    "description": "Run your GitHub Actions locally 🚀"
   },
   {
-    "repo": "opaxial/CVE-2026-9830",
+    "repo": "gluon-framework/gluon",
     "branch": "main",
-    "language": "Python",
-    "description": "CVE-2026-9830 Proof of Concept"
-  },
-  {
-    "repo": "ShunsukeHayashi/agent-skill-bus",
-    "branch": "master",
     "language": "JavaScript",
-    "description": "The missing runtime for Agent Skills — health monitoring, self-improvement, and dependency management for any AI agent framework. Zero dependencies."
+    "description": "A new framework for creating desktop apps from websites, using system installed browsers and NodeJS"
   },
   {
-    "repo": "aleishawei1983/Seed-Generator",
-    "branch": "main",
-    "language": "Python",
-    "description": "Professional BIP-39 Seed & HD Wallet Toolkit with 12–24 word mnemonics, checksum validation, BIP-44/49/84 derivation, and multi-chain support (BTC, ETH, SOL, LTC, DOGE, ADA, DOT, AVAX, ATOM, XRP, TRX). Features offline CSPRNG, PBKDF2-HMAC-SHA512, AES-256-GCM encryption, wallet recovery, CSV/JSON export, and custom derivation paths."
-  },
-  {
-    "repo": "iCHAIT/awesome-macOS",
+    "repo": "jesseduffield/lazydocker",
     "branch": "master",
-    "language": "Other",
-    "description": " A curated list of awesome applications, softwares, tools and shiny things for macOS."
+    "language": "Go",
+    "description": "The lazier way to manage everything docker"
   },
   {
-    "repo": "rohitg00/ai-engineering-from-scratch",
+    "repo": "dayflow-js/BlossomColorPicker",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A beautiful, blooming color picker component build by Tailwind for Web.     🌟 If you like it, give it a star :)"
+  },
+  {
+    "repo": "aeromomo/claw-compactor",
     "branch": "main",
     "language": "Python",
-    "description": "Learn it. Build it. Ship it for others."
+    "description": "🦞 Claw Compactor — The 98% Crusher. Cut your AI agent token spend in half with 5 layered compression techniques."
   },
   {
-    "repo": "win4r/ClawTeam-OpenClaw",
+    "repo": "Lucent-Snow/style-extractor",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "一个能够提取最大化提取网页风格的skill"
+  },
+  {
+    "repo": "fabriciotrinndade/ats-resume-generator-html",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Generate ATS-friendly resumes using structured JSON and HTML"
+  },
+  {
+    "repo": "xstongxue/best-skills",
     "branch": "main",
     "language": "Python",
-    "description": "ClawTeam fork fully adapted for OpenClaw — multi-agent swarm coordination with OpenClaw as the default agent"
+    "description": "通用高质量 Skills 合集🔥"
   },
   {
-    "repo": "victorsosaMx/vsWaybar-Studio",
+    "repo": "onnx/onnx",
     "branch": "main",
     "language": "Python",
-    "description": "Visual editor for Waybar — build, style and preview your bar in real time (GTK + Python)"
+    "description": "Open standard for machine learning interoperability"
   },
   {
-    "repo": "airbnb/lottie-ios",
+    "repo": "shuyu-labs/BigBanana-AI-Director",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
+  },
+  {
+    "repo": "bowang-lab/EchoJEPA",
+    "branch": "main",
+    "language": "Python",
+    "description": "Joint-embedding predictive architectures (JEPAs) for medical video."
+  },
+  {
+    "repo": "flutter/flutter",
     "branch": "master",
-    "language": "Swift",
-    "description": "An iOS library to natively render After Effects vector animations"
+    "language": "Dart",
+    "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
   },
   {
-    "repo": "VexedWilosn/AetherSwap",
+    "repo": "nhost/nhost",
     "branch": "main",
-    "language": "Python",
-    "description": "⚗️ AetherSwap：全自动、零代码配置的 Steam 低价余额助手。提供现代化可视化 Web 控制台，基于数学模型智能选品，实现从买入到全自动上架的无人值守交易。"
+    "language": "TypeScript",
+    "description": "The Open Source Firebase Alternative with GraphQL."
   },
   {
-    "repo": "raspberrypi/documentation",
-    "branch": "master",
-    "language": "Python",
-    "description": "The official documentation for Raspberry Pi computers and microcontrollers"
-  },
-  {
-    "repo": "BruceLanLan/bruceblue-ghostty-config",
+    "repo": "cilium/hubble",
     "branch": "main",
     "language": "Makefile",
-    "description": "我的Ghostty终极配置 - Claude最佳伴侣（零报错版）"
+    "description": "Hubble - Network, Service & Security Observability for Kubernetes using eBPF"
   },
   {
-    "repo": "samber/cc-skills-golang",
+    "repo": "FireRedTeam/FireRed-OpenStoryline",
     "branch": "main",
-    "language": "Go",
-    "description": "🧑‍🎨 A collection of Golang agentic skills that works"
-  },
-  {
-    "repo": "SamNet-dev/conduit-manager",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A powerful, one-click management tool for Psiphon Conduit nodes. Simplifies deployment, automation, and real-time monitoring on any Linux distribution"
-  },
-  {
-    "repo": "qiuzhi2046/Qclaw",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "不用命令行，小白也能轻松玩转 OpenClaw"
+    "language": "Python",
+    "description": ""
   }
 ]
