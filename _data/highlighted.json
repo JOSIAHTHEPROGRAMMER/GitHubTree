@@ -1,8 +1,8 @@
 {
-  "repo": "Alanzera725/palworld-respocket-aio-soft",
-  "branch": "main",
-  "language": "HTML",
-  "description": "Track rare Pals rarity and check health and stamina in Palworld AIO Software.",
-  "stars": 285,
-  "forks": 0
+  "repo": "andrewtdiz/anime-meadow",
+  "branch": "mainline",
+  "language": "TypeScript",
+  "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
+  "stars": 299,
+  "forks": 40
 }

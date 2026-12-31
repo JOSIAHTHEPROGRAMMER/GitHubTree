@@ -1,146 +1,146 @@
 [
   {
-    "repo": "edgarsimmons73/stable-cascade-stage-c-webui",
-    "branch": "main",
-    "language": "Python",
-    "description": "Stable Cascade: stage c lite.safetensors — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.7.6)."
-  },
-  {
-    "repo": "OpenSquilla/opensquilla",
-    "branch": "main",
-    "language": "Python",
-    "description": "OpenSquilla — Token-Efficient AI Agent with same budget, higher intelligence density"
-  },
-  {
-    "repo": "uber-go/zap",
-    "branch": "master",
-    "language": "Go",
-    "description": "Blazing fast, structured, leveled logging in Go."
-  },
-  {
-    "repo": "molefrog/skills",
+    "repo": "tldraw/tldraw",
     "branch": "main",
     "language": "TypeScript",
-    "description": "❈ Claude skill for generating high-quality PDFs using react-pdf"
+    "description": "very good whiteboard infinite canvas SDK"
   },
   {
-    "repo": "keephq/keep",
+    "repo": "gajus/zod-compiler",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Compile Zod schemas into zero-overhead validation functions at build time. Works with Vite, webpack, esbuild, Rollup, etc"
+  },
+  {
+    "repo": "hashicorp/nomad",
+    "branch": "main",
+    "language": "Go",
+    "description": "Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations."
+  },
+  {
+    "repo": "saad-vu4/fastcopy-5-pro",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Fastcopy 5 Pro for Windows 10/11. Copies and moves huge files and folders between drives, verifies each transfer and resumes interrupted jobs, so backups and drive migrations finish faster and without errors."
+  },
+  {
+    "repo": "biheto/DevAgent-Studio",
     "branch": "main",
     "language": "Python",
-    "description": "The open-source AIOps and alert management platform"
+    "description": "面向开发者的多智能体任务工作站"
   },
   {
-    "repo": "stanford-oval/storm",
+    "repo": "MSNightmare/GreenSection",
+    "branch": "main",
+    "language": "C++",
+    "description": "Nvidia GreenSection Memory Corruption 0day vulnerability"
+  },
+  {
+    "repo": "MddIdd/mdd-sim-gateway",
     "branch": "main",
     "language": "Python",
-    "description": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations."
+    "description": "Self-hosted multi-SIM communication gateway with public-edition safeguards"
   },
   {
-    "repo": "pedrohcgs/claude-code-my-workflow",
+    "repo": "JohnHeibel/PDoomVideo",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Source code for the Claude Opus 5.5 music video for I'm Upping My P(doom)"
+  },
+  {
+    "repo": "MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark-TensorFold",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Qwen3.8 Flash Next on one DGX Spark (TensorFold)"
+  },
+  {
+    "repo": "ashleydarosa/CC-Checker-Validator-Generator",
+    "branch": "main",
+    "language": "Python",
+    "description": "Python CLI toolkit for payment QA: generate and validate synthetic Luhn-valid card numbers by brand, BIN, or custom pattern. Supports Visa, Mastercard, Amex, Discover and more, plus BIN/IIN lookup, expiry/CVV checks, bulk validation, masking, and TXT/CSV/JSON export. Offline and cross-platform."
+  },
+  {
+    "repo": "blixvip/NullMotion",
     "branch": "main",
     "language": "HTML",
-    "description": "A ready-to-fork Claude Code template for academics using LaTeX/Beamer + R. Multi-agent review, quality gates, adversarial QA, and replication protocols."
+    "description": "Launch-film preview: a finished motion-graphics ad over the black-and-white HyperFrames drafts it grew from, with frame-accurate MP4 export."
   },
   {
-    "repo": "tqdm/tqdm",
-    "branch": "master",
-    "language": "Python",
-    "description": ":zap: A Fast, Extensible Progress Bar for Python and CLI"
-  },
-  {
-    "repo": "chalk/chalk",
+    "repo": "BricklayerSurmount/DockForge",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "🖍 Terminal string styling done right"
+    "language": "Rust",
+    "description": "Flexible dock and panel layout system for desktop apps"
   },
   {
-    "repo": "nektos/act",
-    "branch": "master",
-    "language": "Go",
-    "description": "Run your GitHub Actions locally 🚀"
-  },
-  {
-    "repo": "gluon-framework/gluon",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A new framework for creating desktop apps from websites, using system installed browsers and NodeJS"
-  },
-  {
-    "repo": "jesseduffield/lazydocker",
-    "branch": "master",
-    "language": "Go",
-    "description": "The lazier way to manage everything docker"
-  },
-  {
-    "repo": "dayflow-js/BlossomColorPicker",
+    "repo": "sandbaseai/managed-agents",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A beautiful, blooming color picker component build by Tailwind for Web.     🌟 If you like it, give it a star :)"
+    "description": "Open-source CMA-compatible agent runtime. Run multi-agent systems locally with any model (Ollama/vLLM/Claude/GPT), MCP tools, scenario templates, and a beautiful dashboard. One command start. Built for enterprise teams."
   },
   {
-    "repo": "aeromomo/claw-compactor",
-    "branch": "main",
-    "language": "Python",
-    "description": "🦞 Claw Compactor — The 98% Crusher. Cut your AI agent token spend in half with 5 layered compression techniques."
-  },
-  {
-    "repo": "Lucent-Snow/style-extractor",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "一个能够提取最大化提取网页风格的skill"
-  },
-  {
-    "repo": "fabriciotrinndade/ats-resume-generator-html",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Generate ATS-friendly resumes using structured JSON and HTML"
-  },
-  {
-    "repo": "xstongxue/best-skills",
-    "branch": "main",
-    "language": "Python",
-    "description": "通用高质量 Skills 合集🔥"
-  },
-  {
-    "repo": "onnx/onnx",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open standard for machine learning interoperability"
-  },
-  {
-    "repo": "shuyu-labs/BigBanana-AI-Director",
+    "repo": "bowenliang123/dsh-context",
     "branch": "main",
     "language": "TypeScript",
-    "description": "BigBanana AI Director是一个 AI 一站式短剧/漫剧平台，面向创作者，实现从灵感到成片的高效生产。  它摇弃了传统的“抽卡式”生成，采用 Script-to-Asset-to-Keyframe 的工业化工作流。实现 “一句话生成完整短剧，从剧本到成片全自动化”，同时精准控制角色一致性、场景连续性与镜头运动。"
+    "description": "Best DeepSeek Harness plugin for context insight and management, with context dashboard / browser and context command, for context statistics, composition, breakdown, evolution details, understanding how the context is made of, and how it evolves. 一站式 DeepSeek Harness 上下文可视化插件，Context 面板及浏览器与 Context 命令，透视上下文组成、演进、压缩、剪枝等事件与动作。"
   },
   {
-    "repo": "bowang-lab/EchoJEPA",
+    "repo": "bruc3van/awesome-dsh-plugin",
     "branch": "main",
-    "language": "Python",
-    "description": "Joint-embedding predictive architectures (JEPAs) for medical video."
+    "language": "JavaScript",
+    "description": "用 30 秒找到适合你的 DeepSeek Harness 插件。 不只是仓库列表：这里告诉你插件解决什么问题、适合谁，以及从哪里开始。"
   },
   {
-    "repo": "flutter/flutter",
-    "branch": "master",
-    "language": "Dart",
-    "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond"
-  },
-  {
-    "repo": "nhost/nhost",
+    "repo": "NuvexNetwork/nuvex-docs",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "The Open Source Firebase Alternative with GraphQL."
+    "language": "MDX",
+    "description": "The Nuvex documentation site.  The protocol, the website, and the off-chain services are separate repositories."
   },
   {
-    "repo": "cilium/hubble",
-    "branch": "main",
-    "language": "Makefile",
-    "description": "Hubble - Network, Service & Security Observability for Kubernetes using eBPF"
-  },
-  {
-    "repo": "FireRedTeam/FireRed-OpenStoryline",
+    "repo": "DexCrancer/pm-ninesoulx",
     "branch": "main",
     "language": "Python",
     "description": ""
+  },
+  {
+    "repo": "vshulcz/deja-vu",
+    "branch": "main",
+    "language": "Go",
+    "description": "Memory layer for coding agents: search, MCP recall, auto-context, secret redaction, stats, share and sync over the session logs Claude Code, Codex and opencode already write. One zero-dep binary."
+  },
+  {
+    "repo": "dinosn/fastjson-jsontype-rce-lab",
+    "branch": "master",
+    "language": "Python",
+    "description": "Docker lab + one-payload exploit + defensive scanner for the fastjson 1.2.66-1.2.83 @JSONType remote-class-load RCE (SSRF->defineClass under Spring Boot LaunchedURLClassLoader; autoType OFF; parseObject binding is not a mitigation)"
+  },
+  {
+    "repo": "joetawil7/first-pass",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Rules and checks that make Claude Code look around a change, not just at the lines it writes: ten questions before code, a reviewer that didn't write it, proof before done, bugs fixed as a class."
+  },
+  {
+    "repo": "storytold/filmcraft",
+    "branch": "main",
+    "language": "Rust",
+    "description": ""
+  },
+  {
+    "repo": "edenfunf/reelmimic",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Show it a video you love. Get a new video in the same style. An AI crew (Claude Code or Codex) plans, builds and reviews it with you."
+  },
+  {
+    "repo": "lbx154/Argus",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "tetsuo-ai/voice_clone_lab",
+    "branch": "main",
+    "language": "Python",
+    "description": "Clone a voice from a few minutes of audio and generate speech locally — Qwen3-TTS fine-tuning pipeline with CLI and web UI"
   }
 ]
