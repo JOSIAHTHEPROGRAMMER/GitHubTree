@@ -1,146 +1,146 @@
 [
   {
-    "repo": "SegFault42/iOS-GPS-Spoofer",
+    "repo": "mihirgupta0900/tv-home",
     "branch": "main",
-    "language": "Swift",
-    "description": "Real time GPS spoofer for iOS"
+    "language": "Java",
+    "description": "Debloat a slow, ad-filled Android TV over Wi-Fi and give it a fast Apple TV-style home screen. One prompt for Claude Code, or do it by hand."
   },
   {
-    "repo": "capllen/Subnook",
+    "repo": "openai/sora-prompt-engineering-guide",
     "branch": "main",
-    "language": "Kotlin",
-    "description": "本地优先的 Android 订阅/分期管理 App：自动计算未来每月/年需要花费的金额，自动滚动账单日、到期前每日提醒、30+ 币种实时汇率换算、账单日历、支出统计与桌面小组件，内置 240+ 国内外服务预设，支持余额钱包订阅。所有数据均存储在本地"
+    "language": "Other",
+    "description": "Guide for prompt engineering for video generation with Sora."
   },
   {
-    "repo": "linguo2625469/workbuddy2api-panel",
-    "branch": "main",
-    "language": "Go",
-    "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支"
-  },
-  {
-    "repo": "joe960913/Jixu",
+    "repo": "StrucksTech/Zelda-TP-Native-Port",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A durable single-Agent Harness for TypeScript with recoverable Threads, explicit side-effect boundaries, and a native terminal UI."
+    "description": "Zelda Twilight Princess PC: GameCube ROM download, Wii ISO, Wii U HD download. Dolphin emulator settings, Cemu setup guide, 60 FPS patch, 4K texture pack, widescreen hack. Heart pieces locations, Poe souls map, Golden bugs guide, Master Sword unlock, Snowpeak Ruins walkthrough, HD texture pack Henrico."
   },
   {
-    "repo": "mikehasa/agentacct",
+    "repo": "pshycodr/airctl",
     "branch": "main",
     "language": "Python",
-    "description": "Local-first Agent Work Intelligence for coding agents: usage truth, recorded work, and honest joins. Read-only over coding-agent logs; zero-JavaScript localhost dashboard."
+    "description": "AIRCTL, a modern WiFi management tool for Linux built with GTK4 and Python. It provides a clean interface to scan, connect, and manage wireless networks."
   },
   {
-    "repo": "stanford-iris-lab/meta-harness-tbench2-artifact",
+    "repo": "nocodb/nocodb",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative"
+  },
+  {
+    "repo": "aarondfrancis/counselors",
     "branch": "main",
-    "language": "Python",
-    "description": "Meta-Harness: 76.4% on Terminal-Bench 2.0 (Claude Opus 4.6)"
+    "language": "TypeScript",
+    "description": "Fan out prompts to multiple AI coding agents in parallel"
   },
   {
-    "repo": "vinnylarouge/jevlike",
+    "repo": "mtdvio/every-programmer-should-know",
+    "branch": "master",
+    "language": "Other",
+    "description": "A collection of (mostly) technical things every software developer should know about"
+  },
+  {
+    "repo": "getsentry/sentry",
+    "branch": "master",
+    "language": "Python",
+    "description": "Developer-first error tracking and performance monitoring"
+  },
+  {
+    "repo": "mshumer/unslop",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "OrRon/EpicInfographics",
+    "repo": "yazinsai/quran-validator",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "A simple skill that will make your Agent create beautiful Infographics"
+    "language": "TypeScript",
+    "description": "Validate and verify Quranic verses in LLM-generated text with high accuracy"
   },
   {
-    "repo": "sohu-mptc/FlashRec",
+    "repo": "mnemox-ai/idea-reality-mcp",
     "branch": "main",
     "language": "Python",
-    "description": "FlashRec is a CUDA-graph engine for generative recommendation: wide beam search (3–5 SID steps, n=50–512+) over a trie-constrained catalog, in-process FP8 serving, and ranked beams on /v1/chat/completions."
+    "description": "MCP server that reality-checks your AI project idea against GitHub, Hacker News, npm, PyPI & Product Hunt. Returns a 0-100 reality signal."
   },
   {
-    "repo": "cinderline/northcinder",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Buyer-run, ad-neutral shopping-agent MCP software with deterministic ranking, signed purchase mandates, and a local audit trail."
-  },
-  {
-    "repo": "awplanets/awplanet",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "AI 原生 3D 导演工作台与场景创作工具 / AI-native 3D direction and scene creation studio"
-  },
-  {
-    "repo": "Merit-Systems/OpenInstinct",
+    "repo": "angular/angular",
     "branch": "main",
     "language": "TypeScript",
-    "description": "iMessage personal assistant + password vault"
+    "description": "Deliver web apps with confidence 🚀"
   },
   {
-    "repo": "ory/hydra",
+    "repo": "heri1845/Polymarket-trading-tool",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot. polymarket copy trading bot"
+  },
+  {
+    "repo": "atom/atom",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": ":atom: The hackable text editor"
+  },
+  {
+    "repo": "tailwindlabs/heroicons",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "A set of free MIT-licensed high-quality SVG icons for UI development."
+  },
+  {
+    "repo": "chekusu/mails",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "email for agents. Built for AI agents that need to send, receive, and understand emails programmatically"
+  },
+  {
+    "repo": "Shopify/react-native-skia",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "High-performance React Native Graphics using Skia"
+  },
+  {
+    "repo": "go-pg/pg",
     "branch": "master",
     "language": "Go",
-    "description": "Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go."
+    "description": "Golang ORM with focus on PostgreSQL features and performance"
   },
   {
-    "repo": "kigner/audio.cpp-webui",
-    "branch": "release-0.2",
-    "language": "C++",
-    "description": "audio.cpp with a full-task WebUI - pure C++ audio-model inference engine powered by ggml. TTS, ASR/STT, VAD, voice conversion, speaker diarization, music generation. No Python dependency."
-  },
-  {
-    "repo": "FuelLabs/fuels-ts",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Fuel Network Typescript SDK"
-  },
-  {
-    "repo": "GamePhanes/GamePhanes",
+    "repo": "sindresorhus/awesome-electron",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "An open-source game coding agent environment and benchmark for Godot."
+    "language": "Other",
+    "description": "Useful resources for creating apps with Electron"
   },
   {
-    "repo": "suoha888/CJ-DeFi-Handbook",
-    "branch": "main",
-    "language": "HTML",
-    "description": "CJ DeFi 做市与套利实战手册 · 顶级高手 CJ（@gch_enbsbxbs）502篇推文体系化精解与全量开源数据集"
-  },
-  {
-    "repo": "wagmi-dev/wagmi",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Reactive primitives for Ethereum apps"
-  },
-  {
-    "repo": "foru17/clash-master",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A modern and elegant dashboard for visualizing and managing Clash network traffic."
-  },
-  {
-    "repo": "xiaolongbao0709/ai-virtual-phone",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "aws/aws-cdk",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code"
-  },
-  {
-    "repo": "nateherkai/scroll-craft",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Claude Code skill for premium scroll-driven websites. Scroll becomes the timeline, on a real design floor, verified by screenshotting its own scroll."
-  },
-  {
-    "repo": "huggingface/peft",
+    "repo": "DotNetRussell/BloodBash",
     "branch": "main",
     "language": "Python",
-    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
+    "description": "A Bloodhound alternative. BloodBash will ingest the same files bloodhound does but no server is required to use this tool. It's great for quick AD enumeration."
   },
   {
-    "repo": "deviseo/transit-hub",
+    "repo": "borkdude/cream",
     "branch": "main",
+    "language": "Clojure",
+    "description": "Fast starting Clojure runtime built with GraalVM native-image + Crema"
+  },
+  {
+    "repo": "ComposioHQ/secure-openclaw",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "A personal 24x7 AI assistant like OpenClaw that runs on your messaging platforms. Send a message on WhatsApp, Telegram, Signal, or iMessage and get responses from Claude with full tool access, persistent memory, scheduled reminders, and integrations with 500+ apps."
+  },
+  {
+    "repo": "flairNLP/flair",
+    "branch": "master",
+    "language": "Python",
+    "description": "A very simple framework for state-of-the-art Natural Language Processing (NLP)"
+  },
+  {
+    "repo": "caddyserver/caddy",
+    "branch": "master",
     "language": "Go",
-    "description": "A multi-upstream operations hub for self-hosted API services built with sub2api or new-api."
+    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS"
   }
 ]
