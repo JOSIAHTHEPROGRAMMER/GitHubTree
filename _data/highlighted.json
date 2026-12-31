@@ -1,8 +1,8 @@
 {
-  "repo": "andrewtdiz/anime-meadow",
-  "branch": "mainline",
-  "language": "TypeScript",
-  "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
-  "stars": 299,
-  "forks": 40
+  "repo": "cziberpv/second-seat",
+  "branch": "main",
+  "language": "C#",
+  "description": "Free, open source ASTER alternative for two seats: a second person at the same Windows 11 PC with their own monitor, keyboard, mouse, sound and account. No custom drivers, no patched system files, one GPU.",
+  "stars": 284,
+  "forks": 14
 }

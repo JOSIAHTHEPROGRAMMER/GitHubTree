@@ -1,146 +1,146 @@
 [
   {
-    "repo": "tldraw/tldraw",
+    "repo": "SegFault42/iOS-GPS-Spoofer",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "very good whiteboard infinite canvas SDK"
+    "language": "Swift",
+    "description": "Real time GPS spoofer for iOS"
   },
   {
-    "repo": "gajus/zod-compiler",
+    "repo": "capllen/Subnook",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Compile Zod schemas into zero-overhead validation functions at build time. Works with Vite, webpack, esbuild, Rollup, etc"
+    "language": "Kotlin",
+    "description": "本地优先的 Android 订阅/分期管理 App：自动计算未来每月/年需要花费的金额，自动滚动账单日、到期前每日提醒、30+ 币种实时汇率换算、账单日历、支出统计与桌面小组件，内置 240+ 国内外服务预设，支持余额钱包订阅。所有数据均存储在本地"
   },
   {
-    "repo": "hashicorp/nomad",
+    "repo": "linguo2625469/workbuddy2api-panel",
     "branch": "main",
     "language": "Go",
-    "description": "Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations."
+    "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支"
   },
   {
-    "repo": "saad-vu4/fastcopy-5-pro",
+    "repo": "joe960913/Jixu",
     "branch": "main",
-    "language": "Rust",
-    "description": "Fastcopy 5 Pro for Windows 10/11. Copies and moves huge files and folders between drives, verifies each transfer and resumes interrupted jobs, so backups and drive migrations finish faster and without errors."
+    "language": "TypeScript",
+    "description": "A durable single-Agent Harness for TypeScript with recoverable Threads, explicit side-effect boundaries, and a native terminal UI."
   },
   {
-    "repo": "biheto/DevAgent-Studio",
-    "branch": "main",
-    "language": "Python",
-    "description": "面向开发者的多智能体任务工作站"
-  },
-  {
-    "repo": "MSNightmare/GreenSection",
-    "branch": "main",
-    "language": "C++",
-    "description": "Nvidia GreenSection Memory Corruption 0day vulnerability"
-  },
-  {
-    "repo": "MddIdd/mdd-sim-gateway",
+    "repo": "mikehasa/agentacct",
     "branch": "main",
     "language": "Python",
-    "description": "Self-hosted multi-SIM communication gateway with public-edition safeguards"
+    "description": "Local-first Agent Work Intelligence for coding agents: usage truth, recorded work, and honest joins. Read-only over coding-agent logs; zero-JavaScript localhost dashboard."
   },
   {
-    "repo": "JohnHeibel/PDoomVideo",
+    "repo": "stanford-iris-lab/meta-harness-tbench2-artifact",
+    "branch": "main",
+    "language": "Python",
+    "description": "Meta-Harness: 76.4% on Terminal-Bench 2.0 (Claude Opus 4.6)"
+  },
+  {
+    "repo": "vinnylarouge/jevlike",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "OrRon/EpicInfographics",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Source code for the Claude Opus 5.5 music video for I'm Upping My P(doom)"
+    "description": "A simple skill that will make your Agent create beautiful Infographics"
   },
   {
-    "repo": "MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark-TensorFold",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Qwen3.8 Flash Next on one DGX Spark (TensorFold)"
-  },
-  {
-    "repo": "ashleydarosa/CC-Checker-Validator-Generator",
+    "repo": "sohu-mptc/FlashRec",
     "branch": "main",
     "language": "Python",
-    "description": "Python CLI toolkit for payment QA: generate and validate synthetic Luhn-valid card numbers by brand, BIN, or custom pattern. Supports Visa, Mastercard, Amex, Discover and more, plus BIN/IIN lookup, expiry/CVV checks, bulk validation, masking, and TXT/CSV/JSON export. Offline and cross-platform."
+    "description": "FlashRec is a CUDA-graph engine for generative recommendation: wide beam search (3–5 SID steps, n=50–512+) over a trie-constrained catalog, in-process FP8 serving, and ranked beams on /v1/chat/completions."
   },
   {
-    "repo": "blixvip/NullMotion",
+    "repo": "cinderline/northcinder",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Buyer-run, ad-neutral shopping-agent MCP software with deterministic ranking, signed purchase mandates, and a local audit trail."
+  },
+  {
+    "repo": "awplanets/awplanet",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "AI 原生 3D 导演工作台与场景创作工具 / AI-native 3D direction and scene creation studio"
+  },
+  {
+    "repo": "Merit-Systems/OpenInstinct",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "iMessage personal assistant + password vault"
+  },
+  {
+    "repo": "ory/hydra",
+    "branch": "master",
+    "language": "Go",
+    "description": "Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go."
+  },
+  {
+    "repo": "kigner/audio.cpp-webui",
+    "branch": "release-0.2",
+    "language": "C++",
+    "description": "audio.cpp with a full-task WebUI - pure C++ audio-model inference engine powered by ggml. TTS, ASR/STT, VAD, voice conversion, speaker diarization, music generation. No Python dependency."
+  },
+  {
+    "repo": "FuelLabs/fuels-ts",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Fuel Network Typescript SDK"
+  },
+  {
+    "repo": "GamePhanes/GamePhanes",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "An open-source game coding agent environment and benchmark for Godot."
+  },
+  {
+    "repo": "suoha888/CJ-DeFi-Handbook",
     "branch": "main",
     "language": "HTML",
-    "description": "Launch-film preview: a finished motion-graphics ad over the black-and-white HyperFrames drafts it grew from, with frame-accurate MP4 export."
+    "description": "CJ DeFi 做市与套利实战手册 · 顶级高手 CJ（@gch_enbsbxbs）502篇推文体系化精解与全量开源数据集"
   },
   {
-    "repo": "BricklayerSurmount/DockForge",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Flexible dock and panel layout system for desktop apps"
-  },
-  {
-    "repo": "sandbaseai/managed-agents",
+    "repo": "wagmi-dev/wagmi",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Open-source CMA-compatible agent runtime. Run multi-agent systems locally with any model (Ollama/vLLM/Claude/GPT), MCP tools, scenario templates, and a beautiful dashboard. One command start. Built for enterprise teams."
+    "description": "Reactive primitives for Ethereum apps"
   },
   {
-    "repo": "bowenliang123/dsh-context",
+    "repo": "foru17/clash-master",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Best DeepSeek Harness plugin for context insight and management, with context dashboard / browser and context command, for context statistics, composition, breakdown, evolution details, understanding how the context is made of, and how it evolves. 一站式 DeepSeek Harness 上下文可视化插件，Context 面板及浏览器与 Context 命令，透视上下文组成、演进、压缩、剪枝等事件与动作。"
+    "description": "A modern and elegant dashboard for visualizing and managing Clash network traffic."
   },
   {
-    "repo": "bruc3van/awesome-dsh-plugin",
+    "repo": "xiaolongbao0709/ai-virtual-phone",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "用 30 秒找到适合你的 DeepSeek Harness 插件。 不只是仓库列表：这里告诉你插件解决什么问题、适合谁，以及从哪里开始。"
-  },
-  {
-    "repo": "NuvexNetwork/nuvex-docs",
-    "branch": "main",
-    "language": "MDX",
-    "description": "The Nuvex documentation site.  The protocol, the website, and the off-chain services are separate repositories."
-  },
-  {
-    "repo": "DexCrancer/pm-ninesoulx",
-    "branch": "main",
-    "language": "Python",
+    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "vshulcz/deja-vu",
+    "repo": "aws/aws-cdk",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The AWS Cloud Development Kit is a framework for defining cloud infrastructure in code"
+  },
+  {
+    "repo": "nateherkai/scroll-craft",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Claude Code skill for premium scroll-driven websites. Scroll becomes the timeline, on a real design floor, verified by screenshotting its own scroll."
+  },
+  {
+    "repo": "huggingface/peft",
+    "branch": "main",
+    "language": "Python",
+    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
+  },
+  {
+    "repo": "deviseo/transit-hub",
     "branch": "main",
     "language": "Go",
-    "description": "Memory layer for coding agents: search, MCP recall, auto-context, secret redaction, stats, share and sync over the session logs Claude Code, Codex and opencode already write. One zero-dep binary."
-  },
-  {
-    "repo": "dinosn/fastjson-jsontype-rce-lab",
-    "branch": "master",
-    "language": "Python",
-    "description": "Docker lab + one-payload exploit + defensive scanner for the fastjson 1.2.66-1.2.83 @JSONType remote-class-load RCE (SSRF->defineClass under Spring Boot LaunchedURLClassLoader; autoType OFF; parseObject binding is not a mitigation)"
-  },
-  {
-    "repo": "joetawil7/first-pass",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Rules and checks that make Claude Code look around a change, not just at the lines it writes: ten questions before code, a reviewer that didn't write it, proof before done, bugs fixed as a class."
-  },
-  {
-    "repo": "storytold/filmcraft",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "edenfunf/reelmimic",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Show it a video you love. Get a new video in the same style. An AI crew (Claude Code or Codex) plans, builds and reviews it with you."
-  },
-  {
-    "repo": "lbx154/Argus",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "tetsuo-ai/voice_clone_lab",
-    "branch": "main",
-    "language": "Python",
-    "description": "Clone a voice from a few minutes of audio and generate speech locally — Qwen3-TTS fine-tuning pipeline with CLI and web UI"
+    "description": "A multi-upstream operations hub for self-hosted API services built with sub2api or new-api."
   }
 ]
