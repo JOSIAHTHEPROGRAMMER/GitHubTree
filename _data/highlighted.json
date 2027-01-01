@@ -1,8 +1,8 @@
 {
-  "repo": "dodoflump/K3XPC",
+  "repo": "resarytrew/bookworm",
   "branch": "main",
-  "language": "C++",
-  "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
-  "stars": 287,
-  "forks": 10
+  "language": "TypeScript",
+  "description": "Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local library.",
+  "stars": 283,
+  "forks": 26
 }
