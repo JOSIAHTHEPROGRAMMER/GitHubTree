@@ -1,146 +1,146 @@
 [
   {
-    "repo": "mihirgupta0900/tv-home",
+    "repo": "sunbird-tools/sunbird",
     "branch": "main",
-    "language": "Java",
-    "description": "Debloat a slow, ad-filled Android TV over Wi-Fi and give it a fast Apple TV-style home screen. One prompt for Claude Code, or do it by hand."
+    "language": "Rust",
+    "description": "sunbird aka phoenix-unlocker. Unlock phoenix on android/ios/windows discord along with plugins"
   },
   {
-    "repo": "openai/sora-prompt-engineering-guide",
-    "branch": "main",
-    "language": "Other",
-    "description": "Guide for prompt engineering for video generation with Sora."
-  },
-  {
-    "repo": "StrucksTech/Zelda-TP-Native-Port",
+    "repo": "NanmiCoder/claude-code-haha",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Zelda Twilight Princess PC: GameCube ROM download, Wii ISO, Wii U HD download. Dolphin emulator settings, Cemu setup guide, 60 FPS patch, 4K texture pack, widescreen hack. Heart pieces locations, Poe souls map, Golden bugs guide, Master Sword unlock, Snowpeak Ruins walkthrough, HD texture pack Henrico."
+    "description": "Claude Code leaked source - locally runnable version"
   },
   {
-    "repo": "pshycodr/airctl",
+    "repo": "protocolbuffers/protobuf",
     "branch": "main",
-    "language": "Python",
-    "description": "AIRCTL, a modern WiFi management tool for Linux built with GTK4 and Python. It provides a clean interface to scan, connect, and manage wireless networks."
+    "language": "C++",
+    "description": "Protocol Buffers - Google's data interchange format"
   },
   {
-    "repo": "nocodb/nocodb",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative"
-  },
-  {
-    "repo": "aarondfrancis/counselors",
+    "repo": "TheGreatGildo/nerv-ui",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Fan out prompts to multiple AI coding agents in parallel"
+    "language": "HTML",
+    "description": "NERV Operations Console aesthetic for web interfaces — Evangelion-inspired instrumentation UI skill for Claude Code / OpenClaw"
   },
   {
-    "repo": "mtdvio/every-programmer-should-know",
+    "repo": "less/less.js",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Less. The dynamic stylesheet language."
+  },
+  {
+    "repo": "facebook/react-native",
+    "branch": "main",
+    "language": "C++",
+    "description": "A framework for building native applications using React"
+  },
+  {
+    "repo": "oven-sh/bun",
+    "branch": "main",
+    "language": "Zig",
+    "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one"
+  },
+  {
+    "repo": "awesome-selfhosted/awesome-selfhosted",
     "branch": "master",
     "language": "Other",
-    "description": "A collection of (mostly) technical things every software developer should know about"
+    "description": "A list of Free Software network services and web applications which can be hosted on your own servers"
   },
   {
-    "repo": "getsentry/sentry",
-    "branch": "master",
+    "repo": "SakanaAI/AI-Scientist-v2",
+    "branch": "main",
     "language": "Python",
-    "description": "Developer-first error tracking and performance monitoring"
+    "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search"
   },
   {
-    "repo": "mshumer/unslop",
+    "repo": "rust-lang/rust",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Empowering everyone to build reliable and efficient software."
+  },
+  {
+    "repo": "SamNet-dev/paqctl",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Unified proxy manager for bypassing firewalls - supports Paqet (KCP/raw socket) and GFW-Knocker (violated TCP/QUIC) with dual-backend simultaneous operation"
+  },
+  {
+    "repo": "plausible/analytics",
+    "branch": "master",
+    "language": "Elixir",
+    "description": "Simple, open source, lightweight and privacy-friendly web analytics alternative to Google Analytics."
+  },
+  {
+    "repo": "gin-gonic/gin",
+    "branch": "master",
+    "language": "Go",
+    "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices."
+  },
+  {
+    "repo": "peteromallet/desloppify",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "yazinsai/quran-validator",
+    "repo": "davegoldblatt/total-recall",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Validate and verify Quranic verses in LLM-generated text with high accuracy"
+    "language": "Shell",
+    "description": "Persistent memory plugin for Claude Code. Tiered memory system with write gates, correction propagation, and slash commands."
   },
   {
-    "repo": "mnemox-ai/idea-reality-mcp",
+    "repo": "bjarneo/cliamp",
     "branch": "main",
-    "language": "Python",
-    "description": "MCP server that reality-checks your AI project idea against GitHub, Hacker News, npm, PyPI & Product Hunt. Returns a 0-100 reality signal."
-  },
-  {
-    "repo": "angular/angular",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Deliver web apps with confidence 🚀"
-  },
-  {
-    "repo": "heri1845/Polymarket-trading-tool",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket trading bot. polymarket copy trading bot"
-  },
-  {
-    "repo": "atom/atom",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": ":atom: The hackable text editor"
-  },
-  {
-    "repo": "tailwindlabs/heroicons",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "A set of free MIT-licensed high-quality SVG icons for UI development."
-  },
-  {
-    "repo": "chekusu/mails",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "email for agents. Built for AI agents that need to send, receive, and understand emails programmatically"
-  },
-  {
-    "repo": "Shopify/react-native-skia",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "High-performance React Native Graphics using Skia"
-  },
-  {
-    "repo": "go-pg/pg",
-    "branch": "master",
     "language": "Go",
-    "description": "Golang ORM with focus on PostgreSQL features and performance"
+    "description": "Terminal Winamp"
   },
   {
-    "repo": "sindresorhus/awesome-electron",
+    "repo": "kamranahmedse/developer-roadmap",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
+  },
+  {
+    "repo": "jwasham/coding-interview-university",
     "branch": "main",
     "language": "Other",
-    "description": "Useful resources for creating apps with Electron"
+    "description": "A complete computer science study plan to become a software engineer."
   },
   {
-    "repo": "DotNetRussell/BloodBash",
+    "repo": "actions/setup-python",
     "branch": "main",
-    "language": "Python",
-    "description": "A Bloodhound alternative. BloodBash will ingest the same files bloodhound does but no server is required to use this tool. It's great for quick AD enumeration."
+    "language": "TypeScript",
+    "description": "Set up your GitHub Actions workflow with a specific version of Python"
   },
   {
-    "repo": "borkdude/cream",
+    "repo": "pinchtab/pinchtab",
     "branch": "main",
-    "language": "Clojure",
-    "description": "Fast starting Clojure runtime built with GraalVM native-image + Crema"
-  },
-  {
-    "repo": "ComposioHQ/secure-openclaw",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "A personal 24x7 AI assistant like OpenClaw that runs on your messaging platforms. Send a message on WhatsApp, Telegram, Signal, or iMessage and get responses from Claude with full tool access, persistent memory, scheduled reminders, and integrations with 500+ apps."
-  },
-  {
-    "repo": "flairNLP/flair",
-    "branch": "master",
-    "language": "Python",
-    "description": "A very simple framework for state-of-the-art Natural Language Processing (NLP)"
-  },
-  {
-    "repo": "caddyserver/caddy",
-    "branch": "master",
     "language": "Go",
-    "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS"
+    "description": ""
+  },
+  {
+    "repo": "LocoreMind/LocoTrainer",
+    "branch": "main",
+    "language": "Python",
+    "description": "MS-SWIFT domain expert agent for codebase analysis and report generation"
+  },
+  {
+    "repo": "tensorflow/models",
+    "branch": "master",
+    "language": "Python",
+    "description": "Models and examples built with TensorFlow"
+  },
+  {
+    "repo": "abi/screenshot-to-code",
+    "branch": "main",
+    "language": "Python",
+    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)"
+  },
+  {
+    "repo": "testing-library/react-testing-library",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "🐐 Simple and complete React DOM testing utilities that encourage good testing practices."
   }
 ]

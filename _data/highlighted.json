@@ -1,8 +1,8 @@
 {
-  "repo": "andrewtdiz/anime-meadow",
-  "branch": "mainline",
-  "language": "TypeScript",
-  "description": "An anime-style landscape built entirely from code in Clay Engine: grass, trees, rocks, sky, light and sound",
-  "stars": 348,
-  "forks": 48
+  "repo": "dodoflump/K3XPC",
+  "branch": "main",
+  "language": "C++",
+  "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+  "stars": 287,
+  "forks": 10
 }
