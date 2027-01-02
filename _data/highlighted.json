@@ -1,8 +1,8 @@
 {
-  "repo": "resarytrew/bookworm",
+  "repo": "Merash1993/restream-studio-pro",
   "branch": "main",
-  "language": "TypeScript",
-  "description": "Bookworm is a privacy-first, offline-first 3D reader for PDF/EPUB/FB2/TXT/CBZ with page turns, handwritten notes, local OCR for scans, and a browser-local library.",
-  "stars": 283,
-  "forks": 26
+  "language": "Rust",
+  "description": "Restream Studio Pro brings the company's live production stack to Windows streamers, with multi-destination broadcasting and scene switching for live shows.",
+  "stars": 279,
+  "forks": 0
 }

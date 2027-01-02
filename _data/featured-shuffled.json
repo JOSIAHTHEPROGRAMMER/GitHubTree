@@ -1,146 +1,146 @@
 [
   {
-    "repo": "jev-chat/jev-chat-windows",
+    "repo": "myfanhua/turb-gpt-free-register",
     "branch": "main",
     "language": "Python",
-    "description": "微信（Windows 4.x）旁挂的回复辅助：窗口截图 + 本地离线 OCR 读对方消息 → Jev 判断意图 → 3 条候选一键填入，发送永远手动"
+    "description": "纯协议+指纹浏览器自动GPT FREE注册机+Codex自动接码授权"
   },
   {
-    "repo": "openclaw/clawpatch",
+    "repo": "lightorigins/LightNav-0",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Review code. Patch bugs. Land PRs."
+    "language": "Python",
+    "description": ""
   },
   {
-    "repo": "edinetdb/dexter-jp",
+    "repo": "lingyired/status-trio",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "日本株の自律型リサーチAIエージェント｜AI agent for deep financial research on Japanese listed companies. Powered by EDINET DB + J-Quants."
+    "language": "Swift",
+    "description": "Status Trio — a native macOS menubar app that combines Wi-Fi, battery, and volume into one compact, configurable menu bar icon, inspired by the iPhone Duo combined status bar."
   },
   {
-    "repo": "evanklem/evanflow",
+    "repo": "gvzdv/claudish-to-english",
     "branch": "main",
     "language": "Shell",
-    "description": "A TDD-driven iterative feedback loop for software development. 16 cohesive Claude Code skills walk an idea from brainstorm → plan → execute → iterate, with checkpoints throughout."
+    "description": ""
   },
   {
-    "repo": "apechurch/polymarket-copy-trading-bot",
+    "repo": "haoran-zha/Awesome-Spiking-Neural-Networks-Hub",
+    "branch": "main",
+    "language": "Python",
+    "description": "The comprehensive bilingual (EN/中文) hub for Spiking Neural Networks — 340+ papers, models, neuromorphic hardware, datasets, tools & research groups."
+  },
+  {
+    "repo": "thisisgm/flea",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A fast, keyboard-first file manager for Omarchy: Quickshell front end, Rust backend."
+  },
+  {
+    "repo": "yczz/oc-english",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "养成类游戏英语学习"
+  },
+  {
+    "repo": "biusberline/cloudflare-turnstile-solver",
+    "branch": "main",
+    "language": "Python",
+    "description": "A small Python library and CLI for working with Cloudflare Turnstile on your own pages - read the sitekey, build the token, verify the result."
+  },
+  {
+    "repo": "xflare-bot/pokemonlive",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Local Pokemon battle prototype with AI-generated cinematics"
+  },
+  {
+    "repo": "jub0t/WolfCut",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket copytrading bot A TypeScript/Node bot that mirrors a target Polymarket trader’s activity polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymar"
+    "description": "Free & Open-Source CapCut replacement."
   },
   {
-    "repo": "cathrynlavery/diagram-design",
+    "repo": "blakeshao/kool-brushez",
     "branch": "main",
+    "language": "JavaScript",
+    "description": "cool p5js brushes"
+  },
+  {
+    "repo": "GeneticistHere/ggplot2-20-journal-cases",
+    "branch": "main",
+    "language": "R",
+    "description": ""
+  },
+  {
+    "repo": "scottstts/Jelly-Baby",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A bouncy shiny jelly baby game"
+  },
+  {
+    "repo": "dboudreau00/Conformiti",
+    "branch": "main",
+    "language": "Python",
+    "description": "A GRC Compliance tool for SaaS products to manage the entire lifecycle of security audits."
+  },
+  {
+    "repo": "naledilopez/clip-it-script",
+    "branch": "main",
+    "language": "Lua",
+    "description": "Clip It — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.5.1)."
+  },
+  {
+    "repo": "DannyMac180/astra-advisor",
+    "branch": "main",
+    "language": "Python",
+    "description": "GPT-6 Astra orchestration with dynamic Sol, Terra, and Luna subagents"
+  },
+  {
+    "repo": "hypnguyen1209/CVE-2026-62911",
+    "branch": "main",
+    "language": "Python",
+    "description": "POC pre-auth RCE on Exchange"
+  },
+  {
+    "repo": "arcships/light-ocr",
+    "branch": "main",
+    "language": "C++",
+    "description": "C++17 PP-OCRv6 small OCR core with an asynchronous Node-API adapter"
+  },
+  {
+    "repo": "Shopify/claude-for-commerce-examples",
+    "branch": "main",
+    "language": "Python",
+    "description": "Shopify implementations of Anthropic's commerce-agents blueprint: a storefront shopping agent over UCP and Sign in with Shop, and a merchant agent over the Admin API"
+  },
+  {
+    "repo": "hopechen067/china-antique-maplibre",
+    "branch": "master",
     "language": "HTML",
-    "description": "Thirteen editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop."
+    "description": "China antique parchment MapLibre stack: EOX Sentinel-2 + Terrarium hillshade, water overlay, live tuner, tiered settlements for historical video."
   },
   {
-    "repo": "skydoves/android-skills-mcp",
+    "repo": "youxiandechilun/Guido",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "An MCP server and CLI packager for official Android skills."
+    "language": "Java",
+    "description": "景区导览服务 AI 数字人：基于 Spring Boot、Vue 3、UniApp 与本地 RAG 的智能导览系统。"
   },
   {
-    "repo": "codejunkie99/agentic-stack",
-    "branch": "master",
-    "language": "Python",
-    "description": "One brain, many harnesses. Portable .agent/ folder (memory + skills + protocols) that plugs into Claude Code, Cursor, Windsurf, OpenCode, OpenClaw, Hermes, or DIY Python — and keeps its knowledge when you switch."
-  },
-  {
-    "repo": "NatiCha/bunwv",
+    "repo": "letstri/druk",
     "branch": "main",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "areofyl/fetch",
-    "branch": "main",
-    "language": "C",
-    "description": "An animated 3D fetch tool for your terminal. Takes your distro's ASCII logo, turns it into a spinning 3D object, and displays system info alongside it."
-  },
-  {
-    "repo": "whwangovo/pyre-code",
+    "repo": "rw-r-r-0644/bc250-core-unlock",
     "branch": "main",
     "language": "Python",
-    "description": "A self-hosted ML coding practice platform. 68 problems from ReLU to flow matching — attention, training, RLHF, diffusion, and more. Instant feedback in the browser."
+    "description": "Unlock 2 extra cores on the AMD BC-250"
   },
   {
-    "repo": "akazwz/hostc",
+    "repo": "sdcb/SimdPaddleOCR",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Localhost to the edge. Secure, fast, and zero-config edge tunnels powered by Cloudflare Workers."
-  },
-  {
-    "repo": "yaofeino1/tech-distiller",
-    "branch": "main",
-    "language": "Python",
-    "description": "把公司技术文档蒸馏成按职位方向过滤的结构化技术报告 | Inspired by colleague-skill & ex-skill"
-  },
-  {
-    "repo": "onesuper/tui-use",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "tui-use lets agents interact with programs that expect a human at the keyboard — REPLs, debuggers, TUI apps, and anything else bash can't reach."
-  },
-  {
-    "repo": "avalontm/openpos",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Sistema de punto de venta (POS) basado en terminal (TUI) de código abierto. Construido con Bun, Ink (React para terminal), Zustand y Drizzle ORM."
-  },
-  {
-    "repo": "redai-infra/Relax",
-    "branch": "main",
-    "language": "Python",
-    "description": "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale"
-  },
-  {
-    "repo": "loyalpartner/selfsync",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Self-hosted Chrome Sync server. 自托管 Chrome 同步服务器 — 书签、密码、偏好等浏览器数据留在本地，不经过 Google"
-  },
-  {
-    "repo": "apechurch/polymarket-arbitrage-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot, polymarket arbitrage bot"
-  },
-  {
-    "repo": "AdeleZhu/teacher-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "蒸馏你的老师 —— 把老师的教学方式、性格特点和学科知识提取成 AI 技能文件，让 AI 像你的老师一样给你讲题。Inspired by colleague-skill（同事skill）。"
-  },
-  {
-    "repo": "Ademking/MD-This-Page",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Convert any web page to clean, readable Markdown with just one click."
-  },
-  {
-    "repo": "techjarves/USB-Uncensored-LLM",
-    "branch": "main",
-    "language": "Shell",
-    "description": "The ultimate zero-install, portable local AI environment. Run high-quality, uncensored LLMs (Gemma, Qwen, NemoMix) directly from any USB drive or SSD. Fully air-gapped, cross-platform (Win/Mac/Linux), and privacy-first with persistent chat history."
-  },
-  {
-    "repo": "Hainrixz/open-carrusel",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "AI-powered Instagram carousel builder. Chat with Claude to design slides; export as PNGs at exact Instagram dimensions. Type /start in Claude Code to bootstrap."
-  },
-  {
-    "repo": "remorses/usecomputer",
-    "branch": "main",
-    "language": "Zig",
-    "description": "Fast computer automation CLI for AI agents. Control any desktop with accessibility snapshots, clicks, typing, scrolling, and more."
-  },
-  {
-    "repo": "fancyai-official/skills",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "C#",
+    "description": "纯 C# PP-OCRv6 推理库：多平台 SIMD 优化、较低内存占用、高正确率。"
   }
 ]
