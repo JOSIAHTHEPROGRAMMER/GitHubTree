@@ -1,8 +1,8 @@
 {
-  "repo": "Merash1993/restream-studio-pro",
+  "repo": "ilyasakin/bloodpdf",
   "branch": "main",
-  "language": "Rust",
-  "description": "Restream Studio Pro brings the company's live production stack to Windows streamers, with multi-destination broadcasting and scene switching for live shows.",
-  "stars": 279,
-  "forks": 0
+  "language": "JavaScript",
+  "description": "Fast, deterministic, SSRF-impossible HTML/CSS-to-PDF engine (0-import Wasm + CLI, JS/Python/.NET). Chrome 159 parity (0.9998 SSIM), PDF/A-2/3 (Factur-X/ZUGFeRD), PDF/UA-1.",
+  "stars": 299,
+  "forks": 26
 }

@@ -1,146 +1,146 @@
 [
   {
-    "repo": "myfanhua/turb-gpt-free-register",
+    "repo": "thom-heinrich/piratecontextprotocol",
     "branch": "main",
     "language": "Python",
-    "description": "纯协议+指纹浏览器自动GPT FREE注册机+Codex自动接码授权"
+    "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do."
   },
   {
-    "repo": "lightorigins/LightNav-0",
+    "repo": "skills/introduction-to-github",
     "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "Other",
+    "description": "Get started using GitHub in less than an hour."
   },
   {
-    "repo": "lingyired/status-trio",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Status Trio — a native macOS menubar app that combines Wi-Fi, battery, and volume into one compact, configurable menu bar icon, inspired by the iPhone Duo combined status bar."
-  },
-  {
-    "repo": "gvzdv/claudish-to-english",
-    "branch": "main",
-    "language": "Shell",
-    "description": ""
-  },
-  {
-    "repo": "haoran-zha/Awesome-Spiking-Neural-Networks-Hub",
-    "branch": "main",
-    "language": "Python",
-    "description": "The comprehensive bilingual (EN/中文) hub for Spiking Neural Networks — 340+ papers, models, neuromorphic hardware, datasets, tools & research groups."
-  },
-  {
-    "repo": "thisisgm/flea",
-    "branch": "main",
-    "language": "Shell",
-    "description": "A fast, keyboard-first file manager for Omarchy: Quickshell front end, Rust backend."
-  },
-  {
-    "repo": "yczz/oc-english",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "养成类游戏英语学习"
-  },
-  {
-    "repo": "biusberline/cloudflare-turnstile-solver",
-    "branch": "main",
-    "language": "Python",
-    "description": "A small Python library and CLI for working with Cloudflare Turnstile on your own pages - read the sitekey, build the token, verify the result."
-  },
-  {
-    "repo": "xflare-bot/pokemonlive",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Local Pokemon battle prototype with AI-generated cinematics"
-  },
-  {
-    "repo": "jub0t/WolfCut",
+    "repo": "timwuhaotian/the-pair",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Free & Open-Source CapCut replacement."
+    "description": "The Pair - Automated pair programming — grab a coffee while two AI agents cross-check each other's work"
   },
   {
-    "repo": "blakeshao/kool-brushez",
+    "repo": "remorses/usecomputer",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "cool p5js brushes"
+    "language": "Zig",
+    "description": "Fast computer automation CLI for AI agents. Control any desktop with accessibility snapshots, clicks, typing, scrolling, and more."
   },
   {
-    "repo": "GeneticistHere/ggplot2-20-journal-cases",
-    "branch": "main",
-    "language": "R",
-    "description": ""
-  },
-  {
-    "repo": "scottstts/Jelly-Baby",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "A bouncy shiny jelly baby game"
-  },
-  {
-    "repo": "dboudreau00/Conformiti",
-    "branch": "main",
-    "language": "Python",
-    "description": "A GRC Compliance tool for SaaS products to manage the entire lifecycle of security audits."
-  },
-  {
-    "repo": "naledilopez/clip-it-script",
-    "branch": "main",
-    "language": "Lua",
-    "description": "Clip It — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.5.1)."
-  },
-  {
-    "repo": "DannyMac180/astra-advisor",
-    "branch": "main",
-    "language": "Python",
-    "description": "GPT-6 Astra orchestration with dynamic Sol, Terra, and Luna subagents"
-  },
-  {
-    "repo": "hypnguyen1209/CVE-2026-62911",
-    "branch": "main",
-    "language": "Python",
-    "description": "POC pre-auth RCE on Exchange"
-  },
-  {
-    "repo": "arcships/light-ocr",
-    "branch": "main",
-    "language": "C++",
-    "description": "C++17 PP-OCRv6 small OCR core with an asynchronous Node-API adapter"
-  },
-  {
-    "repo": "Shopify/claude-for-commerce-examples",
-    "branch": "main",
-    "language": "Python",
-    "description": "Shopify implementations of Anthropic's commerce-agents blueprint: a storefront shopping agent over UCP and Sign in with Shop, and a merchant agent over the Admin API"
-  },
-  {
-    "repo": "hopechen067/china-antique-maplibre",
+    "repo": "awesome-selfhosted/awesome-selfhosted",
     "branch": "master",
-    "language": "HTML",
-    "description": "China antique parchment MapLibre stack: EOX Sentinel-2 + Terrarium hillshade, water overlay, live tuner, tiered settlements for historical video."
+    "language": "Other",
+    "description": "A list of Free Software network services and web applications which can be hosted on your own servers"
   },
   {
-    "repo": "youxiandechilun/Guido",
-    "branch": "main",
-    "language": "Java",
-    "description": "景区导览服务 AI 数字人：基于 Spring Boot、Vue 3、UniApp 与本地 RAG 的智能导览系统。"
-  },
-  {
-    "repo": "letstri/druk",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "rw-r-r-0644/bc250-core-unlock",
-    "branch": "main",
-    "language": "Python",
-    "description": "Unlock 2 extra cores on the AMD BC-250"
-  },
-  {
-    "repo": "sdcb/SimdPaddleOCR",
+    "repo": "knackstedtlivia3560/Gemini-Pro-Desktop",
     "branch": "main",
     "language": "C#",
-    "description": "纯 C# PP-OCRv6 推理库：多平台 SIMD 优化、较低内存占用、高正确率。"
+    "description": "A free, locally runnable desktop application powered by Gemini Pro for enhanced productivity."
+  },
+  {
+    "repo": "iZiTTMarvin/Claude-code-open-explain",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "针对cc客户端源码的详细讲解，面向新手。"
+  },
+  {
+    "repo": "antfu/ghfs",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "GitHub issues/PRs as filesystem, for offline view and operations in batch. Designed for human and agents."
+  },
+  {
+    "repo": "Adityaraj0421/design-studio",
+    "branch": "main",
+    "language": "Shell",
+    "description": "A virtual design team for Claude Code — 9 specialist roles, 16 commands, 5 agents"
+  },
+  {
+    "repo": "flowapi-net/flow-llm-router",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Ultimate Token Saver"
+  },
+  {
+    "repo": "axios/axios",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Promise based HTTP client for the browser and node.js"
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "branch": "dev",
+    "language": "JavaScript",
+    "description": "JavaScript 3D Library."
+  },
+  {
+    "repo": "eternityspring/article-tools",
+    "branch": "main",
+    "language": "HTML",
+    "description": "一套封面制作和x、微信公众号排版工具"
+  },
+  {
+    "repo": "marswei/seaseed-clawerse",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Open-source implementation of SeaSeed.ai v1.0 (codename: Clawerse). AI ocean world platform for multi-agent social, tasks and compute collaboration."
+  },
+  {
+    "repo": "cisco-ai-defense/skill-scanner",
+    "branch": "main",
+    "language": "Python",
+    "description": "Security Scanner for Agent Skills"
+  },
+  {
+    "repo": "HELPMEEADICE/doge-code",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Claude Code 的一个 Fork。不是官方正史，而是平行世界番外篇；不是萌豚整活仓库，而是“认真修、顺手发癫一点点”的工程分支。"
+  },
+  {
+    "repo": "BabylonJS/Babylon.js",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Babylon.js is a powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework."
+  },
+  {
+    "repo": "edinetdb/dexter-jp",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "日本株の自律型リサーチAIエージェント｜AI agent for deep financial research on Japanese listed companies. Powered by EDINET DB + J-Quants."
+  },
+  {
+    "repo": "dou-jiang/codex-console",
+    "branch": "main",
+    "language": "Python",
+    "description": "codex-console 是一个集成化控制台项目，支持任务管理、批量处理、数据导出、自动上传、日志查看与打包支持。"
+  },
+  {
+    "repo": "ipfs/js-ipfs",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "IPFS implementation in JavaScript"
+  },
+  {
+    "repo": "llm-as-a-verifier/llm-as-a-verifier",
+    "branch": "main",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "zju3dv/Scal3R",
+    "branch": "main",
+    "language": "Python",
+    "description": "[CVPR 2026 (Highlight)] Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction"
+  },
+  {
+    "repo": "omnimind-ai/OmniInfer",
+    "branch": "main",
+    "language": "C++",
+    "description": "Cross-platform LLM inference framework for efficient edge deployment"
+  },
+  {
+    "repo": "mrdoob/three-quake",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A port of Quake (1996) to Three.js."
   }
 ]
